@@ -9,5 +9,6 @@
     const seen=new Set();product.images=[...(entry.images||[]),...(original.images||[])].filter(src=>{const hash=data.imageHashes[src]||src;if((entry.hiddenHashes||[]).includes(hash)||seen.has(hash))return false;seen.add(hash);return true});
     products.set(id,product);
   }
+  for(const product of products.values())if(product.properties?.Scale)product.properties.Scale=product.properties.Scale.replace(/^1\/0([258])$/, '1/$1');
   window.MODEL_CATALOG={...window.MODEL_CATALOG,products:[...products.values()]};
 })();

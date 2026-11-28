@@ -1,6 +1,11 @@
 /* JSON over HTTP; script twins keep direct file:// browsing working. */
 window.SiteData=(()=>{
   const pending=new Map();
+  function normalize(data){
+    if(typeof data==='string')return data.replace(/^1\/0([258])$/, '1/$1');
+    if(data&&typeof data==='object')for(const key of Object.keys(data))data[key]=normalize(data[key]);
+    return data;
+  }
   function load(path){
     if(pending.has(path))return pending.get(path);
     const task=(location.protocol==='file:'?new Promise((resolve,reject)=>{
@@ -9,7 +14,7 @@ window.SiteData=(()=>{
       script.onerror=()=>{script.remove();reject(Error('Cannot load: '+path))};document.head.append(script);
     }):fetch(path,{cache:path==='toc.json'?'no-cache':'default'}).then(response=>{
       if(!response.ok)throw Error('Cannot load: '+path);return response.json();
-    })).catch(error=>{pending.delete(path);throw error});
+    })).then(normalize).catch(error=>{pending.delete(path);throw error});
     pending.set(path,task);return task;
   }
   let toc;
