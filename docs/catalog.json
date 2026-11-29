@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:28:51.216516+00:00",
+  "generated_at": "2026-11-29T20:42:44.543428+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1097,37 +1097,6 @@
       "availability": ""
     },
     {
-      "id": "bbr-bbrc332b16drset",
-      "name": "Ferrari SF26 F1 Japanese Grand Prix Hamilton - Leclerc",
-      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16drset_ferrari-sf26-f1-japanese-grand-prix-hamilton---leclerc-.aspx",
-      "images": [
-        "images/bbr-bbrc332b16drset-1.jpg",
-        "images/bbr-bbrc332b16drset-2.jpg",
-        "images/bbr-bbrc332b16drset-3.jpg",
-        "images/bbr-bbrc332b16drset-4.jpg",
-        "images/bbr-bbrc332b16drset-5.jpg",
-        "images/bbr-bbrc332b16drset-6.jpg",
-        "images/bbr-bbrc332b16drset-7.jpg",
-        "images/bbr-bbrc332b16drset-8.jpg",
-        "images/bbr-bbrc332b16drset-9.jpg",
-        "images/bbr-bbrc332b16drset-10.jpg"
-      ],
-      "properties": {
-        "Year": "2026",
-        "Product number": "BBRC332B16DRSET",
-        "Scale": "1/43",
-        "Model": "SF-26"
-      },
-      "description": "",
-      "brand": "BBR",
-      "price": "",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": ""
-    },
-    {
       "id": "bbr-bbrc332c16",
       "name": "Ferrari SF26 F1 Barcelona-Catalunya Grand Prix - metal diecast Leclerc",
       "url": "https://www.bbrmodelstore.com/english/car-model-preo_bbrc332c16_ferrari-sf26-f1-barcelona-catalunya-grand-prix----metal-diecast-leclerc.aspx",
@@ -1522,34 +1491,6 @@
       "weight": "",
       "length": "",
       "availability": "Pre-order"
-    },
-    {
-      "id": "bbr-bbrmin43212",
-      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Chinese GP 2026",
-      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43212_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-chinese-gp-2026.aspx",
-      "images": [
-        "images/bbr-bbrmin43212-1.jpg",
-        "images/bbr-bbrmin43212-2.jpg",
-        "images/bbr-bbrmin43212-3.jpg",
-        "images/bbr-bbrmin43212-4.jpg",
-        "images/bbr-bbrmin43212-5.jpg",
-        "images/bbr-bbrmin43212-6.jpg",
-        "images/bbr-bbrmin43212-7.jpg"
-      ],
-      "properties": {
-        "Year": "2026",
-        "Product number": "BBRMIN43212",
-        "Scale": "1/43",
-        "Model": "Mercedes"
-      },
-      "description": "",
-      "brand": "BBR",
-      "price": "",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": ""
     },
     {
       "id": "burago-183284",

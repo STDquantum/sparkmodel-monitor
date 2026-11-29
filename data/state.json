@@ -56,8 +56,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-11-27T17:28:43.626128+00:00",
-  "total": 1035,
+  "updated_at": "2026-11-29T20:42:43.400069+00:00",
+  "total": 1033,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -631,19 +631,6 @@
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/eNUJeZ7J/[Miniatura]BBRC332A44DRSET_4.jpg.aspx",
       "availability": ""
     },
-    "bbr-bbrc332b16drset": {
-      "product_id": "bbr-bbrc332b16drset",
-      "source": "bbr",
-      "manufacturer": "BBR",
-      "name": "Ferrari SF26 F1 Japanese Grand Prix Hamilton - Leclerc",
-      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16drset_ferrari-sf26-f1-japanese-grand-prix-hamilton---leclerc-.aspx",
-      "product_number": "BBRC332B16DRSET",
-      "scale": "1/43",
-      "year": "2026",
-      "model": "SF-26",
-      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/AOuMesmp/[Miniatura]BBRC332B16DRSET_3.jpg.aspx",
-      "availability": ""
-    },
     "bbr-bbrc332c16": {
       "product_id": "bbr-bbrc332c16",
       "source": "bbr",
@@ -877,19 +864,6 @@
       "model": "SF-26",
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/Dtj9wPp5/[Miniatura]7.jpg.aspx",
       "availability": "Pre-order"
-    },
-    "bbr-bbrmin43212": {
-      "product_id": "bbr-bbrmin43212",
-      "source": "bbr",
-      "manufacturer": "BBR",
-      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Chinese GP 2026",
-      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43212_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-chinese-gp-2026.aspx",
-      "product_number": "BBRMIN43212",
-      "scale": "1/43",
-      "year": "2026",
-      "model": "Mercedes",
-      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/KjlDa19v/[Miniatura]BBRMIN43212_3.jpg.aspx",
-      "availability": ""
     },
     "burago-183284": {
       "product_id": "burago-183284",
@@ -12107,14 +12081,11 @@
     }
   },
   "changes": {
-    "added": [
+    "added": [],
+    "changed": [],
+    "removed": [
+      "bbr-bbrc332b16drset",
       "bbr-bbrmin43212"
-    ],
-    "changed": [
-      "minichamps-019a8919c2d1721ea132b269f7b78c26",
-      "spark-64S120",
-      "spark-64S121"
-    ],
-    "removed": []
+    ]
   }
 }
