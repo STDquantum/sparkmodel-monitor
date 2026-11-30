@@ -8,11 +8,10 @@ import argparse
 from collections import defaultdict, deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from paths import ROOT, DOCS, STATE_FILE
+from paths import ROOT, DOCS, STATE_FILE, CATALOG_FILE, UPDATES_FILE
 
-CATALOG = DOCS / "catalog.json"
-REPORT = DOCS / "updates.json"
-REPORT_JS = DOCS / "updates.js"
+CATALOG = CATALOG_FILE
+REPORT = UPDATES_FILE
 PRODUCT_UPDATED = DOCS / "product-updated.js"
 BASE_REF = "HEAD"
 
@@ -33,11 +32,7 @@ def digest(data):
     return hashlib.sha256(data).hexdigest() if data is not None else None
 
 
-def write_report_js(history):
-    """Publish the report as a script as well as JSON so file:// previews work."""
-    payload = json.dumps(history, ensure_ascii=False, separators=(",", ":"))
-    payload = payload.replace("</", "<\\/")
-    REPORT_JS.write_text(f"window.MODEL_UPDATES={payload};\n", encoding="utf-8")
+def publish_web():
     import shards
     shards.publish()
 
@@ -161,7 +156,9 @@ def previous_snapshot():
 
 def publish():
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    old_catalog = old_json("docs/catalog.json", {"products": []})
+    old_catalog = old_json("data/catalog.json", None)
+    if old_catalog is None:
+        old_catalog = old_json("docs/catalog.json", {"products": []})
     previous = {item["id"]: item for item in old_catalog.get("products", [])}
     current = {item["id"]: item for item in catalog["products"]}
     old_state = previous_snapshot().get("items", {})
@@ -187,7 +184,7 @@ def publish():
         history = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.exists() else {"updates": []}
         prune_old_images(history)
         REPORT.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        write_report_js(history)
+        publish_web()
         print("No catalogue changes; update report unchanged")
         return
     catalog_text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
@@ -200,7 +197,7 @@ def publish():
     history["updates"].insert(0, {"date": catalog["generated_at"], "entries": entries})
     record_product_updates(entries, catalog["generated_at"])
     REPORT.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    write_report_js(history)
+    publish_web()
     print(f"Published update report: {len(entries)} products")
 
 

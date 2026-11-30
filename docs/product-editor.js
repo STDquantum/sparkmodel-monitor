@@ -1,5 +1,8 @@
+(async()=>{
 const form=document.querySelector('#editor'),list=document.querySelector('#list'),status=document.querySelector('#status');
-let catalog=window.MODEL_CATALOG,selectedId='',removed=new Set(),uploads=[],dirty=false;
+form.inert=true;
+let catalog=await SiteData.open('catalog');await SiteData.hydrate(catalog.products);form.inert=false;
+let selectedId='',removed=new Set(),uploads=[],dirty=false;
 const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const model=p=>p.properties?.['Product number']||p.model||'';
 const fixedProperties=new Set(['Year','Manufacturer','Scale','Product number','Availability','Properties','__proto__','constructor','prototype']);
@@ -40,3 +43,5 @@ form.onsubmit=async event=>{
   try{const payload={...Object.fromEntries(new FormData(form)),extraProperties:extraProperties(),id:selectedId,removeImages:[...removed],uploads:await Promise.all(uploads.map(item=>readFile(item.file)))};const response=await fetch('/api/products',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});if(!response.ok)throw Error(await response.text());const result=await response.json();catalog=result.catalog;dirty=false;const top=window.scrollY;openProduct(result.id);window.scrollTo({top,behavior:'instant'});status.textContent='已保存。刷新主网页即可查看。'}catch(error){status.textContent='保存失败：'+error.message}finally{document.querySelector('#save').disabled=false}
 };
 window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});renderList();
+
+})().catch(error=>{document.querySelector('#status').textContent='商品数据加载失败：'+error.message});

@@ -1,58 +1,86 @@
-/* JSON over HTTP; script twins keep direct file:// browsing working. */
+/* The same versioned JS files serve HTTPS, localhost and direct file:// browsing. */
 window.SiteData=(()=>{
   const pending=new Map();
+  let tocTask;
   function normalize(data){
     if(typeof data==='string')return data.replace(/^1\/0([258])$/, '1/$1');
     if(data&&typeof data==='object')for(const key of Object.keys(data))data[key]=normalize(data[key]);
     return data;
   }
+  function script(path,revision){
+    const cacheKey=path+'?v='+revision;
+    if(pending.has(cacheKey))return pending.get(cacheKey);
+    const task=new Promise((resolve,reject)=>{
+      const tag=document.createElement('script');
+      tag.src=path+'?v='+encodeURIComponent(revision);
+      if(window.DATA_SHARDS)delete window.DATA_SHARDS[path];
+      const timer=setTimeout(()=>finish(Error('Loading timed out: '+path)),30000);
+      function finish(error){
+        clearTimeout(timer);tag.remove();
+        const data=window.DATA_SHARDS?.[path];
+        if(error||!data)reject(error||Error('Missing data: '+path));else resolve(normalize(data));
+      }
+      tag.onload=()=>finish();tag.onerror=()=>finish(Error('Cannot load: '+path));
+      document.head.append(tag);
+    }).catch(error=>{pending.delete(cacheKey);throw error});
+    pending.set(cacheKey,task);return task;
+  }
+  function toc(){
+    return tocTask||(tocTask=script('toc.js',Date.now()).then(data=>{
+      if(data.version!==4)throw Error('Unsupported TOC version');return data;
+    }).catch(error=>{tocTask=null;throw error}));
+  }
   function load(path){
-    if(pending.has(path))return pending.get(path);
-    const task=(location.protocol==='file:'?new Promise((resolve,reject)=>{
-      const script=document.createElement('script');script.src=path.replace(/\.json$/,'.js');
-      script.onload=()=>{script.remove();const data=window.DATA_SHARDS?.[path];data?resolve(data):reject(Error('Missing data: '+path))};
-      script.onerror=()=>{script.remove();reject(Error('Cannot load: '+path))};document.head.append(script);
-    }):fetch(path,{cache:path==='toc.json'?'no-cache':'default'}).then(response=>{
-      if(!response.ok)throw Error('Cannot load: '+path);return response.json();
-    })).then(normalize).catch(error=>{pending.delete(path);throw error});
-    pending.set(path,task);return task;
+    if(path==='toc.js')return toc();
+    return toc().then(data=>{
+      const revision=data.revisions[path];
+      if(!revision)throw Error('Unknown shard: '+path);
+      return script(path,revision);
+    });
   }
-  let toc;
-  function unpack(data){
-    if(!data.packed)return data;
-    function decode(value){
-      if(typeof value==='number')return data.strings[value];
-      if(!value||typeof value!=='object')return value;
-      if('$number' in value)return value.$number;
-      if('$object' in value)return Object.fromEntries(Object.entries(value.$object).map(([key,item])=>[key,decode(item)]));
-      if(Array.isArray(value))return value.map(decode);
-      return Object.fromEntries(Object.entries(value).map(([key,item])=>[key,decode(item)]));
+  const datasets=new Map();
+  async function open(kind){
+    if(datasets.has(kind))return datasets.get(kind);
+    const manifest=await toc();
+    if(datasets.has(kind))return datasets.get(kind);
+    let data;
+    if(kind==='catalog'){
+      const byId=new Map();
+      for(const part of manifest.catalog)for(const id of part.keys)byId.set(id,{id,name:'',properties:{},images:[],_shard:part.data});
+      data={generated_at:manifest.generated_at,facets:manifest.facets.catalog,products:manifest.product_order.map(id=>byId.get(id)).filter(Boolean)};
+      data.byId=byId;
+    }else{
+      const runs=manifest.runs.map(run=>({...run,entries:Array.from({length:run.entry_count},(_,order)=>({name:'',fields:[],images:{},_runKey:run._key,_entryOrder:order}))}));
+      const byKey=new Map(runs.map(run=>[run._key,run]));
+      for(const part of manifest.updates)for(const [runKey,ranges] of Object.entries(part.runs))for(const [first,last] of ranges)for(let order=first;order<=last;order++)byKey.get(runKey).entries[order]._shard=part.data;
+      data={updates:runs,facets:manifest.facets.updates,byKey};
     }
-    return decode(data.packed);
+    datasets.set(kind,data);return data;
   }
-  const index=kind=>(toc||(toc=load('toc.json').catch(error=>{toc=null;throw error}))).then(async data=>{
-    const paths=Array.isArray(data[kind])?data[kind]:[data[kind]];
-    const parts=(await Promise.all(paths.map(load))).map(unpack);
-    if(kind==='catalog')return {generated_at:parts[0].generated_at,products:parts.flatMap(part=>part.products)};
-    if(parts[0].updates)return {updates:parts[0].updates.map(run=>({...run,entries:run.entries.map((entry,index)=>({...entry,_shard:run._shard,_offset:index}))}))};
-    const runs=parts[0].runs.map(run=>({...run,entries:[]}));
-    for(const entry of parts.flatMap(part=>part.entries))runs[entry._run].entries.push(entry);
-    return {updates:runs};
-  });
-  async function hydrate(products){
-    const paths=[...new Set(products.map(p=>p._shard).filter(Boolean))];
-    const batches=await Promise.all(paths.map(load));
-    const full=new Map(batches.flatMap(batch=>batch.products).map(p=>[String(p.id),p]));
-    for(const product of products){const detail=full.get(String(product.id));if(detail){Object.assign(product,detail);delete product._shard}}
-  }
-  async function hydrateUpdates(entries){
-    const paths=[...new Set(entries.map(entry=>entry._shard).filter(Boolean))];
-    const batches=new Map(await Promise.all(paths.map(async path=>[path,await load(path)])));
-    for(const entry of entries){
-      if(!entry._shard)continue;
-      const detail=batches.get(entry._shard).entries[entry._offset];
-      Object.assign(entry,detail);delete entry._shard;delete entry._offset;
+  async function bundle(path,kind){
+    const data=await open(kind),full=await load(path);
+    if(kind==='catalog'){
+      for(const [id,product] of Object.entries(full.items)){
+        const target=data.byId.get(id);if(target){Object.assign(target,product);delete target._shard}
+      }
+    }else{
+      for(const record of Object.values(full.items)){
+        const target=data.byKey.get(record.run)?.entries[record.order];
+        if(target){Object.assign(target,record.entry);target.brand=record.entry.brand||record.brand||'';delete target._shard}
+      }
     }
   }
-  return {load,index,hydrate,hydrateUpdates};
+  async function hydrate(items){
+    await Promise.all([...new Set(items.map(item=>item._shard).filter(Boolean))].map(path=>bundle(path,'catalog')));
+  }
+  async function hydrateUpdates(items){
+    await Promise.all([...new Set(items.map(item=>item._shard).filter(Boolean))].map(path=>bundle(path,'updates')));
+  }
+  async function ensureAll(kind){
+    const manifest=await toc();
+    await Promise.all(manifest[kind].map(part=>bundle(part.data,kind)));
+  }
+  // Cached older HTML expects complete records from this former API; no index files are used.
+  async function index(kind){const data=await open(kind);await ensureAll(kind);return data}
+  return {load,open,hydrate,hydrateUpdates,ensureAll,index};
 })();

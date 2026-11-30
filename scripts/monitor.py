@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json
 import carmodel
-from paths import STATE_FILE, DOCS
+from paths import STATE_FILE, DOCS, CATALOG_FILE
 import os
 import re
 import sys
@@ -61,7 +61,6 @@ SPARK_SHOP_2025_SEARCHES = ("VCARB 02", "RB21")
 def spark_shop_url(search, page=1):
     return f"{SPARK_SHOP_BASE_URL}search?{urlencode({'search': search, 'p': page})}"
 
-CATALOG_FILE = DOCS / "catalog.json"
 USER_AGENT = "sparkmodel-monitor/1.0 (+GitHub Actions)"
 _MINICHAMPS_OPENER = build_opener(HTTPCookieProcessor(CookieJar()))
 _MINICHAMPS_LOCK = RLock()

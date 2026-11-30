@@ -17,11 +17,9 @@ from urllib.request import Request, urlopen
 
 import monitor
 import manual_products
-from paths import DOCS
+from paths import DOCS, CATALOG_FILE
 
 IMAGES = DOCS / "images"
-CATALOG_FILE = DOCS / "catalog.json"
-CATALOG_SCRIPT_FILE = DOCS / "catalog.js"
 
 
 class DetailParser(HTMLParser):
@@ -529,8 +527,6 @@ def build_catalog(source=None):
 
     catalog = {"generated_at": datetime.now(timezone.utc).isoformat(), "products": [products[key] for key in sorted(products)]}
     CATALOG_FILE.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    catalog_data = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
-    CATALOG_SCRIPT_FILE.write_text(f"window.MODEL_CATALOG={catalog_data};\n", encoding="utf-8")
     remove_unused_images(catalog["products"])
     manual_products.sync_hashes(catalog)
     import shards

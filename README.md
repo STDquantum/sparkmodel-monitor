@@ -2,7 +2,7 @@
 
 采集 Spark、Looksmart、Minichamps 和 Carmodel（Burago）的 Formula 1 车模信息，整理商品属性、详情和图片，生成支持本地浏览与 GitHub Pages 发布的静态目录。项目提供商品搜索、条件筛选、图片查看、手动编辑、日期标注和钉钉通知功能。
 
-采集程序与本地服务使用 Python 标准库，网页使用 HTML、CSS 和 JavaScript。Carmodel 的可见浏览器验证模式额外使用 Playwright 和本机 Chrome / Edge。
+HTTP 采集与本地服务使用 Python 标准库，网页使用 HTML、CSS 和 JavaScript。Carmodel 的可见浏览器验证模式使用 Playwright 和本机 Chrome / Edge。
 
 ## 本地使用
 
@@ -33,9 +33,13 @@ python scripts/serve_local.py --page index.html
 
 [商品目录](docs/index.html)与[差异记录](docs/updates.html)支持直接打开 HTML 文件浏览。商品管理的保存接口由本地服务提供。
 
-浏览页面通过统一的 `docs/toc.json` 定位数据。商品目录和差异记录先加载完整搜索索引，正文随向下滚动自动追加，保留已显示的内容，无需翻页或逐批点击。搜索与筛选覆盖全部商品和历史记录；报告目录用于直接跳转到指定批次，随后继续向下加载。加载失败时可以点击重试。页面不再加载完整的 `catalog.js`、`updates.js` 或重复请求完整 JSON。
+浏览页面通过 `docs/toc.js` 定位商品和更新记录。页面打开时加载目录与当前内容所需的详情分片，向下滚动时继续追加正文。搜索、筛选和按商品属性排序会读取该页面的全部分片，结果覆盖全部商品或历史记录，已读取的数据由缓存复用。报告目录支持跳转到指定批次，加载失败时提供重试入口。
 
-分片位于 `docs/data/`，商品详情、更新详情和搜索索引均按 UTF-8 JSON 文件大小打包，默认每片不超过 512 KiB（`scripts/shards.py` 中的 `SHARD_BYTES`）。更新记录可以跨批次共用分片，同一批次也可以跨分片；单条记录超过上限时独立存放，保持内容完整。页面每次追加的条数与文件分片边界独立。文件名包含内容哈希，内容不变时沿用浏览器缓存；每份 JSON 配有 JS 副本以支持 `file://` 浏览。采集、差异报告生成及本地商品保存会自动更新 TOC 和分片并清理不再引用的旧分片；手动修改源数据文件后，运行 `python scripts/shards.py` 重新生成。发布时需包含完整的 `docs/`。
+分片位于 `docs/data/`，按实际 UTF-8 JS 文件大小打包，默认上限为 512 KiB，由 `scripts/shards.py` 中的 `SHARD_BYTES` 配置。每个分片具有固定片号和成员。商品修改、删除作用于所属分片，新增商品写入活动尾片。更新历史按时间顺序分配稳定的批次和记录标识，新批次追加到活动尾片，历史图片清理作用于相关记录所在的分片。分片增长超过上限时进行局部拆分，单条记录超过上限时独立存放。
+
+网页数据由 `catalog/` 商品分片、`updates/` 更新分片和 TOC 组成。TOC 保存片号、记录定位与数量、批次顺序、筛选选项和版本号，更新记录的位置用批次内的连续范围表示。浏览器通过版本查询参数管理缓存，并依据 TOC 组织商品和批次的展示顺序。生成文件按内容变化写入，生成时间记录在 TOC 中。页面每次追加的条数与分片的文件大小分别控制。
+
+采集、差异报告生成及本地商品保存会自动维护分片与目录引用，并清理失去引用的分片文件。`data/catalog.json` 和 `data/updates.json` 保存完整采集目录与更新历史，用于本地生成脚本和 Git 基线比较。手动修改源数据后，运行 `python scripts/shards.py` 生成网页数据。站点发布内容为完整的 `docs/` 目录。】
 
 ## 目录功能
 
@@ -90,21 +94,21 @@ python scripts/refresh_carmodel.py --build
 | --- | --- |
 | 默认参数 | 采集配置范围内的 Carmodel 商品，保存商品快照 |
 | `--build` | 生成商品详情、图片、目录及差异记录 |
-| `--browser` | 从启动起使用可见浏览器；不指定时仅在遇到 Cloudflare 验证后自动切换 |
-| `--http-only` | 禁用浏览器模式，使用纯 HTTP 请求 |
+| `--browser` | 从启动起使用可见浏览器；默认在遇到 Cloudflare 验证时自动切换 |
+| `--http-only` | 使用纯 HTTP 请求 |
 | `--browser-channel msedge` | 使用 Edge；默认使用 Chrome |
 | `--verification-timeout 120` | 等待验证或页面正常显示的最长秒数，默认 120 秒；超时停止 |
 
-默认本地刷新遇到 Cloudflare 验证时会弹出独立 Chrome 窗口，暂停采集。请手动完成验证，等正常商品页面显示后脚本会自动继续；再次遇到验证时仍会等待手动操作。整个任务的页面和图片共用该浏览器会话，请保持窗口打开。关闭窗口或在终端按 `Ctrl+C` 可取消；列表未采集完成时不会保存部分列表。
+本地刷新遇到 Cloudflare 验证时会打开独立 Chrome 窗口，并等待用户完成验证。商品页面显示后，脚本继续采集；采集过程中出现验证时进入相同的等待流程。页面与图片请求共用浏览器会话，采集期间保持窗口打开。完整列表采集结束后保存快照，关闭窗口或在终端按 `Ctrl+C` 可结束任务。
 
-首次使用需在运行脚本的同一个 Python 环境安装依赖（已有 Chrome / Edge 时无需下载额外浏览器）：
+浏览器模式使用本机 Chrome / Edge，Playwright 安装在运行脚本的 Python 环境中：
 
 ```powershell
 python -m pip install playwright
 python scripts/refresh_carmodel.py --build --browser
 ```
 
-双击 `更新比美高.bat` 同样支持自动弹出验证。脚本先按普通方式启动本机 Chrome / Edge，再通过仅限本机的调试端口连接；沿用浏览器实际的语言、User-Agent 和图形环境，不覆盖网页 API。会话使用 `.carmodel-browser/native-chrome/` 或 `native-msedge/` 专用目录，保留旧目录及日常浏览器的数据。专用目录已加入 Git 忽略；请勿同时启动多个比美高刷新任务。页面请求串行进行，间隔至少 3 秒。此模式不会自动解验证码，是否放行仍由 Carmodel 决定；默认等待超过 120 秒会停止，避免一直循环验证。
+双击 `更新比美高.bat` 支持同样的浏览器验证流程。脚本启动本机 Chrome / Edge，通过本机调试端口连接浏览器。会话数据位于 `.carmodel-browser/native-chrome/` 或 `.carmodel-browser/native-msedge/`，每个专用目录供一个刷新任务使用，Git 忽略规则覆盖这些目录。页面请求按串行执行，间隔至少 3 秒。验证由用户在浏览器中完成，等待时间由 `--verification-timeout` 控制，默认 120 秒，超时结束任务。
 
 Carmodel 使用 Encyclopedia（`enc=1`）检索，覆盖符合年份、品牌和车型条件的各类商品状态，支持分页与 Show all。商品以 Carmodel ID 去重，货号、比例和套装作为商品信息保存。`Catalogue` 对应目录收录状态，`Expected release` 保存来源提供的季度信息。
 
@@ -127,8 +131,8 @@ python scripts/updates.py
 | 脚本 | 职责 | 输出 |
 | --- | --- | --- |
 | `scripts/monitor.py` | 检索来源商品，比较列表、封面、Availability 和适用商品的 Shop 图库，发送钉钉通知 | `data/state.json` |
-| `scripts/catalog.py` | 读取快照，采集详情与图片，生成商品目录并整理图片引用 | `docs/catalog.json`、`docs/catalog.js`、`docs/images/` |
-| `scripts/updates.py` | 比较目录与 Git 基线，生成商品字段及图片的差异记录 | `docs/updates.json`、`docs/updates.js` |
+| `scripts/catalog.py` | 读取快照，采集详情与图片，生成商品目录并整理图片引用 | `data/catalog.json`、`docs/data/`、`docs/images/` |
+| `scripts/updates.py` | 比较目录与 Git 基线，生成商品字段及图片的差异记录 | `data/updates.json`、`docs/data/`、`docs/toc.js` |
 
 钉钉通知覆盖初始化及商品差异，每类最多展开 20 件商品。通知成功是对应快照写入的条件。检索失败、详情抓取失败及空图库使用快照或目录中的对应数据，运行输出提供失败信息。
 
@@ -182,7 +186,7 @@ Spark 与 Sparkmodelshop 按货号去重，Spark 官网条目具有优先级。S
 
 `Monitor Spark Models` 工作流支持定时触发与手动 **Run workflow**，调度间隔为 10 分钟，单次任务上限为 30 分钟，同组任务采用排队方式。
 
-云端采集来源为 Spark、Looksmart 和 Minichamps，Carmodel 数据取自仓库。目录与差异记录的生成条件为 `data/state.json` 与仓库存在差异。工作流将 `data/state.json` 与 `docs/` 中的差异提交并推送，所需权限为 `contents: write`，提交行为受分支保护规则约束。
+云端采集来源为 Spark、Looksmart 和 Minichamps，Carmodel 数据取自仓库。`data/state.json` 出现差异时，工作流生成商品目录与差异记录，并使用 `contents: write` 权限提交、推送 `data/` 和 `docs/` 中的变动。
 
 ### 静态站点配置
 
@@ -199,15 +203,14 @@ GitHub Pages 的发布内容为仓库中的完整 `docs/` 目录。在 **Setting
 | `scripts/catalog.py` | 详情采集、图片下载与目录生成 |
 | `scripts/carmodel.py` / `scripts/refresh_carmodel.py` | Carmodel 解析与 Burago 本地采集 |
 | `scripts/updates.py` | Git 基线比较与差异记录生成 |
-| `scripts/shards.py` / `docs/toc.json` | 统一数据目录、搜索索引与分片生成 |
+| `scripts/shards.py` / `docs/toc.js` | 统一数据目录、稳定增量分片与版本管理 |
 | `docs/data-loader.js` / `docs/data/` | 按需加载、缓存与静态分片 |
 | `浏览目录.bat` / `管理商品与时间.bat` / `更新比美高.bat` | Windows 操作入口 |
 | `scripts/serve_local.py` / `scripts/run_local.bat` | 本地服务与共享启动逻辑 |
 | `scripts/manual_products.py` | 手动商品合并、校验与图片指纹管理 |
 | `docs/index.html` / `docs/updates.html` | 商品目录与差异记录页面 |
 | `docs/annotate.html` / `docs/product-editor.html` | 日期标注入口与商品管理页面 |
-| `docs/catalog.json` / `docs/catalog.js` | 采集目录与网页数据 |
-| `docs/updates.json` / `docs/updates.js` | 差异记录与网页数据 |
+| `data/catalog.json` / `data/updates.json` | 完整采集目录与更新历史，供生成脚本和 Git 基线比较使用 |
 | `docs/images/` | 采集图片 |
 | `docs/manual-products.js` / `docs/manual-images/` | 手动商品数据与上传图片 |
 | `docs/product-times.js` | 以货号索引的日期字段 |

@@ -7,7 +7,7 @@ import re
 import uuid
 from pathlib import Path
 
-from paths import DOCS
+from paths import DOCS, CATALOG_FILE
 FILE = DOCS / 'manual-products.js'
 
 def read_data():
@@ -25,7 +25,7 @@ def image_hash(src):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def sync_hashes(catalog=None, data=None):
-    catalog = catalog or json.loads((DOCS / 'catalog.json').read_text(encoding='utf-8'))
+    catalog = catalog or json.loads(CATALOG_FILE.read_text(encoding='utf-8'))
     data = data if data is not None else read_data()
     sources = {src for p in catalog['products'] for src in p.get('images', [])}
     sources.update(src for entry in data['entries'].values() for src in entry.get('images', []))
@@ -59,7 +59,7 @@ def merge(catalog, data):
     return result
 
 def save_product(payload):
-    catalog = json.loads((DOCS / 'catalog.json').read_text(encoding='utf-8'))
+    catalog = json.loads(CATALOG_FILE.read_text(encoding='utf-8'))
     data = read_data()
     effective = merge(catalog, data)['products']
     product_id = str(payload.get('id') or '')

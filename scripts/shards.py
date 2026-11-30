@@ -1,127 +1,202 @@
-"""Publish a shared TOC, small search indexes and cacheable detail shards."""
+"""Publish JS-only data with stable shard membership and no duplicate indexes."""
 import hashlib
 import json
 import re
+from collections import defaultdict
 
-from paths import DOCS
+from paths import DOCS, CATALOG_FILE, UPDATES_FILE
 import manual_products
 
 SHARD_BYTES = 512 * 1024
+VERSION = 4
 
 
-def payload_bytes(data):
-    return len(json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode('utf-8')) + 1
+def compact(data):
+    return json.dumps(data, ensure_ascii=False, separators=(',', ':'))
 
 
-def batches(items, wrap, limit=SHARD_BYTES):
-    """Bound the actual UTF-8 JSON size, keeping individual records intact."""
-    start = 0
-    while start < len(items):
-        low, high = start + 1, len(items)
-        if payload_bytes(wrap(items[start:low])) > limit:
-            yield items[start:low]  # One oversized record must remain readable.
-            start = low
-            continue
+def source(path, data):
+    return ('window.DATA_SHARDS=window.DATA_SHARDS||{};window.DATA_SHARDS['
+            + compact(path) + ']=' + compact(data).replace('</', '<\\/') + ';\n')
+
+
+def read_script(path):
+    text = (DOCS / path).read_text(encoding='utf-8')
+    marker = f'window.DATA_SHARDS[{compact(path)}]='
+    if marker not in text:
+        raise ValueError(f'Invalid shard: {path}')
+    return json.loads(text.split(marker, 1)[1].strip().removesuffix(';'))
+
+
+def write_script(path, data):
+    payload = source(path, data)
+    destination = DOCS / path
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if not destination.exists() or destination.read_text(encoding='utf-8') != payload:
+        temporary = destination.with_suffix('.js.tmp')
+        temporary.write_text(payload, encoding='utf-8', newline='\n')
+        temporary.replace(destination)
+    return hashlib.sha256(payload.encode('utf-8')).hexdigest()[:20]
+
+
+def stable_groups(kind, records, previous, revisions):
+    """Keep old members; fill only the active tail; split only overflowing shards."""
+    descriptors = previous.get(kind, [])
+    next_id = previous.get('next_ids', {}).get(kind, 1)
+    head = previous.get('heads', {}).get(kind)
+    groups, known = [], set()
+
+    def allocate():
+        nonlocal next_id
+        value = f'{next_id:06d}'
+        next_id += 1
+        return value
+
+    def data_path(group_id):
+        return f'data/{kind}/{group_id}.js'
+
+    def fits(group_id, keys):
+        payload = {'items': {key: records[key] for key in keys}}
+        return len(source(data_path(group_id), payload).encode('utf-8')) <= SHARD_BYTES
+
+    def prefix(group_id, keys):
+        low, high = 1, len(keys)
         while low < high:
             middle = (low + high + 1) // 2
-            if payload_bytes(wrap(items[start:middle])) <= limit:
+            if fits(group_id, keys[:middle]):
                 low = middle
             else:
                 high = middle - 1
-        yield items[start:low]
-        start = low
+        return low  # A single oversized record stays intact.
 
+    for descriptor in descriptors:
+        group_id = descriptor['id']
+        old_keys = list(read_script(descriptor['data'])['items'])
+        keys = [key for key in old_keys if key in records]
+        known.update(keys)
+        last_id = group_id
+        while keys:
+            count = prefix(last_id, keys)
+            groups.append({'id': last_id, 'keys': keys[:count]})
+            keys = keys[count:]
+            if keys:
+                last_id = allocate()
+        if head == group_id:
+            head = last_id if old_keys and any(key in records for key in old_keys) else None
 
-def index_parts(items, key, metadata=None):
-    wrap = lambda batch: pack({**(metadata or {}), key: batch})
-    return [shard('indexes', wrap(batch)) for batch in batches(items, wrap)] or [shard('indexes', wrap([]))]
-
-
-def pack(data):
-    """Intern repeated strings in search indexes (names, URLs and properties)."""
-    strings, positions = [], {}
-
-    def encode(value):
-        if isinstance(value, str):
-            if value not in positions:
-                positions[value] = len(strings)
-                strings.append(value)
-            return positions[value]
-        if isinstance(value, bool) or value is None:
-            return value
-        if isinstance(value, (int, float)):
-            return {'$number': value}
-        if isinstance(value, list):
-            return [encode(item) for item in value]
-        result = {key: encode(item) for key, item in value.items()}
-        return {'$object': result} if '$number' in result or '$object' in result else result
-
-    encoded = encode(data)
-    return {'strings': strings, 'packed': encoded}
-
-
-def write_data(path, data):
-    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
-    path.parent.mkdir(parents=True, exist_ok=True)
-    key = path.relative_to(DOCS).as_posix()
-    contents = {
-        path: payload + '\n',
-        path.with_suffix('.js'): 'window.DATA_SHARDS=window.DATA_SHARDS||{};window.DATA_SHARDS['
-        + json.dumps(key) + ']=' + payload.replace('</', '<\\/') + ';\n',
-    }
-    for destination, text in contents.items():
-        if destination.exists() and destination.read_text(encoding='utf-8') == text:
+    pending = [key for key in records if key not in known]
+    while pending:
+        tail = next((group for group in groups if group['id'] == head), None)
+        if tail is None:
+            head = allocate()
+            tail = {'id': head, 'keys': []}
+            groups.append(tail)
+        combined = tail['keys'] + pending
+        count = prefix(head, combined)
+        added = count - len(tail['keys'])
+        if added <= 0:
+            head = None
             continue
-        temporary = destination.with_suffix(destination.suffix + '.tmp')
-        temporary.write_text(text, encoding='utf-8', newline='\n')
-        temporary.replace(destination)
-    return key
+        tail['keys'] = combined[:count]
+        pending = pending[added:]
+        if pending:
+            head = None
 
-
-def shard(kind, data):
-    payload = json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
-    name = hashlib.sha256(payload).hexdigest()[:20]
-    return write_data(DOCS / 'data' / kind / (name + '.json'), data)
+    result = []
+    for group in groups:
+        path = data_path(group['id'])
+        revisions[path] = write_script(path, {'items': {key: records[key] for key in group['keys']}})
+        descriptor = {'id': group['id'], 'data': path}
+        if kind == 'catalog':
+            descriptor['keys'] = group['keys']
+        else:
+            spans = defaultdict(list)
+            for key in group['keys']:
+                record = records[key]
+                ranges = spans[record['run']]
+                if ranges and ranges[-1][1] + 1 == record['order']:
+                    ranges[-1][1] = record['order']
+                else:
+                    ranges.append([record['order'], record['order']])
+            descriptor['runs'] = dict(spans)
+        result.append(descriptor)
+    return result, head, next_id
 
 
 def publish():
-    catalog = manual_products.merge(
-        json.loads((DOCS / 'catalog.json').read_text(encoding='utf-8')),
-        manual_products.read_data())
-    history = json.loads((DOCS / 'updates.json').read_text(encoding='utf-8')) if (DOCS / 'updates.json').exists() else {'updates': []}
-    products = catalog['products']
-    summaries = []
-    for batch in batches(products, lambda batch: {'products': batch}):
-        path = shard('catalog', {'products': batch})
-        for product in batch:
-            summaries.append({**{key: value for key, value in product.items() if key != 'image_urls'}, 'images': product.get('images', [])[:1],
-                              'image_count': len(product.get('images', [])), '_shard': path})
-    brands = {str(p['id']): p.get('brand', '') for p in products}
-    runs = [{key: value for key, value in run.items() if key != 'entries'} for run in history['updates']]
-    records = [(run_index, entry) for run_index, run in enumerate(history['updates']) for entry in run.get('entries', [])]
-    entries = []
-    for batch in batches(records, lambda batch: {'entries': [entry for _, entry in batch]}):
-        path = shard('updates', {'entries': [entry for _, entry in batch]})
-        for offset, (run_index, entry) in enumerate(batch):
-            summary = {key: entry[key] for key in ('id', 'name', 'url', 'type', 'product_number', 'scale', 'brand') if key in entry}
-            summary['brand'] = entry.get('brand') or brands.get(str(entry.get('id')), '')
-            summary['_search'] = ' '.join(str(field.get(key, '')) for field in entry.get('fields', []) for key in ('field', 'before', 'after'))
-            summary.update(_run=run_index, _shard=path, _offset=offset)
-            entries.append(summary)
-    catalog_index = index_parts(summaries, 'products', {'generated_at': catalog.get('generated_at')})
-    updates_index = index_parts(entries, 'entries', {'runs': runs})
-    write_data(DOCS / 'toc.json', {'version': 2, 'shard_bytes': SHARD_BYTES,
-                                 'catalog': catalog_index, 'updates': updates_index,
-                                 'product_count': len(products), 'run_count': len(runs)})
-    keep = set(catalog_index + updates_index)
-    keep.update(product['_shard'] for product in summaries)
-    keep.update(entry['_shard'] for entry in entries)
-    for kind in ('catalog', 'updates', 'indexes'):
+    previous = read_script('toc.js') if (DOCS / 'toc.js').exists() and '"toc.js"' in (DOCS / 'toc.js').read_text(encoding='utf-8') else {}
+    if previous.get('version') != VERSION:
+        previous = {}
+    catalog = manual_products.merge(json.loads(CATALOG_FILE.read_text(encoding='utf-8')), manual_products.read_data())
+    history = json.loads(UPDATES_FILE.read_text(encoding='utf-8')) if UPDATES_FILE.exists() else {'updates': []}
+    products = {str(product['id']): product for product in catalog['products']}
+    brands = {key: value.get('brand', '') for key, value in products.items()}
+    old_brands = {}
+    for descriptor in previous.get('updates', []):
+        for key, record in read_script(descriptor['data'])['items'].items():
+            old_brands[key] = record.get('brand', '')
+
+    def brand_of(entry, key):
+        number = str(entry.get('id', ''))
+        prefix = number.split('-', 1)[0].lower()
+        return entry.get('brand') or brands.get(number) or old_brands.get(key) or {
+            'bbr': 'BBR', 'burago': 'Burago', 'minichamps': 'Minichamps', 'spark': 'Spark', 'looksmart': 'Looksmart',
+        }.get(prefix, '')
+
+    # Count duplicate dates oldest first: prepending never renumbers existing runs.
+    date_counts, run_meta, entries = defaultdict(int), [], {}
+    for run in reversed(history['updates']):
+        date = run['date']
+        occurrence = date_counts[date]
+        date_counts[date] += 1
+        run_key = hashlib.sha256(f'{date}/{occurrence}'.encode()).hexdigest()[:24]
+        run_meta.append({**{key: value for key, value in run.items() if key != 'entries'}, '_key': run_key, 'entry_count': len(run.get('entries', []))})
+        product_counts = defaultdict(int)
+        for order, entry in enumerate(run.get('entries', [])):
+            product_id = str(entry.get('id', ''))
+            occurrence = product_counts[product_id]
+            product_counts[product_id] += 1
+            key = hashlib.sha256(f'{run_key}/{product_id}/{occurrence}'.encode()).hexdigest()[:24]
+            entries[key] = {'run': run_key, 'order': order, 'entry': entry, 'brand': brand_of(entry, key)}
+
+    revisions, heads, next_ids, manifests = {}, {}, {}, {}
+    for kind, records in [('catalog', products), ('updates', entries)]:
+        manifests[kind], heads[kind], next_ids[kind] = stable_groups(kind, records, previous, revisions)
+
+    def facets(rows, catalog_rows=False):
+        years, brands_set, scales, availability = set(), set(), set(), set()
+        for row in rows:
+            entry = row if catalog_rows else row['entry']
+            props = entry.get('properties', {})
+            match = re.search(r'\b20\d{2}\b', entry.get('name', ''))
+            year = props.get('Year') if catalog_rows else None
+            if year or match: years.add(str(year or match.group()))
+            brand = entry.get('brand', '') if catalog_rows else row['brand']
+            if brand: brands_set.add(brand)
+            scale = props.get('Scale', '') if catalog_rows else entry.get('scale', '')
+            if scale: scales.add(scale)
+            if entry.get('availability'): availability.add(entry['availability'])
+        return {'years': sorted(years), 'brands': sorted(brands_set), 'scales': sorted(scales), 'availability': sorted(availability)}
+
+    toc = {'version': VERSION, 'shard_bytes': SHARD_BYTES, 'generated_at': catalog.get('generated_at'),
+           **manifests, 'heads': heads, 'next_ids': next_ids, 'revisions': revisions,
+           'product_order': list(products), 'runs': list(reversed(run_meta)),
+           'facets': {'catalog': facets(products.values(), True), 'updates': facets(entries.values())},
+           'product_count': len(products), 'run_count': len(run_meta)}
+    write_script('toc.js', toc)
+
+    # Remove only generated names; canonical snapshots are outside the web directory.
+    for kind in ('catalog', 'updates', 'indexes', 'catalog-index', 'updates-index'):
         for path in (DOCS / 'data' / kind).glob('*'):
-            if re.fullmatch(r'[0-9a-f]{20}\.(json|js)', path.name):
-                if path.with_suffix('.json').relative_to(DOCS).as_posix() not in keep:
+            if re.fullmatch(r'(?:[0-9a-f]{20}|\d{6})\.(?:js|json)', path.name):
+                if path.relative_to(DOCS).as_posix() not in revisions:
                     path.unlink()
-    print(f'Published TOC: {len(products)} products, {len(runs)} update groups')
+    for kind in ('indexes', 'catalog-index', 'updates-index'):
+        directory = DOCS / 'data' / kind
+        if directory.exists() and not any(directory.iterdir()):
+            directory.rmdir()
+    (DOCS / 'toc.json').unlink(missing_ok=True)
+    print(f'Published JS TOC: {len(products)} products, {len(run_meta)} update groups, {len(revisions)} files')
 
 
 if __name__ == '__main__':
