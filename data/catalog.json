@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:42:44.543428+00:00",
+  "generated_at": "2026-11-30T11:52:59.730482+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -17981,7 +17981,7 @@
         "Product number": "117260163",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "in stock",
+        "Availability": "sold out",
         "Brand": "MERCEDES-BENZ",
         "Driver": "RUSSEL, GEORGE",
         "Material": "RESIN",
@@ -17995,7 +17995,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-minichamps-1660026",
@@ -25018,7 +25018,9 @@
       "name": "TGR Haas F1 Team VF-26 No.31 Japanese GP 2026 \nEsteban Ocon",
       "url": "https://www.sparkmodel.com/products/22e051c1-fbd4-4302-85a2-51a3f7bc5f9d",
       "images": [
-        "images/spark-64S122-1.webp"
+        "images/spark-64S122-1.webp",
+        "images/spark-64S122-2.webp",
+        "images/spark-64S122-3.webp"
       ],
       "properties": {
         "Manufacturer": "Haas",
@@ -25044,7 +25046,9 @@
       "name": "TGR Haas F1 Team VF-26 No.87 Japanese GP 2026 \nOliver Bearman",
       "url": "https://www.sparkmodel.com/products/1f920129-c1e6-4db9-86ed-4bb8f8f90cb7",
       "images": [
-        "images/spark-64S123-1.webp"
+        "images/spark-64S123-1.webp",
+        "images/spark-64S123-2.webp",
+        "images/spark-64S123-3.webp"
       ],
       "properties": {
         "Manufacturer": "Haas",

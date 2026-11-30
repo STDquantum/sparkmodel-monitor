@@ -56,7 +56,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-11-29T20:42:43.400069+00:00",
+  "updated_at": "2026-11-30T11:52:51.993575+00:00",
   "total": 1033,
   "items": {
     "bbr-bbr1229c16": {
@@ -6691,7 +6691,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     "minichamps-minichamps-1660026": {
       "name": "ORACLE RED BULL RACING RB22 - MAX VERSTAPPEN - AUSTRALIAN GP 2026",
@@ -9348,7 +9348,7 @@
       "source_id": "22e051c1-fbd4-4302-85a2-51a3f7bc5f9d",
       "name": "TGR Haas F1 Team VF-26 No.31 Japanese GP 2026 \nEsteban Ocon",
       "url": "https://www.sparkmodel.com/products/22e051c1-fbd4-4302-85a2-51a3f7bc5f9d",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c886039f-bec2-4b9e-baae-7b6b26c53a69.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/9825f832-44bc-424f-8f95-7e588dd27d6d.webp",
       "availability": "In development",
       "product_number": "64S122",
       "scale": "1/64",
@@ -9360,7 +9360,7 @@
       "source_id": "1f920129-c1e6-4db9-86ed-4bb8f8f90cb7",
       "name": "TGR Haas F1 Team VF-26 No.87 Japanese GP 2026 \nOliver Bearman",
       "url": "https://www.sparkmodel.com/products/1f920129-c1e6-4db9-86ed-4bb8f8f90cb7",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a6d1f2be-771a-487e-a2f9-cc7c8796f5cb.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/737fd364-3df9-4452-b70b-9fdaf6acba54.webp",
       "availability": "In development",
       "product_number": "64S123",
       "scale": "1/64",
@@ -10572,7 +10572,7 @@
       "source_id": "084643a1-93d9-4137-b315-30881658bf9c",
       "name": "Oracle Red Bull Racing RB22 No.6 8th Chinese GP 2026 \nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/084643a1-93d9-4137-b315-30881658bf9c",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/2dde5867-8ae7-4587-8b94-79c2c3e59c2b.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/8d8d2384-c424-416d-bcf6-907dea2a32bf.webp",
       "availability": "In development",
       "product_number": "S9385",
       "scale": "1/43",
@@ -12082,10 +12082,12 @@
   },
   "changes": {
     "added": [],
-    "changed": [],
-    "removed": [
-      "bbr-bbrc332b16drset",
-      "bbr-bbrmin43212"
-    ]
+    "changed": [
+      "minichamps-minichamps-1660025",
+      "spark-64S122",
+      "spark-64S123",
+      "spark-S9385"
+    ],
+    "removed": []
   }
 }
