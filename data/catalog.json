@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:52:59.730482+00:00",
+  "generated_at": "2026-12-01T17:33:32.518044+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -14600,10 +14600,11 @@
         "Product number": "BBR127D16",
         "Scale": "1/12",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "sold out",
         "Brand": "FERRARI",
         "Driver": "LECLERC, CHARLES",
-        "Material": "RESIN"
+        "Material": "RESIN",
+        "First delivery": "Calendar week 50/2026"
       },
       "description": "",
       "brand": "BBR",
@@ -14612,7 +14613,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-019ef96fba0a735d8e908fc553756c7e",
@@ -14624,10 +14625,11 @@
         "Product number": "BBR127D44",
         "Scale": "1/12",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "sold out",
         "Brand": "FERRARI",
         "Driver": "HAMILTON, LEWIS",
-        "Material": "RESIN"
+        "Material": "RESIN",
+        "First delivery": "Calendar week 50/2026"
       },
       "description": "",
       "brand": "BBR",
@@ -14636,7 +14638,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-019ef970b01873e68b4203b72cdb5098",
@@ -16609,7 +16611,7 @@
         "Product number": "BBR264416",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "FERRARI",
         "Driver": "LECLERC, CHARLES",
         "Material": "DIECAST",
@@ -16623,7 +16625,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-019f62073883733e97e4525dcb1638d6",
@@ -16639,7 +16641,7 @@
         "Product number": "BBR264444",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "FERRARI",
         "Driver": "HAMILTON, LEWIS",
         "Material": "DIECAST",
@@ -16653,7 +16655,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-019f620739ed7085ac9aaed60bd46dcd",
@@ -18773,10 +18775,11 @@
         "Product number": "417260131",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "HAAS",
         "Driver": "OCON, ESTEBAN",
         "Material": "RESIN",
+        "First delivery": "Calendar week 49/2026",
         "Model": "VF-26"
       },
       "description": "",
@@ -18786,7 +18789,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1660056",
@@ -18877,10 +18880,11 @@
         "Product number": "417260187",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "HAAS",
         "Driver": "BEARMAN, OLIVER",
         "Material": "RESIN",
+        "First delivery": "Calendar week 49/2026",
         "Model": "VF-26"
       },
       "description": "",
@@ -18890,7 +18894,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1660060",
@@ -19058,7 +19062,11 @@
       "id": "minichamps-minichamps-1660066",
       "name": "TGR HAAS F1 TEAM VF-26 - OLIVER BEARMAN - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/TGR-HAAS-F1-TEAM-VF-26-OLIVER-BEARMAN-JAPANESE-GP-2026/417260387",
-      "images": [],
+      "images": [
+        "images/minichamps-minichamps-1660066-1.jpg",
+        "images/minichamps-minichamps-1660066-2.jpg",
+        "images/minichamps-minichamps-1660066-3.jpg"
+      ],
       "properties": {
         "Year": "2026",
         "Product number": "417260387",
@@ -19068,6 +19076,7 @@
         "Brand": "HAAS",
         "Driver": "BEARMAN, OLIVER",
         "Material": "RESIN",
+        "First delivery": "Calendar week 51/2026",
         "Model": "VF-26"
       },
       "description": "",
@@ -21842,7 +21851,9 @@
       "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-2nd-monaco-gp-2026-lewis-hamilton/ls18f1085-de",
       "images": [
-        "images/shop-ferrari-LS18F1085-1.webp"
+        "images/shop-ferrari-LS18F1085-1.webp",
+        "images/shop-ferrari-LS18F1085-2.webp",
+        "images/shop-ferrari-LS18F1085-3.webp"
       ],
       "properties": {
         "Year": "2026",
