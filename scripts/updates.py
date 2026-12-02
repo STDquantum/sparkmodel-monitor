@@ -5,10 +5,10 @@ import hashlib
 import json
 import subprocess
 import argparse
-from collections import defaultdict, deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from paths import ROOT, DOCS, STATE_FILE, CATALOG_FILE, UPDATES_FILE
+from image_diff import match_image_hashes
 
 CATALOG = CATALOG_FILE
 REPORT = UPDATES_FILE
@@ -38,19 +38,19 @@ def publish_web():
 
 
 def record_product_updates(entries, timestamp):
-    """Keep the latest report date by product number, using China local dates."""
+    """Keep the latest report timestamp by product number, in China local time."""
     if PRODUCT_UPDATED.exists():
         source = PRODUCT_UPDATED.read_text(encoding="utf-8").strip()
         dates = json.loads(source.removeprefix("window.PRODUCT_UPDATED=").removesuffix(";"))
     else:
         dates = {}
-    day = datetime.fromisoformat(timestamp.replace("Z", "+00:00")).astimezone(
+    updated_at = datetime.fromisoformat(timestamp.replace("Z", "+00:00")).astimezone(
         timezone(timedelta(hours=8))
-    ).date().isoformat()
+    ).isoformat(timespec="seconds")
     for entry in entries:
         number = str(entry.get("product_number") or "").strip().upper()
         if number and entry.get("type") in ("added", "changed"):
-            dates[number] = max(dates.get(number, ""), day)
+            dates[number] = max(dates.get(number, ""), updated_at)
     payload = json.dumps(dict(sorted(dates.items())), ensure_ascii=False, indent=2)
     PRODUCT_UPDATED.write_text(f"window.PRODUCT_UPDATED={payload};\n", encoding="utf-8")
 
@@ -97,18 +97,7 @@ def prune_old_images(history):
 
 
 def compare_images(old, new, old_hashes, new_hashes):
-    positions = defaultdict(deque)
-    for index, value in enumerate(old_hashes):
-        if value:
-            positions[value].append(index)
-    matched = []
-    unmatched_new = []
-    for index, value in enumerate(new_hashes):
-        if value and positions[value]:
-            matched.append((positions[value].popleft(), index))
-        else:
-            unmatched_new.append(index)
-    unmatched_old = sorted(index for remaining in positions.values() for index in remaining)
+    matched, unmatched_old, unmatched_new = match_image_hashes(old_hashes, new_hashes)
     replaced_count = min(len(unmatched_old), len(unmatched_new))
     changed = unmatched_new[:replaced_count]
     added = unmatched_new[replaced_count:]
