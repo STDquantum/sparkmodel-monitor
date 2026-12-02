@@ -1,6 +1,365 @@
 {
   "updates": [
     {
+      "date": "2026-12-02T14:39:49.372456+00:00",
+      "entries": [
+        {
+          "type": "added",
+          "id": "minichamps-640260705",
+          "name": "AUDI REVOLUT F1 TEAM R26 - GABRIEL BORTOLETO - SPAIN GP 2026",
+          "url": "https://www.minichamps.de/en/AUDI-REVOLUT-F1-TEAM-R26-GABRIEL-BORTOLETO-SPAIN-GP-2026/640260705",
+          "product_number": "640260705",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "minichamps-640260727",
+          "name": "AUDI REVOLUT F1 TEAM R26 - NICO HULKENBERG - SPAIN GP 2026",
+          "url": "https://www.minichamps.de/en/AUDI-REVOLUT-F1-TEAM-R26-NICO-HULKENBERG-SPAIN-GP-2026/640260727",
+          "product_number": "640260727",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1659916",
+          "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - KIMI ANTONELLI - WINNER JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETRONAS-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-JAPANESE-GP-2026/417260312",
+          "product_number": "417260312",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Sold out"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "sold out"
+            },
+            {
+              "field": "First delivery",
+              "before": "",
+              "after": "Calendar week 50/2026"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660038",
+          "name": "MERCEDES-AMG PETR. F1 TEAM W17 - KIMI ANTONELLI – WINNER CHINESE GP 2026 W/PITBOARD",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETR.-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-CHINESE-GP-2026-W-PITBOARD/117260212",
+          "product_number": "117260212",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Sold out"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "sold out"
+            },
+            {
+              "field": "First delivery",
+              "before": "",
+              "after": "Calendar week 50/2026"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9364",
+          "name": "Mercedes-AMG PETRONAS F1 Team W17 No.63 4th Japanese GP 2026 \nGeorge Russell\n(With figurine)",
+          "url": "https://www.sparkmodel.com/products/9ce375c7-33c3-496a-a6c3-4ec3f9b62e1e",
+          "product_number": "S9364",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/b767b109-35a7-412b-948d-abaeaa5219b8.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/7f5e5e99-d752-4a6d-9efd-94afa5e70993.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9364-4.webp",
+              "images/spark-S9364-5.webp",
+              "images/spark-S9364-6.webp",
+              "images/spark-S9364-7.webp",
+              "images/spark-S9364-8.webp",
+              "images/spark-S9364-9.webp",
+              "images/spark-S9364-10.webp",
+              "images/spark-S9364-11.webp",
+              "images/spark-S9364-12.webp"
+            ],
+            "changed": [
+              "images/spark-S9364-1.webp",
+              "images/spark-S9364-2.webp",
+              "images/spark-S9364-3.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9364-4.webp": "a05eedd802930b479f5580f86229386fab2650997adc8c1d0b722c14cf81727b",
+              "images/spark-S9364-5.webp": "bb4e6e3212e3403fbf112be11fa0d047def8c575f6b3e7eda40190bcc42e2366",
+              "images/spark-S9364-6.webp": "99e37ea1afc46029698b519dc6cbe6852111b16f54745da62bcb1cede58e9ff1",
+              "images/spark-S9364-7.webp": "6039e99f6d3aff9cd2765df6a66e37c973641f17cab76292f451fce11f26f984",
+              "images/spark-S9364-8.webp": "0d1e2532eebf1d056a50ccc17d3b53ba7acabbcb1dddda09e873f9967d9d3b10",
+              "images/spark-S9364-9.webp": "e036dba4ef122f28b582ead1f7dd68d3723c31d2734b2fbef67d58b449b19179",
+              "images/spark-S9364-10.webp": "a71eefbb4fde328b9ab5861159b6af7569d14c17adcdb1cab662f270383c8277",
+              "images/spark-S9364-11.webp": "ef2faef5b3fd728ff69796fc0004b5b03b7a525208c40338cefe50b9b6180dfd",
+              "images/spark-S9364-12.webp": "6c09ac7d752aaf8ca943006c056d6c8fb88ac4172c27f6bbe7b87a8d41d592a0",
+              "images/spark-S9364-1.webp": "4862a2d9396312f82b51356e67600b16444779ec4b03e38074522761316a75a1",
+              "images/spark-S9364-2.webp": "e787d39058f9c8d475a884d38d04c8b2eb2aed08af981135c0c3729c54a0fe92",
+              "images/spark-S9364-3.webp": "1ad01fe9b961987a4305c4e7af0b80791719e3736a2161732fbc90405e6599d9"
+            }
+          },
+          "image_counts": {
+            "added": 9,
+            "changed": 3
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9384",
+          "name": "Oracle Red Bull Racing RB22 No.3 6th Australian GP 2026 \nMax Verstappen",
+          "url": "https://www.sparkmodel.com/products/181ec62e-8210-4e97-af2a-f86546f1be8e",
+          "product_number": "S9384",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/ac3b2a4b-24f5-44d9-941e-e914a05033ea.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/49180ee6-3f08-4e55-902d-7535ace0180f.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-S9384-1.webp",
+              "images/spark-S9384-2.webp",
+              "images/spark-S9384-3.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9384-1.webp": "bf6d9e643b3e8f674c1d1371f2d2d4700fa86fd0fa45fddfdf6e732dd12a601c",
+              "images/spark-S9384-2.webp": "cd9d7697bf86f2479a6fa6d95b49b58640d170b8bce58a149d365db718547294",
+              "images/spark-S9384-3.webp": "5ac788aaa288d14d73a8332e10c9c91ef88aa8aa8747a073b32d3bbc00ecef83"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 3
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9397",
+          "name": "Oracle Red Bull Racing RB22 No.3 3rd Canada GP 2026 \nMax Verstappen",
+          "url": "https://www.sparkmodel.com/products/a1fae421-0918-48b4-859f-cf08ab08aada",
+          "product_number": "S9397",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a7d56b8f-0505-4409-8b86-e86114f65376.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/aa8ea1ab-dda9-4f0d-8d81-e84576216e59.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9397-2.webp",
+              "images/spark-S9397-3.webp"
+            ],
+            "changed": [
+              "images/spark-S9397-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9397-2.webp": "f67f267c94c50cacfec5e868788100a599ed74b1fc9ea50adf2dd8a75eaa3cf1",
+              "images/spark-S9397-3.webp": "39e353dc5875f0ba4a34d0ec451d7de1690e041b14e7c5cb35d5631c67e1d3b1",
+              "images/spark-S9397-1.webp": "d3ad5a60170dd4b20e383b135c117b8c4574dd899301edecd14c972499b34ef7"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9596",
+          "name": "McLaren MCL39 No.4 McLaren Formula 1 Team\nWinner British GP 2025 \nLando Norris",
+          "url": "https://www.sparkmodel.com/products/8f1a2c3f-ff55-4ca1-8d05-0150d5881e04",
+          "product_number": "S9596",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d8b98302-68dc-4627-8fb1-1556e49e8855.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3a6e49fe-2250-48d0-b1c3-c68258dd1fd7.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-S9596-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9596-1.webp": "52eb6608de973cfbecef69672efd22e575d5ff340583ee81baefaf8697dbf18e"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9677",
+          "name": "Red Bull Racing RB21 No.1 Oracle Red Bull Racing\nWinner Abu Dhabi GP 2025\nMax Verstappen\n(with pit board)",
+          "url": "https://www.sparkmodel.com/products/895952c1-f13e-4e04-ba08-0f754130f0ae",
+          "product_number": "S9677",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/22f7af24-407b-45dc-ac49-ef6bd09fc625.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a28c66db-b39e-4f9b-96ed-17fa22388002.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-S9677-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9677-1.webp": "3abf7fbc093edd7329e1a18164157ce50c9781651ce0d5862f67602b7c6ac4ad"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9680",
+          "name": "Red Bull Racing RB21 No.22 Oracle Red Bull Racing Abu Dhabi GP 2025 \nYuki Tsunoda",
+          "url": "https://www.sparkmodel.com/products/300ba7b9-12f0-466a-ad00-1daf5b14d7fd",
+          "product_number": "S9680",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c8d6216a-8351-4e47-aa0d-0d7fa19ef9f9.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a78c1b00-6dbd-4b0d-adf1-ac4bb9fa05e5.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-S9680-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9680-1.webp": "efc620423b9bd7d17b16659a7877fe39830a01646192b11fc7d3655516e20017"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-Y423",
+          "name": "Racing Bulls VCARB 02 No.22 Visa Cash App Racing Bulls Formula One Team\n12th Australian GP 2025\nYuki Tsunoda",
+          "url": "https://www.sparkmodel.com/products/d3d47ca9-1e8b-48f7-a033-3a8a544364a8",
+          "product_number": "Y423",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3bc33b73-9bce-4397-9083-1d58f89611bc.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/5e2a3f5c-7457-4a8b-915a-90a384b14ca6.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-Y423-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-Y423-1.webp": "eaf32a7148b5a63f33eeb48207df5987d186b5beb8b6df1096cafc2547d18e10"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-01T17:33:32.518044+00:00",
       "entries": [
         {
@@ -25914,19 +26273,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9364-1.webp",
-              "images/spark-S9364-2.webp",
-              "images/spark-S9364-3.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9364-1.webp": "e135aa7a4fc909400319e1f0e9fbc510cd3fa02ecb8b0cac58ad1cf1cc6c3840",
-              "images/spark-S9364-2.webp": "3d1206720224acc0daff81a8a33c7e402ea6554f31e107eb42bc831e95a62941",
-              "images/spark-S9364-3.webp": "dc875c2a80fc78a212502b4660c4722166a1e9c10470dbd918011a2c0b1ba4bd"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 3,
@@ -26520,19 +26871,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9384-1.webp",
-              "images/spark-S9384-2.webp",
-              "images/spark-S9384-3.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9384-1.webp": "74a851bba5e2e42aaa9b2bdb6a5f38d3987c93414a53b3627e2f914b5904e60d",
-              "images/spark-S9384-2.webp": "202a3e0bb10c54c6162bc8ec095ce97b7d32a3bbdc1746052a24bedf3e559571",
-              "images/spark-S9384-3.webp": "f0b9197ce13e7c09b5c2a8666cc347e774b9a7447e279803dcb2d464e509c5a3"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 3,
@@ -26894,15 +27237,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9397-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9397-1.webp": "f1ee68203a169f5a6f51d6dc863d725af6c2bf9303a49ea7abfcbf41bb5d4343"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
@@ -28027,7 +28366,6 @@
           "fields": [],
           "images": {
             "added": [
-              "images/spark-S9596-1.webp",
               "images/spark-S9596-2.webp",
               "images/spark-S9596-3.webp",
               "images/spark-S9596-4.webp",
@@ -28044,7 +28382,6 @@
             "moved": [],
             "removed_count": 0,
             "hashes": {
-              "images/spark-S9596-1.webp": "8608da6748fc38e23240892d26eb1c07cac6a3d9179c185879ac4602cbe583a4",
               "images/spark-S9596-2.webp": "d09dff5ba693e432d13fdd0765fcc053fc4ac2535c4842eecc1dee255aadaadf",
               "images/spark-S9596-3.webp": "aef2a93f2bbcf91f4bb8e51b111b853f3e9a099676f5b2c18db560b9d3b35f78",
               "images/spark-S9596-4.webp": "5063009b2f7e6e403d8a5c68e25bc808b9f02f469f9b7e03783f37c44e8fe962",
@@ -29995,7 +30332,6 @@
           "fields": [],
           "images": {
             "added": [
-              "images/spark-S9677-1.webp",
               "images/spark-S9677-2.webp",
               "images/spark-S9677-3.webp",
               "images/spark-S9677-4.webp",
@@ -30012,7 +30348,6 @@
             "moved": [],
             "removed_count": 0,
             "hashes": {
-              "images/spark-S9677-1.webp": "bc4d46e39c6645adb72376b93b7a025308e94e508c298421a9465eabac8b59b7",
               "images/spark-S9677-2.webp": "875a51564734632a9a21908bdf927edbc35a680ea238b75babb8553e7629b90e",
               "images/spark-S9677-3.webp": "15502cd989b87bb1c9b5727db19390136894af52c7c4fbc0251deae41a63b5ac",
               "images/spark-S9677-4.webp": "fff3402c3ec8bd5f91e096646f203414cd46fb2a1101612a20a80bf6b657f3f2",
@@ -30133,7 +30468,6 @@
           "fields": [],
           "images": {
             "added": [
-              "images/spark-S9680-1.webp",
               "images/spark-S9680-2.webp",
               "images/spark-S9680-3.webp",
               "images/spark-S9680-4.webp",
@@ -30150,7 +30484,6 @@
             "moved": [],
             "removed_count": 0,
             "hashes": {
-              "images/spark-S9680-1.webp": "bc2a4dbdbcad6ddd48e54ddf65595be6849ebe107f6f7ccb6a102fbd47fae525",
               "images/spark-S9680-2.webp": "db56fab9ddb3863e959a3cbd380bc4d38550a6b8e8f273f344cbeffef3ad79cc",
               "images/spark-S9680-3.webp": "344c7c1917ee775b490d86204ba4fc6b5785b0254ba7a9c93c300b04a7fc9c84",
               "images/spark-S9680-4.webp": "d9577ad393e85cbafb3d6e02901f89074fe3a86ffe30256a28d4cb16fc208d10",
@@ -30407,7 +30740,6 @@
           "fields": [],
           "images": {
             "added": [
-              "images/spark-Y423-1.webp",
               "images/spark-Y423-2.webp",
               "images/spark-Y423-3.webp",
               "images/spark-Y423-4.webp",
@@ -30424,7 +30756,6 @@
             "moved": [],
             "removed_count": 0,
             "hashes": {
-              "images/spark-Y423-1.webp": "c6cdccb5c61c13734b140729e81bd77a111e24a40a1d4b59df0493872734f3e7",
               "images/spark-Y423-2.webp": "ba8e0e0f5e24d2eb74a3501314e3e8ba6ab6c7541be3b3691128b8e692235296",
               "images/spark-Y423-3.webp": "182d20e631e26013f7c0dbc238693e6884d862366f1de6d5edf5dee39ceda9cd",
               "images/spark-Y423-4.webp": "31eca0df9b62b35df60e0985e9127f7683c4c47aecd34a53d8f285444b25c879",

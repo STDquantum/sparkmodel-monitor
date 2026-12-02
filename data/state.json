@@ -56,8 +56,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-01T17:33:23.310575+00:00",
-  "total": 1033,
+  "updated_at": "2026-12-02T14:39:35.203389+00:00",
+  "total": 1035,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -6555,6 +6555,24 @@
       "year": "2026",
       "availability": "Pre-order"
     },
+    "minichamps-640260705": {
+      "name": "AUDI REVOLUT F1 TEAM R26 - GABRIEL BORTOLETO - SPAIN GP 2026",
+      "url": "https://www.minichamps.de/en/AUDI-REVOLUT-F1-TEAM-R26-GABRIEL-BORTOLETO-SPAIN-GP-2026/640260705",
+      "product_number": "640260705",
+      "source": "minichamps",
+      "manufacturer": "Minichamps",
+      "year": "2026",
+      "availability": "Pre-order"
+    },
+    "minichamps-640260727": {
+      "name": "AUDI REVOLUT F1 TEAM R26 - NICO HULKENBERG - SPAIN GP 2026",
+      "url": "https://www.minichamps.de/en/AUDI-REVOLUT-F1-TEAM-R26-NICO-HULKENBERG-SPAIN-GP-2026/640260727",
+      "product_number": "640260727",
+      "source": "minichamps",
+      "manufacturer": "Minichamps",
+      "year": "2026",
+      "availability": "Pre-order"
+    },
     "minichamps-640261012": {
       "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - K. ANTONELLI - WINNER SPA GP 2026 W FIGURINE, POSITION AND PITBOARD",
       "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETRONAS-F1-TEAM-W17-K.-ANTONELLI-WINNER-SPA-GP-2026-W-FIGURINE-POSITION-AND-PITBOARD/640261012",
@@ -6681,7 +6699,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Pre-order"
+      "availability": "Sold out"
     },
     "minichamps-minichamps-1660025": {
       "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - G. RUSSELL - WINNER AUSTRALIAN GP 2026",
@@ -6811,7 +6829,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Pre-order"
+      "availability": "Sold out"
     },
     "minichamps-minichamps-1660039": {
       "name": "MERCEDES-AMG PETR. F1 TEAM W17 - K. ANTONELLI – 1ST POLE POS. CHINESE GP 2026 W/POLE POSITION TYRE",
@@ -10321,7 +10339,7 @@
       "source_id": "9ce375c7-33c3-496a-a6c3-4ec3f9b62e1e",
       "name": "Mercedes-AMG PETRONAS F1 Team W17 No.63 4th Japanese GP 2026 \nGeorge Russell\n(With figurine)",
       "url": "https://www.sparkmodel.com/products/9ce375c7-33c3-496a-a6c3-4ec3f9b62e1e",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/b767b109-35a7-412b-948d-abaeaa5219b8.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/7f5e5e99-d752-4a6d-9efd-94afa5e70993.webp",
       "availability": "In development",
       "product_number": "S9364",
       "scale": "1/43",
@@ -10561,7 +10579,7 @@
       "source_id": "181ec62e-8210-4e97-af2a-f86546f1be8e",
       "name": "Oracle Red Bull Racing RB22 No.3 6th Australian GP 2026 \nMax Verstappen",
       "url": "https://www.sparkmodel.com/products/181ec62e-8210-4e97-af2a-f86546f1be8e",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/ac3b2a4b-24f5-44d9-941e-e914a05033ea.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/49180ee6-3f08-4e55-902d-7535ace0180f.webp",
       "availability": "In development",
       "product_number": "S9384",
       "scale": "1/43",
@@ -10717,7 +10735,7 @@
       "source_id": "a1fae421-0918-48b4-859f-cf08ab08aada",
       "name": "Oracle Red Bull Racing RB22 No.3 3rd Canada GP 2026 \nMax Verstappen",
       "url": "https://www.sparkmodel.com/products/a1fae421-0918-48b4-859f-cf08ab08aada",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a7d56b8f-0505-4409-8b86-e86114f65376.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/aa8ea1ab-dda9-4f0d-8d81-e84576216e59.webp",
       "availability": "In development",
       "product_number": "S9397",
       "scale": "1/43",
@@ -11101,7 +11119,7 @@
       "source_id": "8f1a2c3f-ff55-4ca1-8d05-0150d5881e04",
       "name": "McLaren MCL39 No.4 McLaren Formula 1 Team\nWinner British GP 2025 \nLando Norris",
       "url": "https://www.sparkmodel.com/products/8f1a2c3f-ff55-4ca1-8d05-0150d5881e04",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d8b98302-68dc-4627-8fb1-1556e49e8855.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3a6e49fe-2250-48d0-b1c3-c68258dd1fd7.webp",
       "availability": "Catalogue",
       "product_number": "S9596",
       "scale": "1/43",
@@ -11725,7 +11743,7 @@
       "source_id": "895952c1-f13e-4e04-ba08-0f754130f0ae",
       "name": "Red Bull Racing RB21 No.1 Oracle Red Bull Racing\nWinner Abu Dhabi GP 2025\nMax Verstappen\n(with pit board)",
       "url": "https://www.sparkmodel.com/products/895952c1-f13e-4e04-ba08-0f754130f0ae",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/22f7af24-407b-45dc-ac49-ef6bd09fc625.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a28c66db-b39e-4f9b-96ed-17fa22388002.webp",
       "availability": "Catalogue",
       "product_number": "S9677",
       "scale": "1/43",
@@ -11761,7 +11779,7 @@
       "source_id": "300ba7b9-12f0-466a-ad00-1daf5b14d7fd",
       "name": "Red Bull Racing RB21 No.22 Oracle Red Bull Racing Abu Dhabi GP 2025 \nYuki Tsunoda",
       "url": "https://www.sparkmodel.com/products/300ba7b9-12f0-466a-ad00-1daf5b14d7fd",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c8d6216a-8351-4e47-aa0d-0d7fa19ef9f9.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a78c1b00-6dbd-4b0d-adf1-ac4bb9fa05e5.webp",
       "availability": "Catalogue",
       "product_number": "S9680",
       "scale": "1/43",
@@ -11845,7 +11863,7 @@
       "source_id": "d3d47ca9-1e8b-48f7-a033-3a8a544364a8",
       "name": "Racing Bulls VCARB 02 No.22 Visa Cash App Racing Bulls Formula One Team\n12th Australian GP 2025\nYuki Tsunoda",
       "url": "https://www.sparkmodel.com/products/d3d47ca9-1e8b-48f7-a033-3a8a544364a8",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3bc33b73-9bce-4397-9083-1d58f89611bc.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/5e2a3f5c-7457-4a8b-915a-90a384b14ca6.webp",
       "availability": "Catalogue",
       "product_number": "Y423",
       "scale": "1/64",
@@ -12082,16 +12100,20 @@
     }
   },
   "changes": {
-    "added": [],
+    "added": [
+      "minichamps-640260705",
+      "minichamps-640260727"
+    ],
     "changed": [
-      "minichamps-019ef96fb98473c9b98063c007890577",
-      "minichamps-019ef96fba0a735d8e908fc553756c7e",
-      "minichamps-019f620736fc71e386ba8e1c59f76866",
-      "minichamps-019f62073883733e97e4525dcb1638d6",
-      "minichamps-minichamps-1660055",
-      "minichamps-minichamps-1660059",
-      "minichamps-minichamps-1660066",
-      "shop-ferrari-LS18F1085"
+      "minichamps-minichamps-1659916",
+      "minichamps-minichamps-1660038",
+      "spark-S9364",
+      "spark-S9384",
+      "spark-S9397",
+      "spark-S9596",
+      "spark-S9677",
+      "spark-S9680",
+      "spark-Y423"
     ],
     "removed": []
   }
