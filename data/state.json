@@ -56,8 +56,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-02T14:39:35.203389+00:00",
-  "total": 1035,
+  "updated_at": "2026-12-03T16:54:17.760996+00:00",
+  "total": 1036,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -629,6 +629,19 @@
       "year": "2026",
       "model": "SF-26",
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/eNUJeZ7J/[Miniatura]BBRC332A44DRSET_4.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332b16drset": {
+      "product_id": "bbr-bbrc332b16drset",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Japanese Grand Prix Hamilton - Leclerc",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16drset_ferrari-sf26-f1-japanese-grand-prix-hamilton---leclerc-.aspx",
+      "product_number": "BBRC332B16DRSET",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/AOuMesmp/[Miniatura]BBRC332B16DRSET_3.jpg.aspx",
       "availability": ""
     },
     "bbr-bbrc332c16": {
@@ -9341,7 +9354,7 @@
     "spark-64S120": {
       "source": "sparkmodel",
       "source_id": "1c80ac7e-05df-4cd1-b0fc-8bc08207db9b",
-      "name": "Cadillac Formula 1 Team MAC-26 No.11 Australian GP 2026\nSergio Perez",
+      "name": "Cadillac Formula 1 Team MAC-26 No.11 Australian GP 2026\nPerez Sergio",
       "url": "https://www.sparkmodel.com/products/1c80ac7e-05df-4cd1-b0fc-8bc08207db9b",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d2571825-1407-4df0-a67f-34fbdb1b7a10.webp",
       "availability": "In development",
@@ -9415,7 +9428,7 @@
       "source_id": "c98e13fe-c246-49c4-8bf7-5c42480a7c5a",
       "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.30 Japanese GP 2026 \nLiam Lawson",
       "url": "https://www.sparkmodel.com/products/c98e13fe-c246-49c4-8bf7-5c42480a7c5a",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d338bff9-2aee-4a7e-9e88-8c2407759f91.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/82ecfeeb-fb36-43da-bad8-275e7133e3f1.webp",
       "availability": "In development",
       "product_number": "64S126",
       "scale": "1/64",
@@ -9427,7 +9440,7 @@
       "source_id": "59215077-4973-4985-922e-b466a335d51b",
       "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.41 Japanese GP 2026 \nArvid Lindblad",
       "url": "https://www.sparkmodel.com/products/59215077-4973-4985-922e-b466a335d51b",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/226a43e8-1be8-4e1b-81bd-3cfa4ab5e0a0.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/f73ab609-3e95-4866-bde6-7bea41caffab.webp",
       "availability": "In development",
       "product_number": "64S127",
       "scale": "1/64",
@@ -11203,7 +11216,7 @@
       "source_id": "af7c0e53-5580-4878-b279-1ffecc36ee9c",
       "name": "Red Bull Racing RB21 No.22 Oracle Red Bull Racing\nCanadian GP 2025\nYuki Tsunoda\nYuki’s 100th Race",
       "url": "https://www.sparkmodel.com/products/af7c0e53-5580-4878-b279-1ffecc36ee9c",
-      "image_url": null,
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/794a86c4-f6d2-47db-838b-7b6dbc49b7aa.webp",
       "availability": "Catalogue",
       "product_number": "S9618",
       "scale": "1/43",
@@ -12101,19 +12114,12 @@
   },
   "changes": {
     "added": [
-      "minichamps-640260705",
-      "minichamps-640260727"
+      "bbr-bbrc332b16drset"
     ],
     "changed": [
-      "minichamps-minichamps-1659916",
-      "minichamps-minichamps-1660038",
-      "spark-S9364",
-      "spark-S9384",
-      "spark-S9397",
-      "spark-S9596",
-      "spark-S9677",
-      "spark-S9680",
-      "spark-Y423"
+      "spark-64S126",
+      "spark-64S127",
+      "spark-S9618"
     ],
     "removed": []
   }

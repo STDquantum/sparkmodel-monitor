@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:39:49.372456+00:00",
+  "generated_at": "2026-12-03T16:54:25.524436+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1084,6 +1084,37 @@
       "properties": {
         "Year": "2026",
         "Product number": "BBRC332A44DRSET",
+        "Scale": "1/43",
+        "Model": "SF-26"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": ""
+    },
+    {
+      "id": "bbr-bbrc332b16drset",
+      "name": "Ferrari SF26 F1 Japanese Grand Prix Hamilton - Leclerc",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16drset_ferrari-sf26-f1-japanese-grand-prix-hamilton---leclerc-.aspx",
+      "images": [
+        "images/bbr-bbrc332b16drset-1.jpg",
+        "images/bbr-bbrc332b16drset-2.jpg",
+        "images/bbr-bbrc332b16drset-3.jpg",
+        "images/bbr-bbrc332b16drset-4.jpg",
+        "images/bbr-bbrc332b16drset-5.jpg",
+        "images/bbr-bbrc332b16drset-6.jpg",
+        "images/bbr-bbrc332b16drset-7.jpg",
+        "images/bbr-bbrc332b16drset-8.jpg",
+        "images/bbr-bbrc332b16drset-9.jpg",
+        "images/bbr-bbrc332b16drset-10.jpg"
+      ],
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRC332B16DRSET",
         "Scale": "1/43",
         "Model": "SF-26"
       },
@@ -25193,7 +25224,9 @@
       "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.30 Japanese GP 2026 \nLiam Lawson",
       "url": "https://www.sparkmodel.com/products/c98e13fe-c246-49c4-8bf7-5c42480a7c5a",
       "images": [
-        "images/spark-64S126-1.webp"
+        "images/spark-64S126-1.webp",
+        "images/spark-64S126-2.webp",
+        "images/spark-64S126-3.webp"
       ],
       "properties": {
         "Manufacturer": "Racing Bulls",
@@ -25219,7 +25252,9 @@
       "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.41 Japanese GP 2026 \nArvid Lindblad",
       "url": "https://www.sparkmodel.com/products/59215077-4973-4985-922e-b466a335d51b",
       "images": [
-        "images/spark-64S127-1.webp"
+        "images/spark-64S127-1.webp",
+        "images/spark-64S127-2.webp",
+        "images/spark-64S127-3.webp"
       ],
       "properties": {
         "Manufacturer": "Racing Bulls",
@@ -29368,7 +29403,20 @@
       "id": "spark-S9618",
       "name": "Red Bull Racing RB21 No.22 Oracle Red Bull Racing\nCanadian GP 2025\nYuki Tsunoda\nYuki’s 100th Race",
       "url": "https://www.sparkmodel.com/products/af7c0e53-5580-4878-b279-1ffecc36ee9c",
-      "images": [],
+      "images": [
+        "images/spark-S9618-1.webp",
+        "images/spark-S9618-2.webp",
+        "images/spark-S9618-3.webp",
+        "images/spark-S9618-4.webp",
+        "images/spark-S9618-5.webp",
+        "images/spark-S9618-6.webp",
+        "images/spark-S9618-7.webp",
+        "images/spark-S9618-8.webp",
+        "images/spark-S9618-9.webp",
+        "images/spark-S9618-10.webp",
+        "images/spark-S9618-11.webp",
+        "images/spark-S9618-12.webp"
+      ],
       "properties": {
         "Manufacturer": "Red Bull",
         "Model": "RB21",
