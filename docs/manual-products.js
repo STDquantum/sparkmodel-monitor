@@ -4143,7 +4143,7 @@ window.MANUAL_PRODUCT_DATA={
     "images/spark-S9677-7.webp": "142dd5ccfb072e9bc3acc884c3928d1107761faba58ba28aca7555a8995a8f0a",
     "images/spark-S9677-8.webp": "aeeb20e24e86b71331bf381b6b9d4502e2ea915cfb40197aea344b5376a586f1",
     "images/spark-S9677-9.webp": "803288fd03dc55d341b6e48a622247b8866bf635f69a0104a09b3b6ba04f1dfc",
-    "images/spark-S9678-1.webp": "20c7d9dd27d115c0a2b65170d1e5567ee726f6d2e29d89e59ddd3474ece56ea9",
+    "images/spark-S9678-1.webp": "1660aaf2a3b5efda0480089c73b90c36ddfcabeaaacdda8bad5cefda8343b895",
     "images/spark-S9678-10.webp": "87f7c6a633817334979f2bbc2fdb415e7d9749492c20aaa2bacc1d4a1aea5b10",
     "images/spark-S9678-11.webp": "39b9280373fd81e2769b1e2a999a2d2e3b3473aedae87098f6557a4db90dc100",
     "images/spark-S9678-12.webp": "5fcb5b2082d2ddcc4e4834ad5c14b242478178dda2a7081258b2fe88424abc1d",
