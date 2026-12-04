@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:54:25.524436+00:00",
+  "generated_at": "2026-12-04T09:09:00.142130+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1084,37 +1084,6 @@
       "properties": {
         "Year": "2026",
         "Product number": "BBRC332A44DRSET",
-        "Scale": "1/43",
-        "Model": "SF-26"
-      },
-      "description": "",
-      "brand": "BBR",
-      "price": "",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": ""
-    },
-    {
-      "id": "bbr-bbrc332b16drset",
-      "name": "Ferrari SF26 F1 Japanese Grand Prix Hamilton - Leclerc",
-      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16drset_ferrari-sf26-f1-japanese-grand-prix-hamilton---leclerc-.aspx",
-      "images": [
-        "images/bbr-bbrc332b16drset-1.jpg",
-        "images/bbr-bbrc332b16drset-2.jpg",
-        "images/bbr-bbrc332b16drset-3.jpg",
-        "images/bbr-bbrc332b16drset-4.jpg",
-        "images/bbr-bbrc332b16drset-5.jpg",
-        "images/bbr-bbrc332b16drset-6.jpg",
-        "images/bbr-bbrc332b16drset-7.jpg",
-        "images/bbr-bbrc332b16drset-8.jpg",
-        "images/bbr-bbrc332b16drset-9.jpg",
-        "images/bbr-bbrc332b16drset-10.jpg"
-      ],
-      "properties": {
-        "Year": "2026",
-        "Product number": "BBRC332B16DRSET",
         "Scale": "1/43",
         "Model": "SF-26"
       },
