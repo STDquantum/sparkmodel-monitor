@@ -1,6 +1,27 @@
 {
   "updates": [
     {
+      "date": "2026-12-05T08:32:38.619992+00:00",
+      "entries": [
+        {
+          "type": "removed",
+          "id": "bbr-bbrc332a44",
+          "name": "Ferrari SF26 F1 Chinese Grand Prix - metal diecast Hamilton - third position",
+          "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44_ferrari-sf26-f1-chinese-grand-prix---metal-diecast-hamilton---third-position.aspx",
+          "product_number": "BBRC332A44",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-04T15:59:25.896595+00:00",
       "entries": [
         {
@@ -9246,27 +9267,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/bbr-bbrc332a44-1.jpg",
-              "images/bbr-bbrc332a44-2.jpg",
-              "images/bbr-bbrc332a44-3.jpg",
-              "images/bbr-bbrc332a44-4.jpg",
-              "images/bbr-bbrc332a44-5.jpg",
-              "images/bbr-bbrc332a44-6.jpg",
-              "images/bbr-bbrc332a44-7.jpg"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/bbr-bbrc332a44-1.jpg": "cfa7192571464c6640c7b8703dedee17fc22e5dce71f495cb4f2be5e288dec65",
-              "images/bbr-bbrc332a44-2.jpg": "a54d9b53d3d62d2dbe8d06d03decbe336d33f2a15b1ab785ddbca16ddee36e2c",
-              "images/bbr-bbrc332a44-3.jpg": "552f6a403d9e0e97097e916c803bc4bf71d9c2c19022f8ea9b4fc52e06e24cd8",
-              "images/bbr-bbrc332a44-4.jpg": "b11184c57750bb274a3bc98989ecf54055ba2bf2c3b026854cc93d1f5505e6e7",
-              "images/bbr-bbrc332a44-5.jpg": "f6c0fdd9d04c21dc5b1e84496c030749bc279e9ff965c6b1eab864cd63f88223",
-              "images/bbr-bbrc332a44-6.jpg": "d836681da43d50640d108fd295836ad3c103a18d3338e3c4842af95befcac3e1",
-              "images/bbr-bbrc332a44-7.jpg": "9f1188a57b9705d1f16825a3e2a954b18bafd7abea4def52931b2178c026514b"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 7,

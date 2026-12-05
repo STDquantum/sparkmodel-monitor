@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:59:25.896595+00:00",
+  "generated_at": "2026-12-05T08:32:38.619992+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1026,34 +1026,6 @@
       "properties": {
         "Year": "2026",
         "Product number": "BBRC332A16",
-        "Scale": "1/43",
-        "Model": "SF-26"
-      },
-      "description": "",
-      "brand": "BBR",
-      "price": "",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": ""
-    },
-    {
-      "id": "bbr-bbrc332a44",
-      "name": "Ferrari SF26 F1 Chinese Grand Prix - metal diecast Hamilton - third position",
-      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44_ferrari-sf26-f1-chinese-grand-prix---metal-diecast-hamilton---third-position.aspx",
-      "images": [
-        "images/bbr-bbrc332a44-1.jpg",
-        "images/bbr-bbrc332a44-2.jpg",
-        "images/bbr-bbrc332a44-3.jpg",
-        "images/bbr-bbrc332a44-4.jpg",
-        "images/bbr-bbrc332a44-5.jpg",
-        "images/bbr-bbrc332a44-6.jpg",
-        "images/bbr-bbrc332a44-7.jpg"
-      ],
-      "properties": {
-        "Year": "2026",
-        "Product number": "BBRC332A44",
         "Scale": "1/43",
         "Model": "SF-26"
       },
