@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:43:17.316630+00:00",
+  "generated_at": "2026-12-06T21:33:36.140507+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -17705,6 +17705,31 @@
       "availability": "available for preorder"
     },
     {
+      "id": "minichamps-417269924",
+      "name": "CADILLAC FORMULA 1 TEAM MAC-26 - ZHOU GUANYU - TEST BARCELONA 2026",
+      "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-ZHOU-GUANYU-TEST-BARCELONA-2026/417269924",
+      "images": [],
+      "properties": {
+        "Year": "2026",
+        "Product number": "417269924",
+        "Scale": "1/43",
+        "Properties": "Download product data sheet as PDF",
+        "Availability": "available for preorder",
+        "Brand": "CADILLAC",
+        "Driver": "ZHOU, GUANYU",
+        "Material": "RESIN",
+        "Model": "MAC-26"
+      },
+      "description": "",
+      "brand": "Minichamps",
+      "price": "79.94",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": "available for preorder"
+    },
+    {
       "id": "minichamps-530267204",
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - SILVERSTONE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-SILVERSTONE-GP-2026/530267204",
@@ -18419,6 +18444,31 @@
         "Driver": "HULKENBERG, NICO",
         "Material": "DIECAST",
         "Model": "R26"
+      },
+      "description": "",
+      "brand": "Minichamps",
+      "price": "26.95",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": "available for preorder"
+    },
+    {
+      "id": "minichamps-640269977",
+      "name": "CADILLAC FORMULA 1 TEAM MAC-26 - VALTTERI BOTTAS - PRE-SEASON TEST BAHRAIN 2026",
+      "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-VALTTERI-BOTTAS-PRE-SEASON-TEST-BAHRAIN-2026/640269977",
+      "images": [],
+      "properties": {
+        "Year": "2026",
+        "Product number": "640269977",
+        "Scale": "1/64",
+        "Properties": "Download product data sheet as PDF",
+        "Availability": "available for preorder",
+        "Brand": "CADILLAC",
+        "Driver": "BOTTAS, VALTTERI",
+        "Material": "DIECAST",
+        "Model": "MAC-26"
       },
       "description": "",
       "brand": "Minichamps",

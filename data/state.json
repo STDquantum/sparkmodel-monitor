@@ -56,8 +56,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-06T13:43:16.134393+00:00",
-  "total": 1053,
+  "updated_at": "2026-12-06T21:33:32.786888+00:00",
+  "total": 1055,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -6587,6 +6587,15 @@
       "year": "2026",
       "availability": "Pre-order"
     },
+    "minichamps-417269924": {
+      "name": "CADILLAC FORMULA 1 TEAM MAC-26 - ZHOU GUANYU - TEST BARCELONA 2026",
+      "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-ZHOU-GUANYU-TEST-BARCELONA-2026/417269924",
+      "product_number": "417269924",
+      "source": "minichamps",
+      "manufacturer": "Minichamps",
+      "year": "2026",
+      "availability": "Pre-order"
+    },
     "minichamps-530267204": {
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - SILVERSTONE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-SILVERSTONE-GP-2026/530267204",
@@ -6843,6 +6852,15 @@
       "name": "AUDI REVOLUT F1 TEAM R26 - NICO HULKENBERG - 10TH PLACE BRAZIL GP 2026",
       "url": "https://www.minichamps.de/en/AUDI-REVOLUT-F1-TEAM-R26-NICO-HULKENBERG-10TH-PLACE-BRAZIL-GP-2026/640262027",
       "product_number": "640262027",
+      "source": "minichamps",
+      "manufacturer": "Minichamps",
+      "year": "2026",
+      "availability": "Pre-order"
+    },
+    "minichamps-640269977": {
+      "name": "CADILLAC FORMULA 1 TEAM MAC-26 - VALTTERI BOTTAS - PRE-SEASON TEST BAHRAIN 2026",
+      "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-VALTTERI-BOTTAS-PRE-SEASON-TEST-BAHRAIN-2026/640269977",
+      "product_number": "640269977",
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
@@ -12258,11 +12276,11 @@
     }
   },
   "changes": {
-    "added": [],
+    "added": [
+      "minichamps-417269924",
+      "minichamps-640269977"
+    ],
     "changed": [],
-    "removed": [
-      "minichamps-minichamps-1666854",
-      "minichamps-minichamps-1669340"
-    ]
+    "removed": []
   }
 }
