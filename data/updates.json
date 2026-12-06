@@ -1,6 +1,43 @@
 {
   "updates": [
     {
+      "date": "2026-12-06T13:43:17.316630+00:00",
+      "entries": [
+        {
+          "type": "removed",
+          "id": "minichamps-minichamps-1666854",
+          "name": "CADILLAC FORMULA 1 TEAM MAC-26 - ZHOU GUANYU - TEST BARCELONA 2026",
+          "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-ZHOU-GUANYU-TEST-BARCELONA-2026/417269924",
+          "product_number": "417269924",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "removed",
+          "id": "minichamps-minichamps-1669340",
+          "name": "CADILLAC FORMULA 1 TEAM MAC-26 - VALTTERI BOTTAS - PRE-SEASON TEST BAHRAIN 2026",
+          "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-VALTTERI-BOTTAS-PRE-SEASON-TEST-BAHRAIN-2026/640269977",
+          "product_number": "640269977",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-05T08:32:38.619992+00:00",
       "entries": [
         {
@@ -12,7 +49,9 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "hashes": {}
+            "hashes": {},
+            "added": [],
+            "changed": []
           },
           "image_counts": {
             "added": 0,

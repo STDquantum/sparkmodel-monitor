@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:32:38.619992+00:00",
+  "generated_at": "2026-12-06T13:43:17.316630+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -21446,31 +21446,6 @@
       "availability": "available for preorder"
     },
     {
-      "id": "minichamps-minichamps-1666854",
-      "name": "CADILLAC FORMULA 1 TEAM MAC-26 - ZHOU GUANYU - TEST BARCELONA 2026",
-      "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-ZHOU-GUANYU-TEST-BARCELONA-2026/417269924",
-      "images": [],
-      "properties": {
-        "Year": "2026",
-        "Product number": "417269924",
-        "Scale": "1/43",
-        "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
-        "Brand": "CADILLAC",
-        "Driver": "ZHOU, GUANYU",
-        "Material": "RESIN",
-        "Model": "MAC-26"
-      },
-      "description": "",
-      "brand": "Minichamps",
-      "price": "79.94",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "available for preorder"
-    },
-    {
       "id": "minichamps-minichamps-1666855",
       "name": "CADILLAC FORMULA 1 TEAM MAC-26 - VALTTERI BOTTAS - PRE-SEASON TEST BAHRAIN 2026",
       "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-VALTTERI-BOTTAS-PRE-SEASON-TEST-BAHRAIN-2026/417269977",
@@ -22137,31 +22112,6 @@
         "Availability": "available for preorder",
         "Brand": "CADILLAC",
         "Driver": "ZHOU, GUANYU",
-        "Material": "DIECAST",
-        "Model": "MAC-26"
-      },
-      "description": "",
-      "brand": "Minichamps",
-      "price": "26.95",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "available for preorder"
-    },
-    {
-      "id": "minichamps-minichamps-1669340",
-      "name": "CADILLAC FORMULA 1 TEAM MAC-26 - VALTTERI BOTTAS - PRE-SEASON TEST BAHRAIN 2026",
-      "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-VALTTERI-BOTTAS-PRE-SEASON-TEST-BAHRAIN-2026/640269977",
-      "images": [],
-      "properties": {
-        "Year": "2026",
-        "Product number": "640269977",
-        "Scale": "1/64",
-        "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
-        "Brand": "CADILLAC",
-        "Driver": "BOTTAS, VALTTERI",
         "Material": "DIECAST",
         "Model": "MAC-26"
       },
