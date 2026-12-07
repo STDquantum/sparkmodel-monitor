@@ -56,7 +56,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-06T21:33:32.786888+00:00",
+  "updated_at": "2026-12-07T12:50:28.469059+00:00",
   "total": 1055,
   "items": {
     "bbr-bbr1229c16": {
@@ -5543,6 +5543,7 @@
     "minichamps-019ef96fb98473c9b98063c007890577": {
       "name": "FERRARI SF-25 - CHARLES LECLERC - ITALIAN GP 2025",
       "url": "https://www.minichamps.de/en/detail/019ef96fb98473c9b98063c007890577?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+      "image_url": "https://www.minichamps.de/media/65/aa/19/1796633013/00_BBR127D16.jpg?ts=1796633013",
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2025",
@@ -5551,6 +5552,7 @@
     "minichamps-019ef96fba0a735d8e908fc553756c7e": {
       "name": "FERRARI SF-25 - LEWIS HAMILTON - ITALIAN GP 2025",
       "url": "https://www.minichamps.de/en/detail/019ef96fba0a735d8e908fc553756c7e?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+      "image_url": "https://www.minichamps.de/media/e6/78/fb/1796633073/00_BBR127D44.jpg?ts=1796633073",
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2025",
@@ -8542,7 +8544,7 @@
     "shop-ferrari-LSF1086": {
       "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-2nd-monaco-gp-2026-lewis-hamilton/lsf1086-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/2d/75/fe/1784563427/350c5d30b8d64612b07380f91c173f78.webp?ts=1794377459",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/de/55/72/1796621849/5c11f910eee04ade9b9669b1f3c49850.webp?ts=1796621858",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
@@ -8553,7 +8555,7 @@
     "shop-ferrari-LSF1087": {
       "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner/lsf1087-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9e/54/a5/1784563432/c63678ab66a44baea4c094e1f08e010d.webp?ts=1794377460",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/1d/45/c2/1796621885/9aafa8be95ee4b2284eaa8c698a8da1b.webp?ts=1796621904",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
@@ -9183,7 +9185,7 @@
       "source_id": "8991de44-2748-4830-8148-5395be14e7d7",
       "name": "Oracle Red Bull Racing RB22 No.3 6th Australian GP 2026 \nMax Verstappen",
       "url": "https://www.sparkmodel.com/products/8991de44-2748-4830-8148-5395be14e7d7",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/fd64ba7f-a1e4-4aa5-8436-42e1ce62424b.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d75ce4c6-c574-4182-a0af-ec9272a8a7c0.webp",
       "availability": "In development",
       "product_number": "18S1273",
       "scale": "1/18",
@@ -9195,7 +9197,7 @@
       "source_id": "9f9fe042-a6b8-4011-b2c5-308d9c728be2",
       "name": "Oracle Red Bull Racing RB22 No.6 8th Chinese GP 2026 \nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/9f9fe042-a6b8-4011-b2c5-308d9c728be2",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/96bc43a5-13a9-495e-8e7d-c8cafc4825a3.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/39d90f89-0544-4c0c-a16f-a5d230ee237c.webp",
       "availability": "In development",
       "product_number": "18S1274",
       "scale": "1/18",
@@ -12276,11 +12278,15 @@
     }
   },
   "changes": {
-    "added": [
-      "minichamps-417269924",
-      "minichamps-640269977"
+    "added": [],
+    "changed": [
+      "minichamps-019ef96fb98473c9b98063c007890577",
+      "minichamps-019ef96fba0a735d8e908fc553756c7e",
+      "shop-ferrari-LSF1086",
+      "shop-ferrari-LSF1087",
+      "spark-18S1273",
+      "spark-18S1274"
     ],
-    "changed": [],
     "removed": []
   }
 }

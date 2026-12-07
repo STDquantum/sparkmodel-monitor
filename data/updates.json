@@ -1,6 +1,223 @@
 {
   "updates": [
     {
+      "date": "2026-12-07T12:50:40.523002+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-019ef96fb98473c9b98063c007890577",
+          "name": "FERRARI SF-25 - CHARLES LECLERC - ITALIAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef96fb98473c9b98063c007890577?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "BBR127D16",
+          "scale": "1/12",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/65/aa/19/1796633013/00_BBR127D16.jpg?ts=1796633013"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019ef96fb98473c9b98063c007890577-1.jpg",
+              "images/minichamps-019ef96fb98473c9b98063c007890577-2.jpg",
+              "images/minichamps-019ef96fb98473c9b98063c007890577-3.jpg",
+              "images/minichamps-019ef96fb98473c9b98063c007890577-4.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019ef96fb98473c9b98063c007890577-1.jpg": "492eda84bbc6bd0e6bbf88ca7bb66250f212bd5f725a6456490cb3d4962a14a9",
+              "images/minichamps-019ef96fb98473c9b98063c007890577-2.jpg": "580b28309a6c8eabb9b8a915c7239c080a4cb4c3eae0c45091c7098b97579a8b",
+              "images/minichamps-019ef96fb98473c9b98063c007890577-3.jpg": "b88162216513d096d99ef0721df6de14b43ddb518a40a828e6f5d132219e8ed8",
+              "images/minichamps-019ef96fb98473c9b98063c007890577-4.jpg": "cfbaa30098935275936ee08b9d6f6830974ca890bdade433340bcc8e212b1e6a"
+            }
+          },
+          "image_counts": {
+            "added": 4,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019ef96fba0a735d8e908fc553756c7e",
+          "name": "FERRARI SF-25 - LEWIS HAMILTON - ITALIAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef96fba0a735d8e908fc553756c7e?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "BBR127D44",
+          "scale": "1/12",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/e6/78/fb/1796633073/00_BBR127D44.jpg?ts=1796633073"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-1.jpg",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-2.jpg",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-3.jpg",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-4.jpg",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-5.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-1.jpg": "0949495e6db8207adb067fa4ac6bcccc4e2e3b331c1bd6c45c4234748927ac05",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-2.jpg": "e8f7158e055ef70b2c32cfbe0e2e626cfc505b07f01f8818fbaab59b281f00d2",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-3.jpg": "c771587f56ff7afcf7be128522b17187ff3ac053c78a00203ea2d2a672027ab1",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-4.jpg": "12de9863a8c6363af1b47900ec7b2b1915f1029e099dc2e27a044c9da39872d1",
+              "images/minichamps-019ef96fba0a735d8e908fc553756c7e-5.jpg": "62e1ae31dd2d04c66e3c4d77feffa174a348435d511bcc0a2e19d2fa4e791a01"
+            }
+          },
+          "image_counts": {
+            "added": 5,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1086",
+          "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-2nd-monaco-gp-2026-lewis-hamilton/lsf1086-de",
+          "product_number": "LSF1086",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/2d/75/fe/1784563427/350c5d30b8d64612b07380f91c173f78.webp?ts=1794377459",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/de/55/72/1796621849/5c11f910eee04ade9b9669b1f3c49850.webp?ts=1796621858"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1086-2.webp",
+              "images/shop-ferrari-LSF1086-3.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LSF1086-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1086-2.webp": "3f9ae9a489a4bfba5ed0841bbb3c920cb3ba307559816725022913a14b053c64",
+              "images/shop-ferrari-LSF1086-3.webp": "cea5bb103c1b3aac3a8bf72dcbc595cd62a271ee759f3ccd906ba9b5385c80c2",
+              "images/shop-ferrari-LSF1086-1.webp": "f0a451c34b46c07d0c4b602c2c7dec67517adefe16bbaf820a99a9999e21b0d1"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1087",
+          "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner/lsf1087-de",
+          "product_number": "LSF1087",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9e/54/a5/1784563432/c63678ab66a44baea4c094e1f08e010d.webp?ts=1794377460",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/1d/45/c2/1796621885/9aafa8be95ee4b2284eaa8c698a8da1b.webp?ts=1796621904"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1087-2.webp",
+              "images/shop-ferrari-LSF1087-3.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LSF1087-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1087-2.webp": "cd425cbe463ffefcfd79cdb8a52749871a4f10788bcfacae25221bbc2c80be0b",
+              "images/shop-ferrari-LSF1087-3.webp": "c6f7ced3fc9fa9c614cb962d6ff99a54e1fa403f8876affeb35b51e9b327a3bb",
+              "images/shop-ferrari-LSF1087-1.webp": "472cb175bd658b508146542734a2666b1ea069752adbad945137d5d9d54ee5a4"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1273",
+          "name": "Oracle Red Bull Racing RB22 No.3 6th Australian GP 2026 \nMax Verstappen",
+          "url": "https://www.sparkmodel.com/products/8991de44-2748-4830-8148-5395be14e7d7",
+          "product_number": "18S1273",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/fd64ba7f-a1e4-4aa5-8436-42e1ce62424b.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d75ce4c6-c574-4182-a0af-ec9272a8a7c0.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-18S1273-1.webp",
+              "images/spark-18S1273-2.webp",
+              "images/spark-18S1273-3.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-18S1273-1.webp": "6672035e1805b0368f278ca515069a2253c0aef59dcba93f5c16107802e32f7d",
+              "images/spark-18S1273-2.webp": "d137bb5a93c4491881e47214737a526053019b5076927cada006642c9754f0a4",
+              "images/spark-18S1273-3.webp": "35020d5022299f1e444d5c32dc874c2f5687c964cedcffb8e6239f9ceefe18de"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 3
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1274",
+          "name": "Oracle Red Bull Racing RB22 No.6 8th Chinese GP 2026 \nIsack Hadjar",
+          "url": "https://www.sparkmodel.com/products/9f9fe042-a6b8-4011-b2c5-308d9c728be2",
+          "product_number": "18S1274",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/96bc43a5-13a9-495e-8e7d-c8cafc4825a3.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/39d90f89-0544-4c0c-a16f-a5d230ee237c.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-18S1274-1.webp",
+              "images/spark-18S1274-2.webp",
+              "images/spark-18S1274-3.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-18S1274-1.webp": "5b87831bd076546b8780d52986c1a6de9ea8b2d165a90adee46f4772df707e51",
+              "images/spark-18S1274-2.webp": "c8e8acd5502409d2ea5cc9d59fbdbf99ef427896707e49740c9366d618f7e6f8",
+              "images/spark-18S1274-3.webp": "1f2efff58df27079837398978afe6f4d6f129acb00a82253facf72c278920b21"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 3
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-06T21:33:36.140507+00:00",
       "entries": [
         {
@@ -19724,19 +19941,11 @@
           "scale": "1/18",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-18S1273-1.webp",
-              "images/spark-18S1273-2.webp",
-              "images/spark-18S1273-3.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-18S1273-1.webp": "4102ed402c61c25c7666f05b4eac21365f64fbbea33935748dd717569d5f7935",
-              "images/spark-18S1273-2.webp": "8514d955bd15bca10085b2db50ccc164513e1e528447cc62ac4977b5f515041b",
-              "images/spark-18S1273-3.webp": "ee8a71b247176b27e41bfc49978c34e7beea25f3ba7c185f0ec1ef1701ff889b"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 3,
@@ -19752,19 +19961,11 @@
           "scale": "1/18",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-18S1274-1.webp",
-              "images/spark-18S1274-2.webp",
-              "images/spark-18S1274-3.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-18S1274-1.webp": "6b89796a6233e66071ca23a06b9989284404506ab80c159e5af48ed13499fed5",
-              "images/spark-18S1274-2.webp": "2c71c18f6e5373491b34c93606c1a02c31438491208ec6c7e039509bc8c4c41c",
-              "images/spark-18S1274-3.webp": "d69dca789d2c802682d02a259f4f11a89b778ae941ddd0c6f609deddb4de6109"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 3,
