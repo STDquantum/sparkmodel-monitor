@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:41:05.505382+00:00",
+  "generated_at": "2026-12-08T11:16:42.291578+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -2439,12 +2439,12 @@
       },
       "description": "1/64 BURAGO - RED BULL - F1  RB21 TEAM ORACLE RED BULL RACING N 22 SEASON 2025 YUKI TSUNODA",
       "brand": "Burago",
-      "price": "9.45",
+      "price": "9.95",
       "currency": "EUR",
       "gtin": "4893993020065",
       "weight": "",
       "length": "",
-      "availability": "Available",
+      "availability": "Catalogue",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/191734-2.jpg",
         "https://bucket.carmodel.com/images/cm-lg/191734_1-2.jpg"
@@ -2812,7 +2812,7 @@
       "gtin": "4893993280711",
       "weight": "",
       "length": "",
-      "availability": "Catalogue",
+      "availability": "Available",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/191771-6.jpg",
         "https://bucket.carmodel.com/images/cm-lg/191771_1-6.jpg",
@@ -10951,191 +10951,6 @@
       ]
     },
     {
-      "id": "burago-206670",
-      "name": "CADILLAC BLISTER BOX WITH STANDING FIGURE - VALTTERI BOTTAS - F1 MAC-26 TEAM CADILLAC N 77 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-58304-77/1-64/cadillac/blister-box-with-standing-figure-valtteri-bottas-f1-mac-26-team-cadillac-n-77-season-2026/206670",
-      "images": [
-        "images/burago-206670-1.jpg",
-        "images/burago-206670-2.jpg"
-      ],
-      "properties": {
-        "Trademark": "BURAGO",
-        "Brand": "CADILLAC",
-        "Model": "BLISTER BOX WITH STANDING FIGURE - VALTTERI BOTTAS - F1 MAC-26 TEAM CADILLAC N 77 SEASON 2026",
-        "Scale": "1/64",
-        "Carmodel code": "CAR206670",
-        "Manufacturer code": "18-58304-77",
-        "Colour": "WHITE GREY BLACK",
-        "Material": "DIE-CAST",
-        "Year": "2026",
-        "Notes": "BLISTER",
-        "Product number": "18-58304-77",
-        "Manufacturer": "Burago",
-        "Model code": "MAC-26",
-        "Expected release": "Available within quarter 1/2027"
-      },
-      "description": "1/64 BURAGO - CADILLAC - BLISTER BOX WITH STANDING FIGURE - VALTTERI BOTTAS - F1  MAC-26 TEAM CADILLAC N 77 SEASON 2026",
-      "brand": "Burago",
-      "price": "15.25",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "Coming soon",
-      "image_urls": [
-        "https://bucket.carmodel.com/images/cm-lg/206670.jpg",
-        "https://bucket.carmodel.com/images/cm-lg/206670_1.jpg"
-      ]
-    },
-    {
-      "id": "burago-206671",
-      "name": "CADILLAC BLISTER BOX WITH STANDING FIGURE - SERGIO PEREZ - F1 MAC-26 TEAM CADILLAC N 11 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-58304-11/1-64/cadillac/blister-box-with-standing-figure-sergio-perez-f1-mac-26-team-cadillac-n-11-season-2026/206671",
-      "images": [
-        "images/burago-206671-1.jpg",
-        "images/burago-206671-2.jpg"
-      ],
-      "properties": {
-        "Trademark": "BURAGO",
-        "Brand": "CADILLAC",
-        "Model": "BLISTER BOX WITH STANDING FIGURE - SERGIO PEREZ - F1 MAC-26 TEAM CADILLAC N 11 SEASON 2026",
-        "Scale": "1/64",
-        "Carmodel code": "CAR206671",
-        "Manufacturer code": "18-58304-11",
-        "Colour": "WHITE GREY BLACK",
-        "Material": "DIE-CAST",
-        "Year": "2026",
-        "Notes": "BLISTER",
-        "Product number": "18-58304-11",
-        "Manufacturer": "Burago",
-        "Model code": "MAC-26",
-        "Expected release": "Available within quarter 1/2027"
-      },
-      "description": "1/64 BURAGO - CADILLAC - BLISTER BOX WITH STANDING FIGURE - SERGIO PEREZ - F1  MAC-26 TEAM CADILLAC N 11 SEASON 2026",
-      "brand": "Burago",
-      "price": "15.25",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "Coming soon",
-      "image_urls": [
-        "https://bucket.carmodel.com/images/cm-lg/206671.jpg",
-        "https://bucket.carmodel.com/images/cm-lg/206671_1.jpg"
-      ]
-    },
-    {
-      "id": "burago-206672",
-      "name": "RED BULL BLISTER BOX WITH STANDING FIGURE - ISACK HADJAR - F1 RB22 TEAM ORACLE RED BULL RACING N 6 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-58306-6/1-64/red-bull/blister-box-with-standing-figure-isack-hadjar-f1-rb22-team-oracle-red-bull-racing-n-6-season-2026/206672",
-      "images": [
-        "images/burago-206672-1.jpg",
-        "images/burago-206672-2.jpg"
-      ],
-      "properties": {
-        "Trademark": "BURAGO",
-        "Brand": "RED BULL",
-        "Model": "BLISTER BOX WITH STANDING FIGURE - ISACK HADJAR - F1 RB22 TEAM ORACLE RED BULL RACING N 6 SEASON 2026",
-        "Scale": "1/64",
-        "Carmodel code": "CAR206672",
-        "Manufacturer code": "18-58306-6",
-        "Colour": "BLUE YELLOW BLACK",
-        "Material": "DIE-CAST",
-        "Year": "2026",
-        "Notes": "BLISTER",
-        "Product number": "18-58306-6",
-        "Manufacturer": "Burago",
-        "Model code": "RB22",
-        "Expected release": "Available within quarter 1/2027"
-      },
-      "description": "1/64 BURAGO - RED BULL - BLISTER BOX WITH STANDING FIGURE - ISACK HADJAR - F1  RB22 TEAM ORACLE RED BULL RACING N 6 SEASON 2026",
-      "brand": "Burago",
-      "price": "15.25",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "Coming soon",
-      "image_urls": [
-        "https://bucket.carmodel.com/images/cm-lg/206672.jpg",
-        "https://bucket.carmodel.com/images/cm-lg/206672_1.jpg"
-      ]
-    },
-    {
-      "id": "burago-206673",
-      "name": "RED BULL BLISTER BOX WITH STANDING FIGURE - MAX VERSTAPPEN - F1 RB22 TEAM ORACLE RED BULL RACING N 3 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-58306-3/1-64/red-bull/blister-box-with-standing-figure-max-verstappen-f1-rb22-team-oracle-red-bull-racing-n-3-season-2026/206673",
-      "images": [
-        "images/burago-206673-1.jpg",
-        "images/burago-206673-2.jpg"
-      ],
-      "properties": {
-        "Trademark": "BURAGO",
-        "Brand": "RED BULL",
-        "Model": "BLISTER BOX WITH STANDING FIGURE - MAX VERSTAPPEN - F1 RB22 TEAM ORACLE RED BULL RACING N 3 SEASON 2026",
-        "Scale": "1/64",
-        "Carmodel code": "CAR206673",
-        "Manufacturer code": "18-58306-3",
-        "Colour": "BLUE YELLOW BLACK",
-        "Material": "DIE-CAST",
-        "Year": "2026",
-        "Notes": "BLISTER",
-        "Product number": "18-58306-3",
-        "Manufacturer": "Burago",
-        "Model code": "RB22",
-        "Expected release": "Available within quarter 1/2027"
-      },
-      "description": "1/64 BURAGO - RED BULL - BLISTER BOX WITH STANDING FIGURE - MAX VERSTAPPEN - F1  RB22 TEAM ORACLE RED BULL RACING N 3 SEASON 2026",
-      "brand": "Burago",
-      "price": "15.25",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "Coming soon",
-      "image_urls": [
-        "https://bucket.carmodel.com/images/cm-lg/206673.jpg",
-        "https://bucket.carmodel.com/images/cm-lg/206673_1.jpg"
-      ]
-    },
-    {
-      "id": "burago-206674",
-      "name": "MERCEDES GP BLISTER BOX WITH STANDING FIGURE - GEORGE RUSSELL - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 63 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-58307-63/1-64/mercedes-gp/blister-box-with-standing-figure-george-russell-f1-w17e-performance-team-amg-petronas-n-63-season-2026/206674",
-      "images": [
-        "images/burago-206674-1.jpg",
-        "images/burago-206674-2.jpg"
-      ],
-      "properties": {
-        "Trademark": "BURAGO",
-        "Brand": "MERCEDES GP",
-        "Model": "BLISTER BOX WITH STANDING FIGURE - GEORGE RUSSELL - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 63 SEASON 2026",
-        "Scale": "1/64",
-        "Carmodel code": "CAR206674",
-        "Manufacturer code": "18-58307-63",
-        "Colour": "SILVER GREEN BLACK",
-        "Material": "DIE-CAST",
-        "Year": "2026",
-        "Notes": "BLISTER",
-        "Product number": "18-58307-63",
-        "Manufacturer": "Burago",
-        "Model code": "W17",
-        "Expected release": "Available within quarter 1/2027"
-      },
-      "description": "1/64 BURAGO - MERCEDES GP - BLISTER BOX WITH STANDING FIGURE - GEORGE RUSSELL - F1  W17E PERFORMANCE TEAM AMG PETRONAS N 63 SEASON 2026",
-      "brand": "Burago",
-      "price": "15.25",
-      "currency": "EUR",
-      "gtin": "",
-      "weight": "",
-      "length": "",
-      "availability": "Coming soon",
-      "image_urls": [
-        "https://bucket.carmodel.com/images/cm-lg/206674.jpg",
-        "https://bucket.carmodel.com/images/cm-lg/206674_1.jpg"
-      ]
-    },
-    {
       "id": "burago-206675",
       "name": "MERCEDES GP BLISTER BOX WITH STANDING FIGURE - ANDREA KIMI ANTONELLI - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION SEASON 2026",
       "url": "https://www.carmodel.com/burago/18-58307-12/1-64/mercedes-gp/blister-box-with-standing-figure-andrea-kimi-antonelli-f1-w17e-performance-team-amg-petronas-n-12-world-champion-season-2026/206675",
@@ -11193,17 +11008,16 @@
         "Notes": "BLISTER",
         "Product number": "18-58305-1",
         "Manufacturer": "Burago",
-        "Model code": "MCL40",
-        "Expected release": "Available within quarter 1/2027"
+        "Model code": "MCL40"
       },
       "description": "1/64 BURAGO - McLAREN - BLISTER BOX WITH STANDING FIGURE - LANDO NORRIS - F1  MCL40 TEAM McLAREN MASTERCARD N 1 SEASON 2026",
       "brand": "Burago",
-      "price": "15.25",
+      "price": "16.95",
       "currency": "EUR",
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon",
+      "availability": "Catalogue",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/206676.jpg",
         "https://bucket.carmodel.com/images/cm-lg/206676_1.jpg"
@@ -11230,17 +11044,16 @@
         "Notes": "BLISTER",
         "Product number": "18-58305-81",
         "Manufacturer": "Burago",
-        "Model code": "MCL40",
-        "Expected release": "Available within quarter 1/2027"
+        "Model code": "MCL40"
       },
       "description": "1/64 BURAGO - McLAREN - BLISTER BOX WITH STANDING FIGURE - OSCAR PIASTRI - F1  MCL40 TEAM McLAREN MASTERCARD N 81 SEASON 2026",
       "brand": "Burago",
-      "price": "15.25",
+      "price": "16.95",
       "currency": "EUR",
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon",
+      "availability": "Catalogue",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/206677.jpg",
         "https://bucket.carmodel.com/images/cm-lg/206677_1.jpg"
@@ -11267,17 +11080,16 @@
         "Notes": "BLISTER",
         "Product number": "18-56814-16",
         "Manufacturer": "Burago",
-        "Model code": "SF-26",
-        "Expected release": "Available within quarter 1/2027"
+        "Model code": "SF-26"
       },
       "description": "1/64 BURAGO - FERRARI - BLISTER BOX WITH STANDING FIGURE - CHARLES LECLERC - F1  SF-26 TEAM SCUDERIA FERRARI HP SF26 N 16 SEASON 2026",
       "brand": "Burago",
-      "price": "15.25",
+      "price": "16.95",
       "currency": "EUR",
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon",
+      "availability": "Catalogue",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/206678.jpg",
         "https://bucket.carmodel.com/images/cm-lg/206678_1.jpg"
@@ -11304,17 +11116,16 @@
         "Notes": "BLISTER",
         "Product number": "18-56814-44",
         "Manufacturer": "Burago",
-        "Model code": "SF-26",
-        "Expected release": "Available within quarter 1/2027"
+        "Model code": "SF-26"
       },
       "description": "1/64 BURAGO - FERRARI - BLISTER BOX WITH STANDING FIGURE - LEWIS HAMILTON - F1  SF-26 TEAM SCUDERIA FERRARI HP SF26 N 44 SEASON 2026",
       "brand": "Burago",
-      "price": "15.25",
+      "price": "16.95",
       "currency": "EUR",
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon",
+      "availability": "Catalogue",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/206679.jpg",
         "https://bucket.carmodel.com/images/cm-lg/206679_1.jpg"
