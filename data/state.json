@@ -56,7 +56,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-07T12:50:28.469059+00:00",
+  "updated_at": "2026-12-08T02:40:56.180382+00:00",
   "total": 1055,
   "items": {
     "bbr-bbr1229c16": {
@@ -5608,7 +5608,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2025",
-      "availability": "Pre-order"
+      "availability": "Available"
     },
     "minichamps-019ef970b3ff72d1aef523991743895d": {
       "name": "MERCEDES-AMG PETRONAS FORMULA ONE TEAM F1 W16 E PERFORMANCE - G. RUSSELL - WINNER SINGAPORE GP 2025",
@@ -6978,7 +6978,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Pre-order"
+      "availability": "Available"
     },
     "minichamps-minichamps-1660034": {
       "name": "VISA CASH APP RB FORMULA ONE VCARB 03 - ARVID LINDBLAD - AUSTRALIAN GP 2026 - 1ST POINTS",
@@ -7015,7 +7015,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Pre-order"
+      "availability": "Available"
     },
     "minichamps-minichamps-1660038": {
       "name": "MERCEDES-AMG PETR. F1 TEAM W17 - KIMI ANTONELLI – WINNER CHINESE GP 2026 W/PITBOARD",
@@ -7261,7 +7261,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Pre-order"
+      "availability": "Sold out"
     },
     "minichamps-minichamps-1660065": {
       "name": "VISA CASH APP RB FORMULA ONE VCARB 03 - ARVID LINDBLAD - JAPANESE GP 2026",
@@ -10301,7 +10301,7 @@
       "source_id": "19115a63-715e-4209-b92e-79c4c577ec04",
       "name": "Mercedes-AMG Petronas Formula 1 Team W17 No.63 Winner Austrian GP 2026 \nGeorge Russell \n(With number board)",
       "url": "https://www.sparkmodel.com/products/19115a63-715e-4209-b92e-79c4c577ec04",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/daf7fbd3-d666-4d26-867f-d7d613c0147d.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/e279d0a2-af25-4ad7-a862-8c7eadcf68c0.webp",
       "availability": "In development",
       "product_number": "S9332",
       "scale": "1/43",
@@ -12280,12 +12280,11 @@
   "changes": {
     "added": [],
     "changed": [
-      "minichamps-019ef96fb98473c9b98063c007890577",
-      "minichamps-019ef96fba0a735d8e908fc553756c7e",
-      "shop-ferrari-LSF1086",
-      "shop-ferrari-LSF1087",
-      "spark-18S1273",
-      "spark-18S1274"
+      "minichamps-019ef970b36771f0ad447540c4b38569",
+      "minichamps-minichamps-1660033",
+      "minichamps-minichamps-1660037",
+      "minichamps-minichamps-1660064",
+      "spark-S9332"
     ],
     "removed": []
   }

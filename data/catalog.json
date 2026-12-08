@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:50:40.523002+00:00",
+  "generated_at": "2026-12-08T02:41:05.505382+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -14777,10 +14777,11 @@
         "Product number": "117251701",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "RED BULL RACING",
         "Driver": "VERSTAPPEN, MAX",
-        "Material": "RESIN"
+        "Material": "RESIN",
+        "First delivery": "Calendar week 50/2026"
       },
       "description": "",
       "brand": "Minichamps",
@@ -14789,7 +14790,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-019ef970b3ff72d1aef523991743895d",
@@ -18799,10 +18800,11 @@
         "Product number": "117260131",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "HAAS",
         "Driver": "OCON, ESTEBAN",
         "Material": "RESIN",
+        "First delivery": "Calendar week 50/2026",
         "Model": "VF-26"
       },
       "description": "",
@@ -18812,7 +18814,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1660034",
@@ -18905,10 +18907,11 @@
         "Product number": "117260187",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "HAAS",
         "Driver": "BEARMAN, OLIVER",
         "Material": "RESIN",
+        "First delivery": "Calendar week 50/2026",
         "Model": "VF-26"
       },
       "description": "",
@@ -18918,7 +18921,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1660038",
@@ -19628,10 +19631,11 @@
         "Product number": "417260331",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "sold out",
         "Brand": "HAAS",
         "Driver": "OCON, ESTEBAN",
         "Material": "RESIN",
+        "First delivery": "Calendar week 51/2026",
         "Model": "VF-26"
       },
       "description": "",
@@ -19641,7 +19645,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-minichamps-1660065",
@@ -27159,7 +27163,9 @@
       "name": "Mercedes-AMG Petronas Formula 1 Team W17 No.63 Winner Austrian GP 2026 \nGeorge Russell \n(With number board)",
       "url": "https://www.sparkmodel.com/products/19115a63-715e-4209-b92e-79c4c577ec04",
       "images": [
-        "images/spark-S9332-1.webp"
+        "images/spark-S9332-1.webp",
+        "images/spark-S9332-2.webp",
+        "images/spark-S9332-3.webp"
       ],
       "properties": {
         "Scale": "1/43",

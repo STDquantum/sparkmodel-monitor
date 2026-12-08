@@ -1,6 +1,190 @@
 {
   "updates": [
     {
+      "date": "2026-12-08T02:41:05.505382+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-019ef970b36771f0ad447540c4b38569",
+          "name": "ORACLE RED BULL RACING RB21 - MAX VERSTAPPEN - WINNER AZERBAIJAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef970b36771f0ad447540c4b38569?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "117251701",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "in stock"
+            },
+            {
+              "field": "First delivery",
+              "before": "",
+              "after": "Calendar week 50/2026"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660033",
+          "name": "TGR HAAS F1 TEAM VF-26 - ESTEBAN OCON - AUSTRALIAN GP 2026",
+          "url": "https://www.minichamps.de/en/TGR-HAAS-F1-TEAM-VF-26-ESTEBAN-OCON-AUSTRALIAN-GP-2026/117260131",
+          "product_number": "117260131",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "in stock"
+            },
+            {
+              "field": "First delivery",
+              "before": "",
+              "after": "Calendar week 50/2026"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660037",
+          "name": "TGR HAAS F1 TEAM VF-26 - OLIVER BEARMAN - AUSTRALIAN GP 2026",
+          "url": "https://www.minichamps.de/en/TGR-HAAS-F1-TEAM-VF-26-OLIVER-BEARMAN-AUSTRALIAN-GP-2026/117260187",
+          "product_number": "117260187",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "in stock"
+            },
+            {
+              "field": "First delivery",
+              "before": "",
+              "after": "Calendar week 50/2026"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660064",
+          "name": "TGR HAAS F1 TEAM VF-26 - ESTEBAN OCON - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/TGR-HAAS-F1-TEAM-VF-26-ESTEBAN-OCON-JAPANESE-GP-2026/417260331",
+          "product_number": "417260331",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Sold out"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "sold out"
+            },
+            {
+              "field": "First delivery",
+              "before": "",
+              "after": "Calendar week 51/2026"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9332",
+          "name": "Mercedes-AMG Petronas Formula 1 Team W17 No.63 Winner Austrian GP 2026 \nGeorge Russell \n(With number board)",
+          "url": "https://www.sparkmodel.com/products/19115a63-715e-4209-b92e-79c4c577ec04",
+          "product_number": "S9332",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/daf7fbd3-d666-4d26-867f-d7d613c0147d.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/e279d0a2-af25-4ad7-a862-8c7eadcf68c0.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9332-2.webp",
+              "images/spark-S9332-3.webp"
+            ],
+            "changed": [
+              "images/spark-S9332-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9332-2.webp": "56d2e68a26ba43833e5824a718d1c35c554a7ac0ba185a22c2e45087cba80eca",
+              "images/spark-S9332-3.webp": "5cebb3f52b158faa1601a849a339af6e480d76a725f8730446702d1502c75717",
+              "images/spark-S9332-1.webp": "4a608789fc9f46e9ac76eee093b5c357253dd80814b4dbdc8266326dae641248"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-07T12:50:40.523002+00:00",
       "entries": [
         {
@@ -27011,15 +27195,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9332-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9332-1.webp": "a1515d49c140b4c43443b9a2c10317d2209e5227f6e24c87fe732e39da8621fd"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
