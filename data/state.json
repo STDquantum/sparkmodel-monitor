@@ -56,7 +56,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-08T11:15:22.025778+00:00",
+  "updated_at": "2026-12-08T13:43:30.278906+00:00",
   "total": 1050,
   "items": {
     "bbr-bbr1229c16": {
@@ -9444,7 +9444,7 @@
     "spark-64S120": {
       "source": "sparkmodel",
       "source_id": "1c80ac7e-05df-4cd1-b0fc-8bc08207db9b",
-      "name": "Cadillac Formula 1 Team MAC-26 No.11 Australian GP 2026\nPerez Sergio",
+      "name": "Cadillac Formula 1 Team MAC-26 No.11 Australian GP 2026\nSergio Perez",
       "url": "https://www.sparkmodel.com/products/1c80ac7e-05df-4cd1-b0fc-8bc08207db9b",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d2571825-1407-4df0-a67f-34fbdb1b7a10.webp",
       "availability": "In development",
@@ -9710,7 +9710,7 @@
       "source_id": "12c45bc8-7cc2-4477-9017-8f174fa56c43",
       "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.30 7th Chinese GP 2026 \nLiam Lawson",
       "url": "https://www.sparkmodel.com/products/12c45bc8-7cc2-4477-9017-8f174fa56c43",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a1c2e3d4-0091-44dc-8340-f9728b42c9ca.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c80a7c75-76e1-43a3-a468-7555c763126b.webp",
       "availability": "In development",
       "product_number": "64S142",
       "scale": "1/64",
@@ -9722,7 +9722,7 @@
       "source_id": "350377eb-3c8f-47fe-ad66-b1c3e12826ce",
       "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.41 8th Australian GP 2026 \nArvid Lindblad",
       "url": "https://www.sparkmodel.com/products/350377eb-3c8f-47fe-ad66-b1c3e12826ce",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/f7ea971e-668d-48f8-acad-fc874b5103b3.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3f3f8863-5320-4641-ad39-0d43569e2728.webp",
       "availability": "In development",
       "product_number": "64S143",
       "scale": "1/64",
@@ -12205,19 +12205,9 @@
   "changes": {
     "added": [],
     "changed": [
-      "burago-191734",
-      "burago-191771",
-      "burago-206676",
-      "burago-206677",
-      "burago-206678",
-      "burago-206679"
+      "spark-64S142",
+      "spark-64S143"
     ],
-    "removed": [
-      "burago-206670",
-      "burago-206671",
-      "burago-206672",
-      "burago-206673",
-      "burago-206674"
-    ]
+    "removed": []
   }
 }

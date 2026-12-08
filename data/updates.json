@@ -1,6 +1,81 @@
 {
   "updates": [
     {
+      "date": "2026-12-08T13:43:33.125730+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "spark-64S142",
+          "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.30 7th Chinese GP 2026 \nLiam Lawson",
+          "url": "https://www.sparkmodel.com/products/12c45bc8-7cc2-4477-9017-8f174fa56c43",
+          "product_number": "64S142",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a1c2e3d4-0091-44dc-8340-f9728b42c9ca.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c80a7c75-76e1-43a3-a468-7555c763126b.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-64S142-2.webp",
+              "images/spark-64S142-3.webp"
+            ],
+            "changed": [
+              "images/spark-64S142-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S142-2.webp": "b2d5bb7528cd70b100b4367eb2c2179a48ce21cc4c69ba83d5f3d23a13cb5f6b",
+              "images/spark-64S142-3.webp": "d06e650584b4244f26baba256cf7236e469a86b8dff4b590156fec8e9967ea6d",
+              "images/spark-64S142-1.webp": "575aca2f21079e6c6ff5d9801b1a2fbdeecefbe6ccf3178d41e7d2c1f3ebdc56"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S143",
+          "name": "Visa Cash App Racing Bulls Formula One Team VCARB 03 No.41 8th Australian GP 2026 \nArvid Lindblad",
+          "url": "https://www.sparkmodel.com/products/350377eb-3c8f-47fe-ad66-b1c3e12826ce",
+          "product_number": "64S143",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/f7ea971e-668d-48f8-acad-fc874b5103b3.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3f3f8863-5320-4641-ad39-0d43569e2728.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-64S143-2.webp",
+              "images/spark-64S143-3.webp"
+            ],
+            "changed": [
+              "images/spark-64S143-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S143-2.webp": "1bf390b068a7ef40c9f10c2b2765097e7cd8d7504f1c6ed2e93f3d2b3ab3b28f",
+              "images/spark-64S143-3.webp": "a45d5b445cc174a6cc6f37ce1f76da9a1b2996d7304288edb9cb972c09630043",
+              "images/spark-64S143-1.webp": "f485a7b245308d7fc4e9461678b2a1b65c264859d3c24a8874027c824f523ff0"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-08T11:16:42.291578+00:00",
       "entries": [
         {
@@ -69,7 +144,9 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "hashes": {}
+            "hashes": {},
+            "added": [],
+            "changed": []
           },
           "image_counts": {
             "added": 0,
@@ -85,7 +162,9 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "hashes": {}
+            "hashes": {},
+            "added": [],
+            "changed": []
           },
           "image_counts": {
             "added": 0,
@@ -101,7 +180,9 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "hashes": {}
+            "hashes": {},
+            "added": [],
+            "changed": []
           },
           "image_counts": {
             "added": 0,
@@ -117,7 +198,9 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "hashes": {}
+            "hashes": {},
+            "added": [],
+            "changed": []
           },
           "image_counts": {
             "added": 0,
@@ -133,7 +216,9 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "hashes": {}
+            "hashes": {},
+            "added": [],
+            "changed": []
           },
           "image_counts": {
             "added": 0,
@@ -26723,15 +26808,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S142-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S142-1.webp": "33dbcb1a3401a0b6e95c9e5926b787216e2748541bfab976a57c95ee162aac02"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
@@ -26747,15 +26828,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S143-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S143-1.webp": "9df26ea9fc4c4553445eca63843562f21c254b2dedf250593ca9daf0e49906ed"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
