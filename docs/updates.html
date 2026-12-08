@@ -9,7 +9,7 @@
   * { box-sizing:border-box; } html { scroll-behavior:smooth; } body { margin:0; } body.modal-open { overflow:hidden; } a { color:#85b9ff; } p { color:#b9c2d0;line-height:1.5; }
   header { padding:2rem max(1rem,calc((100% - 1280px)/2));background:#171b23;position:sticky;top:0;z-index:2;box-shadow:0 2px 14px #0006; }
   .header-top { display:flex;align-items:flex-start;justify-content:space-between;gap:1rem; } h1 { margin:0 0 .35rem; } header p { margin:.35rem 0 0; }
-  .header-nav { display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem; } .filters { display:flex;flex-wrap:wrap;gap:.65rem;max-width:1280px;align-items:stretch;margin-top:1rem; } .filters > input { flex:2 1 260px; } .filters > select { flex:1 1 145px;min-width:0; } .filters input,.filters select { width:100%;padding:.75rem .8rem;border-radius:.5rem;border:1px solid #526074;background:#101217;color:#fff;font:inherit; } .filters select { appearance:none;padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 5 5 5 5-5' fill='none' stroke='%23f5f7fa' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:1rem; } #sort-order,#clear-filters { flex:0 0 2.6rem;padding:.75rem .4rem;border-radius:.5rem;border:1px solid #526074;background:#101217;color:#fff;font:1rem/1 system-ui;cursor:pointer;display:flex;align-items:center;justify-content:center; } #sort-order:hover,#clear-filters:hover { background:#263448; } #sort-order[data-order="desc"] { color:#85b9ff; } #clear-filters { font-size:1.35rem; } #clear-filters:hover { color:#ff9a9a;border-color:#9f5e67; } #count { margin:.8rem 0 0;font-size:.9rem; } #toggle-filters { position:absolute;right:1rem;bottom:.7rem;border:0;padding:.35rem 0;background:transparent;color:#9da9ba;font:inherit;cursor:pointer; } #toggle-filters:hover { color:#f5f7fa; } header.filters-collapsed { padding-bottom:2.8rem; } header.filters-collapsed .header-nav { margin-bottom:0; } header.filters-collapsed .header-top,header.filters-collapsed .filters,header.filters-collapsed #count { display:none; }
+  .header-nav { display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem; } .filters { display:flex;flex-wrap:wrap;gap:.65rem;max-width:1280px;align-items:stretch;margin-top:1rem; } .filters > input { flex:2 1 260px; } .filters > select { flex:1 1 145px;min-width:0; } .filters input,.filters select { width:100%;padding:.75rem .8rem;border-radius:.5rem;border:1px solid #526074;background:#101217;color:#fff;font:inherit; } .filters select { appearance:none;padding-right:2.4rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 5 5 5 5-5' fill='none' stroke='%23f5f7fa' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:1rem; } #sort-order,#clear-filters { flex:0 0 2.6rem;padding:.75rem .4rem;border-radius:.5rem;border:1px solid #526074;background:#101217;color:#fff;font:1rem/1 system-ui;cursor:pointer;display:flex;align-items:center;justify-content:center; } #sort-order:hover,#clear-filters:hover { background:#263448; } #sort-order[data-order="desc"] { color:#85b9ff; } #clear-filters { font-size:1.35rem; } #clear-filters:hover { color:#ff9a9a;border-color:#9f5e67; } #count { margin:.8rem 0 0;font-size:.9rem; } #toggle-filters { display:block;margin:.5rem 0 0 auto;border:0;padding:.35rem 0;background:transparent;color:#9da9ba;font:inherit;cursor:pointer; } #toggle-filters:hover { color:#f5f7fa; } header.filters-collapsed .header-nav { margin-bottom:0; } header.filters-collapsed .header-top,header.filters-collapsed .filters,header.filters-collapsed #count { display:none; }
   .backnav { display:inline-block;margin-bottom:1rem;color:#f5f7fa;text-decoration:none;font-size:.82rem;opacity:.78; } .backnav:hover,.backnav:focus-visible { color:#fff;opacity:1;text-decoration:underline; }
   .back-link { flex:none;border:1px solid #526074;border-radius:.5rem;padding:.65rem .85rem;text-decoration:none;background:#101217; } .back-link:hover { background:#263448; }
   main { max-width:1280px;margin:auto;padding:1.25rem; } .run { margin:0 0 2rem; } .run h2 { margin:1.5rem 0 1rem;font-size:1.1rem;border-bottom:1px solid #394252;padding-bottom:.6rem; }
@@ -26,16 +26,17 @@
   .pictures { display:flex;gap:.5rem;overflow-x:auto;padding:.65rem 1rem 1rem;margin-top:auto;background:#141922;border-top:1px solid #29313d; }
   .picture { flex:0 0 112px;border:1px solid #526074;border-radius:.45rem;background:#101217;padding:0;overflow:hidden;color:#b9c2d0;cursor:zoom-in;text-align:left;font:inherit; }
   .picture:hover,.picture:focus-visible { border-color:#85b9ff;outline:none; } .picture img { width:100%;height:84px;object-fit:contain;background:#fff;display:block; } .picture span { display:block;padding:.3rem .4rem;font-size:.75rem; }
-  #modal { position:fixed;inset:0;height:100dvh;background:#05070bf2;display:none;z-index:10;padding:clamp(.6rem,1.5vw,1.25rem);overflow:hidden;overscroll-behavior:none; }
-  #modal.open { display:grid;grid-template-rows:auto min(70dvh,760px) auto;gap:clamp(.7rem,2vh,1.3rem) 0;place-content:center; }
+  #modal { position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;background:transparent;color:inherit;display:none;padding:clamp(.6rem,1.5vw,1.25rem);overflow:hidden;overscroll-behavior:none; }
+  #modal::backdrop { background:#05070bf2; }
+  #modal[open] { display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(.7rem,2vh,1.3rem) 0;justify-content:center; }
   .modal-top { display:flex;align-items:center;justify-content:space-between;gap:1rem;width:min(94vw,1280px);margin:auto; } .modal-heading { min-width:0;display:grid;gap:.18rem; }
   .modal-title { color:#fff;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; } .modal-meta { color:#aeb9c8;font-size:.82rem; }
   .close,.nav { border:1px solid #6c7889;background:#1d2530;color:#fff;border-radius:.45rem;cursor:pointer;font:inherit; } .close { padding:.55rem .8rem;flex:none; }
-  .stage { min-height:0;height:100%;display:grid;grid-template-columns:3.2rem minmax(0,1fr) 3.2rem;align-items:center;gap:.5rem;width:min(94vw,1280px);margin:auto;overflow:hidden; }
+  .stage { min-height:0;height:100%;max-height:760px;display:grid;grid-template-columns:3.2rem minmax(0,1fr) 3.2rem;align-items:center;gap:.5rem;width:min(94vw,1280px);margin:auto;overflow:hidden; }
   .stage img { width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;min-height:0;margin:auto;display:block;object-fit:contain;transform-origin:center;transition:transform .12s ease-out;cursor:grab;user-select:none;-webkit-user-drag:none;touch-action:none;will-change:transform; }
   .stage img.dragging { cursor:grabbing;transition:none; } .nav { width:3rem;height:3rem;font-size:1.7rem;z-index:1; } .nav:disabled { opacity:.35;cursor:default; }
   #modal-thumbs { display:flex;gap:.5rem;overflow-x:auto;justify-content:center;width:min(94vw,1280px);margin:auto;padding:.1rem .35rem; } #modal-thumbs button { padding:0;border:2px solid transparent;background:#fff;border-radius:.35rem;cursor:pointer;flex:0 0 auto; } #modal-thumbs button.active { border-color:#85b9ff; } #modal-thumbs img { width:70px;height:52px;object-fit:contain;display:block; }
-  @media(max-width:720px) { header { position:static;padding:1.2rem 1.2rem 3rem; } h1 { font-size:1.3rem; } .filters > input { flex-basis:100%; } .filters > select { flex-basis:calc(50% - .65rem); } main { padding:.8rem; } #modal { padding:.55rem; } #modal.open { grid-template-rows:auto min(68dvh,600px) auto; } .modal-top { align-items:flex-start; } .modal-title { white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical; } .close { padding:.45rem .55rem;font-size:.84rem; } .stage { position:relative;width:100%;grid-template-columns:minmax(0,1fr); } .stage .nav { position:absolute;top:50%;transform:translateY(-50%);width:2.4rem;height:2.65rem; } .stage [data-step="-1"] { left:0; } .stage [data-step="1"] { right:0; } #modal-thumbs { justify-content:flex-start; } }
+  @media(max-width:720px) { header { position:static;padding:1.2rem 1.2rem 3rem; } h1 { font-size:1.3rem; } .filters > input { flex-basis:100%; } .filters > select { flex-basis:calc(50% - .65rem); } main { padding:.8rem; } #modal { padding:.55rem; } .stage { max-height:600px; } .modal-top { align-items:flex-start; } .modal-title { white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical; } .close { padding:.45rem .55rem;font-size:.84rem; } .stage { position:relative;width:100%;grid-template-columns:minmax(0,1fr); } .stage .nav { position:absolute;top:50%;transform:translateY(-50%);width:2.4rem;height:2.65rem; } .stage [data-step="-1"] { left:0; } .stage [data-step="1"] { right:0; } #modal-thumbs { justify-content:flex-start; } }
   .report-layout { max-width:1540px;display:grid;grid-template-columns:minmax(13rem,16rem) minmax(0,1fr);gap:1.25rem;align-items:start; }
   .report-toc { position:sticky;top:calc(var(--sticky-header-height, 10rem) + 1rem);min-width:0; }
   .toc-panel { max-height:calc(100dvh - var(--sticky-header-height, 10rem) - 2rem);overflow:auto;padding:.85rem;background:#171b23;border:1px solid #29313d;border-radius:.75rem; }
@@ -54,10 +55,30 @@
   @media(max-width:900px) { .report-layout { grid-template-columns:minmax(0,1fr); } .report-toc { position:static; } .toc-panel { max-height:13rem; } }
   @media(max-width:720px) { .report-layout { padding:.8rem; } .run { scroll-margin-top:1rem; } .back-to-top { right:.8rem;bottom:.8rem; } }
   @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .back-to-top { transition:none; } }
+@media (max-width:720px), (pointer:coarse) {
+  header { position:static; }
+  #toggle-filters { display:none; }
+  header.filters-collapsed .header-nav { margin-bottom:1rem; }
+  header.filters-collapsed .header-top,header.filters-collapsed .filters { display:flex; }
+  header.filters-collapsed #count { display:block; }
+  header { padding-bottom:1.2rem; }
+}
+@media (pointer:coarse) and (min-width:901px) {
+  #report-scroll { position:fixed;inset:0;overflow:auto;overscroll-behavior:contain; }
+  body.modal-open #report-scroll { overflow:hidden; }
+  .report-toc { align-self:stretch;position:static; }
+  .toc-panel {
+    position:sticky;top:1rem;
+    height:var(--toc-height,calc(100dvh - 2rem));max-height:none;
+    display:flex;flex-direction:column;overflow:hidden;
+  }
+  .toc-list { min-height:0;overflow:auto;overscroll-behavior:contain; }
+  .run { scroll-margin-top:1rem; }
+}
 .feed-status { text-align:center;padding:1.5rem;color:#9da9ba;min-height:4rem; }
 .feed-status button { padding:.65rem 1.2rem;border:1px solid #526074;border-radius:.45rem;background:#202b3b;color:#e5ebf3;cursor:pointer;font:inherit; }
 </style>
-<header>
+<div id="report-scroll"><header>
   <div class="header-nav"><a class="backnav" href="https://stdquantum.github.io/F1/index.html">← 返回导航</a></div>
   <div class="header-top"><div><h1>Model Shop · Formula 1</h1><p>更新报告 · 商品、字段与图片变化</p></div><a class="back-link" href="index.html">← 返回商品目录</a></div>
   <div class="filters" id="filter-controls"><input id="search" type="search" placeholder="搜索商品、货号、字段与变化内容…" autocomplete="off"><select id="year-filter"><option value="">全部年份</option></select><select id="team-filter"><option value="">全部车队</option></select><select id="brand-filter"><option value="">全部厂商</option></select><select id="gp-filter" disabled><option value="">先选择年份</option></select><select id="type-filter"><option value="">全部更新类型</option><option value="added">新增商品</option><option value="changed">商品更新</option><option value="removed">商品下架</option></select><select id="scale-filter"><option value="">全部比例</option></select><select id="sort"><option value="updated" selected>按报告时间排序</option><option value="gp">大奖赛排序</option><option value="team">车队排序</option><option value="name">商品名称排序</option><option value="product-number">货号排序</option><option value="scale">比例排序</option><option value="type">更新类型排序</option></select><button id="sort-order" type="button" data-order="desc" title="降序" aria-label="切换升降序">↓</button><button id="clear-filters" type="button" title="清除筛选和排序" aria-label="清除筛选和排序">×</button></div>
@@ -68,9 +89,9 @@
     <div class="toc-panel"><h2 class="toc-heading">报告目录</h2><nav id="toc-list" class="toc-list" aria-label="报告分组"><p class="toc-empty">载入目录…</p></nav></div>
   </aside>
   <div class="report-content"><div id="report"><p>正在载入更新记录…</p></div><div id="report-more" class="feed-status" role="status" aria-live="polite"></div></div>
-</main>
+</main></div>
 <button id="back-to-top" class="back-to-top" type="button" aria-label="回到顶部" aria-hidden="true" tabindex="-1">↑ 回到顶部</button>
-<div id="modal" role="dialog" aria-modal="true" aria-label="查看更新图片" aria-hidden="true"><div class="modal-top"><div class="modal-heading"><a class="modal-title" id="modal-link" target="_blank" rel="noreferrer"></a><span class="modal-meta" id="modal-meta"></span></div><button class="close" type="button" aria-label="关闭大图">关闭 ×</button></div><div class="stage"><button class="nav" type="button" data-step="-1" aria-label="上一张图片">‹</button><img id="modal-image" alt="更新图片"><button class="nav" type="button" data-step="1" aria-label="下一张图片">›</button></div><div id="modal-thumbs"></div></div>
+<dialog id="modal" aria-label="查看更新图片"><div class="modal-top"><div class="modal-heading"><a class="modal-title" id="modal-link" target="_blank" rel="noreferrer"></a><span class="modal-meta" id="modal-meta"></span></div><button class="close" type="button" aria-label="关闭大图">关闭 ×</button></div><div class="stage"><button class="nav" type="button" data-step="-1" aria-label="上一张图片">‹</button><img id="modal-image" alt="更新图片"><button class="nav" type="button" data-step="1" aria-label="下一张图片">›</button></div><div id="modal-thumbs"></div></dialog>
 <script src="data-loader.js?v=4"></script>
 <script src="infinite-feed.js"></script>
 <script src="gallery-gestures.js"></script>
@@ -132,7 +153,7 @@ async function renderReport(data,initial=false,targetRun=null){
   activeRun=targetRun??visibleRuns[0]?.runIndex??0;
   tocList.innerHTML=visibleRuns.length?visibleRuns.map(({run,runIndex,entries})=>`<a class="toc-link" data-run="${runIndex}" href="#run-${runIndex}" ${runIndex===activeRun?'aria-current="true"':''}><time class="toc-date" datetime="${esc(run.date)}">${esc(formatRunDate(run.date,{compact:true}))}</time><span class="toc-count">${entries.length} 项</span></a>`).join(''):'<p class="toc-empty">没有符合条件的报告</p>';
   const all=visibleRuns.flatMap(({run,runIndex,entries})=>entries.map(item=>({...item,run,runIndex,runTotal:entries.length}))),start=targetRun===null?0:Math.max(0,all.findIndex(item=>item.runIndex===targetRun)),records=all.slice(start);
-  reportSections.clear();window.scrollTo(0,0);
+  reportSections.clear();if(targetRun===null)reportScroller().scrollTo({top:0,behavior:'instant'});
   await reportFeed.reset(records);
   if(token!==reportToken)return;
   if(initial&&location.hash){
@@ -140,31 +161,62 @@ async function renderReport(data,initial=false,targetRun=null){
     const match=targetId.match(/^update-(\d+)-(\d+)$/),position=match?records.findIndex(item=>item.runIndex===Number(match[1])&&item.index===Number(match[2])):0;
     if(position>=reportFeed.loaded&&!await reportFeed.ensure(position))return;
     if(token!==reportToken)return;
-    const target=document.getElementById(targetId);if(target){target.classList.add('highlighted');setTimeout(()=>target.classList.remove('highlighted'),2300);requestAnimationFrame(()=>{const header=document.querySelector('header'),offset=header&&getComputedStyle(header).position==='sticky'?header.getBoundingClientRect().height:0;window.scrollTo({top:target.getBoundingClientRect().top+window.scrollY-offset-12,behavior:'auto'})})}
+    const target=document.getElementById(targetId);if(target){target.classList.add('highlighted');setTimeout(()=>target.classList.remove('highlighted'),2300);requestAnimationFrame(()=>{const header=document.querySelector('header'),offset=header&&getComputedStyle(header).position==='sticky'?header.getBoundingClientRect().height:0;const scroller=reportScroller(),top=scroller===window?window.scrollY:reportScroll.scrollTop-reportScroll.getBoundingClientRect().top;scroller.scrollTo({top:target.getBoundingClientRect().top+top-offset-12,behavior:'instant'})})}
   }
 }
 
 function setupFilters(data){const years=[...data.facets.years].sort((a,b)=>Number(b)-Number(a)),brands=[...data.facets.brands,'其他'],scales=[...data.facets.scales].sort((a,b)=>Number(b.split('/')[1]||0)-Number(a.split('/')[1]||0));yearFilter.insertAdjacentHTML('beforeend',years.map(value=>`<option value="${esc(value)}">${esc(value)}</option>`).join(''));F1Teams.rebuildFilter(teamFilter,yearFilter.value);brandFilter.insertAdjacentHTML('beforeend',brands.map(value=>`<option value="${esc(value)}">${esc(value)}</option>`).join(''));scaleFilter.insertAdjacentHTML('beforeend',scales.map(value=>`<option value="${esc(value)}">${esc(value)}</option>`).join(''))}
 function rebuildGpFilter(){const selectedYear=yearFilter.value;if(!selectedYear){gpFilter.innerHTML='<option value="">先选择年份</option>';gpFilter.disabled=true;return}const available=new Set(reportRuns.flatMap(run=>run.entries||[]).filter(entry=>entryYear(entry)===selectedYear).map(entryGp)),schedule=gpSchedules[selectedYear]||[],ordered=[...schedule.filter(name=>available.has(name)),...[...available].filter(name=>name!=='OTHERS'&&!schedule.includes(name)).sort((a,b)=>a.localeCompare(b,'zh-CN')),...(available.has('OTHERS')?['OTHERS']:[])];gpFilter.innerHTML='<option value="">全部大奖赛</option>'+ordered.map(value=>`<option value="${esc(value)}">${esc(value)}</option>`).join('');gpFilter.disabled=false}
 function loadReport(data){const match=location.hash.match(/^#(?:run-|update-)(\d+)/);if(match)activeRun=Number(match[1]);reportRuns=data.updates||[];setupFilters(data);rebuildGpFilter();renderReport(data,true,match?Number(match[1]):null)}
+const reportToc=document.querySelector('.report-toc');
+const reportHeader=document.querySelector('header');
+const reportScroll=document.querySelector('#report-scroll');
+const tabletToc=window.matchMedia('(pointer:coarse) and (min-width:901px)');
+const reportScroller=()=>tabletToc.matches?reportScroll:window;
+let tocFrame=null;
+function scheduleTocPosition(){
+  if(tocFrame!==null||!tabletToc.matches)return;
+  tocFrame=requestAnimationFrame(()=>{
+    tocFrame=null;
+    const gutter=parseFloat(getComputedStyle(document.documentElement).fontSize);
+    const top=Math.max(gutter,reportToc.getBoundingClientRect().top-reportScroll.getBoundingClientRect().top);
+    reportToc.style.setProperty('--toc-height',`${Math.max(0,reportScroll.clientHeight-top-gutter)}px`);
+  });
+}
+reportScroll.addEventListener('scroll',scheduleTocPosition,{passive:true});
+tabletToc.addEventListener('change',scheduleTocPosition);
+const tocSizeObserver=new ResizeObserver(scheduleTocPosition);
+tocSizeObserver.observe(reportHeader);
+tocSizeObserver.observe(reportScroll);
+scheduleTocPosition();
 const filterToggle=document.querySelector('#toggle-filters'),filterCollapsedKey='sparkmodel-updates-filters-collapsed';function setFiltersCollapsed(collapsed){document.querySelector('header').classList.toggle('filters-collapsed',collapsed);filterToggle.setAttribute('aria-expanded',String(!collapsed));filterToggle.textContent=collapsed?'↓ 展开筛选':'↑ 收起筛选';try{localStorage.setItem(filterCollapsedKey,String(collapsed))}catch{}}filterToggle.addEventListener('click',()=>setFiltersCollapsed(!document.querySelector('header').classList.contains('filters-collapsed')));try{setFiltersCollapsed(localStorage.getItem(filterCollapsedKey)==='true')}catch{};new ResizeObserver(()=>document.documentElement.style.setProperty('--sticky-header-height',`${document.querySelector('header').getBoundingClientRect().height}px`)).observe(document.querySelector('header'));
 let searchTimer;search.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>renderReport({updates:reportRuns}),150)});yearFilter.addEventListener('change',()=>{gpFilter.value='';F1Teams.rebuildFilter(teamFilter,yearFilter.value);rebuildGpFilter();renderReport({updates:reportRuns})});[teamFilter,brandFilter,gpFilter,typeFilter,scaleFilter,sortSelect].forEach(select=>select.addEventListener('change',()=>renderReport({updates:reportRuns})));sortOrder.addEventListener('click',()=>{sortOrder.dataset.order=sortOrder.dataset.order==='asc'?'desc':'asc';sortOrder.textContent=sortOrder.dataset.order==='asc'?'↑':'↓';sortOrder.title=sortOrder.dataset.order==='asc'?'升序':'降序';renderReport({updates:reportRuns})});document.querySelector('#clear-filters').addEventListener('click',()=>{search.value='';typeFilter.value='';yearFilter.value='';F1Teams.rebuildFilter(teamFilter,yearFilter.value,'');brandFilter.value='';gpFilter.value='';rebuildGpFilter();scaleFilter.value='';sortSelect.value='updated';sortOrder.dataset.order='desc';sortOrder.textContent='↓';sortOrder.title='降序';renderReport({updates:reportRuns})});
 SiteData.open('updates').then(loadReport).catch(()=>{report.innerHTML='<p>无法载入更新目录，请刷新重试。</p>';tocList.innerHTML='<p class="toc-empty">目录载入失败</p>';count.textContent='更新目录载入失败'});
 const modal=document.querySelector('#modal'),modalImage=document.querySelector('#modal-image'),modalThumbs=document.querySelector('#modal-thumbs'),backToTop=document.querySelector('#back-to-top');
+
+// A failed image element does not automatically recover when another element loads the same URL.
+function retryFailedThumbnail(img){if(!img.isConnected||img.naturalWidth||Number(img.dataset.retries||0)>=2)return;const attempt=Number(img.dataset.retries||0)+1;img.dataset.retries=attempt;setTimeout(()=>{if(img.isConnected&&img.complete&&!img.naturalWidth)img.src=img.closest('.picture').dataset.source},attempt*2500)}
+report.addEventListener('error',event=>{if(event.target.matches('.picture img'))retryFailedThumbnail(event.target)},true);
+function restoreThumbnails(source){if(!source)return;const url=new URL(source,document.baseURI).href;report.querySelectorAll('.picture img').forEach(img=>{if(img.complete&&!img.naturalWidth&&new URL(img.closest('.picture').dataset.source,document.baseURI).href===url){img.dataset.retries='0';img.src=img.closest('.picture').dataset.source}})}
+report.addEventListener('load',event=>{if(event.target.matches('.picture img'))restoreThumbnails(event.target.currentSrc)},true);
+modalImage.addEventListener('load',()=>restoreThumbnails(modalImage.currentSrc));
+window.addEventListener('online',()=>report.querySelectorAll('.picture img').forEach(img=>{if(img.complete&&!img.naturalWidth){img.dataset.retries='0';img.src=img.closest('.picture').dataset.source}}));
+
 let gallery={buttons:[],index:0,scale:1,x:0,y:0,dragging:false,swiping:false},returnFocus=null;
 const setBackToTopVisible=visible=>{backToTop.classList.toggle('is-visible',visible);backToTop.setAttribute('aria-hidden',String(!visible));backToTop.tabIndex=visible?0:-1};
-new IntersectionObserver(([entry])=>setBackToTopVisible(!entry.isIntersecting),{threshold:0}).observe(document.querySelector('.report-toc'));
-backToTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+new IntersectionObserver(([entry])=>setBackToTopVisible(!entry.isIntersecting),{threshold:0}).observe(document.querySelector('header'));
+backToTop.addEventListener('click',()=>reportScroller().scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
 function applyView(){modalImage.style.transform=`translate(${gallery.x}px,${gallery.y}px) scale(${gallery.scale})`;modalImage.classList.toggle('dragging',gallery.dragging)}
 function resetView(){galleryGestures.reset();Object.assign(gallery,{scale:1,x:0,y:0,dragging:false,swiping:false});applyView()}
 function constrainPan(){const clamp=(value,limit)=>Math.max(-limit,Math.min(limit,value));gallery.x=clamp(gallery.x,modalImage.offsetWidth*gallery.scale/2);gallery.y=clamp(gallery.y,modalImage.offsetHeight*gallery.scale/2)}
 function showImage(){const button=gallery.buttons[gallery.index];if(!button)return;modalImage.src=button.dataset.source;modalImage.alt=button.querySelector('img')?.alt||'更新图片';document.querySelector('#modal-meta').textContent=`${button.querySelector('span')?.textContent||''} · 图片 ${gallery.index+1} / ${gallery.buttons.length}`;modalThumbs.innerHTML=gallery.buttons.map((item,index)=>`<button type="button" data-index="${index}" class="${index===gallery.index?'active':''}" aria-label="查看第 ${index+1} 张图片"><img src="${esc(item.dataset.source)}" alt="${index+1}"></button>`).join('');modal.querySelectorAll('[data-step]').forEach(item=>item.disabled=gallery.buttons.length<2);resetView()}
-function openGallery(button){const card=button.closest('.entry');gallery.buttons=[...card.querySelectorAll('.picture')];gallery.index=gallery.buttons.indexOf(button);const link=card.querySelector('h3 a'),modalLink=document.querySelector('#modal-link');modalLink.textContent=link?.textContent||card.querySelector('h3')?.textContent||'更新图片';modalLink.href=link?.href||'#';modalLink.hidden=!link;returnFocus=button;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');showImage();modal.querySelector('.close').focus()}
-function closeGallery(){galleryGestures.reset();modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');returnFocus?.focus()}
+function openGallery(button){const card=button.closest('.entry');gallery.buttons=[...card.querySelectorAll('.picture')];gallery.index=gallery.buttons.indexOf(button);const link=card.querySelector('h3 a'),modalLink=document.querySelector('#modal-link');modalLink.textContent=link?.textContent||card.querySelector('h3')?.textContent||'更新图片';modalLink.href=link?.href||'#';modalLink.hidden=!link;returnFocus=button;if(!modal.open)modal.showModal();document.body.classList.add('modal-open');showImage();modal.querySelector('.close').focus({preventScroll:true})}
+function closeGallery(){galleryGestures.reset();modal.close();document.body.classList.remove('modal-open');returnFocus?.focus({preventScroll:true})}
 function moveImage(step){if(gallery.buttons.length<2)return;gallery.index=(gallery.index+step+gallery.buttons.length)%gallery.buttons.length;showImage()}
 report.addEventListener('click',event=>{const button=event.target.closest('.picture');if(button)openGallery(button)});
+modal.addEventListener('cancel',event=>{event.preventDefault();closeGallery()});
 modal.addEventListener('click',event=>{if(event.target.closest('.close')){closeGallery();return}const nav=event.target.closest('[data-step]');if(nav){moveImage(Number(nav.dataset.step));return}const thumb=event.target.closest('#modal-thumbs [data-index]');if(thumb){gallery.index=Number(thumb.dataset.index);showImage();return}if(event.target===modal)closeGallery()});
 const galleryGestures=bindGalleryGestures(modalImage,{state:()=>gallery,apply:applyView,constrain:constrainPan,move:moveImage});
-document.addEventListener('keydown',event=>{if(!modal.classList.contains('open'))return;if(event.key==='Escape')closeGallery();if(event.key==='ArrowLeft')moveImage(-1);if(event.key==='ArrowRight')moveImage(1)});
+document.addEventListener('keydown',event=>{if(!modal.open)return;if(event.key==='ArrowLeft')moveImage(-1);if(event.key==='ArrowRight')moveImage(1)});
 </script>
 </html>
