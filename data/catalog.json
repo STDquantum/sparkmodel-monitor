@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:43:33.125730+00:00",
+  "generated_at": "2026-12-09T11:53:43.418164+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1039,6 +1039,58 @@
       "availability": ""
     },
     {
+      "id": "bbr-bbrc332a16dr-cof",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - COFFRET Leclerc - WORLDWIDE PREVIEW",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a16dr-cof_ferrari-sf26-f1-chinese-grand-prix---coffret-leclerc---worldwide-preview.aspx",
+      "images": [
+        "images/bbr-bbrc332a16dr-cof-1.jpg",
+        "images/bbr-bbrc332a16dr-cof-2.jpg",
+        "images/bbr-bbrc332a16dr-cof-3.jpg",
+        "images/bbr-bbrc332a16dr-cof-4.jpg",
+        "images/bbr-bbrc332a16dr-cof-5.jpg"
+      ],
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRC332A16DR-COF",
+        "Scale": "1/43",
+        "Model": "SF-26"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": ""
+    },
+    {
+      "id": "bbr-bbrc332a44dr-cof",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - COFFRET Hamilton - WORLDWIDE PREVIEW",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44dr-cof_ferrari-sf26-f1-chinese-grand-prix---coffret-hamilton---worldwide-preview.aspx",
+      "images": [
+        "images/bbr-bbrc332a44dr-cof-1.jpg",
+        "images/bbr-bbrc332a44dr-cof-2.jpg",
+        "images/bbr-bbrc332a44dr-cof-3.jpg",
+        "images/bbr-bbrc332a44dr-cof-4.jpg",
+        "images/bbr-bbrc332a44dr-cof-5.jpg"
+      ],
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRC332A44DR-COF",
+        "Scale": "1/43",
+        "Model": "SF-26"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": ""
+    },
+    {
       "id": "bbr-bbrc332a44drset",
       "name": "Ferrari SF26 F1 Chinese Grand Prix Hamilton - Leclerc",
       "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44drset_ferrari-sf26-f1-chinese-grand-prix-hamilton---leclerc.aspx",
@@ -1463,6 +1515,64 @@
       "weight": "",
       "length": "",
       "availability": "Pre-order"
+    },
+    {
+      "id": "bbr-bbrmin312",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli Winner Japanese GP 2026 - LUXURY PACK",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin312_mercedes-amg-f1-e-performance-kimi-antonelli--winner-japanese--gp-2026---luxury-pack.aspx",
+      "images": [
+        "images/bbr-bbrmin312-1.jpg",
+        "images/bbr-bbrmin312-2.jpg",
+        "images/bbr-bbrmin312-3.jpg",
+        "images/bbr-bbrmin312-4.jpg",
+        "images/bbr-bbrmin312-5.jpg",
+        "images/bbr-bbrmin312-6.jpg",
+        "images/bbr-bbrmin312-7.jpg",
+        "images/bbr-bbrmin312-8.jpg",
+        "images/bbr-bbrmin312-9.jpg"
+      ],
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRMIN312",
+        "Scale": "1/18",
+        "Model": "Mercedes"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": ""
+    },
+    {
+      "id": "bbr-bbrmin43212",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Chinese GP 2026",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43212_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-chinese-gp-2026.aspx",
+      "images": [
+        "images/bbr-bbrmin43212-1.jpg",
+        "images/bbr-bbrmin43212-2.jpg",
+        "images/bbr-bbrmin43212-3.jpg",
+        "images/bbr-bbrmin43212-4.jpg",
+        "images/bbr-bbrmin43212-5.jpg",
+        "images/bbr-bbrmin43212-6.jpg",
+        "images/bbr-bbrmin43212-7.jpg"
+      ],
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRMIN43212",
+        "Scale": "1/43",
+        "Model": "Mercedes"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": ""
     },
     {
       "id": "burago-183284",
@@ -19548,7 +19658,12 @@
       "id": "minichamps-minichamps-1660070",
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/537262081",
-      "images": [],
+      "images": [
+        "images/minichamps-minichamps-1660070-1.jpg",
+        "images/minichamps-minichamps-1660070-2.jpg",
+        "images/minichamps-minichamps-1660070-3.jpg",
+        "images/minichamps-minichamps-1660070-4.jpg"
+      ],
       "properties": {
         "Year": "2026",
         "Product number": "537262081",
@@ -19701,7 +19816,10 @@
       "id": "minichamps-minichamps-1661368",
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/530266681",
-      "images": [],
+      "images": [
+        "images/minichamps-minichamps-1661368-1.jpg",
+        "images/minichamps-minichamps-1661368-2.jpg"
+      ],
       "properties": {
         "Year": "2026",
         "Product number": "530266681",
@@ -27677,9 +27795,14 @@
       "url": "https://www.sparkmodel.com/products/df38917a-7ed4-430e-9935-9abe45fd76d8",
       "images": [
         "images/spark-S9372-1.webp",
+        "images/spark-S9372-2.webp",
         "images/spark-S9372-3.webp",
         "images/spark-S9372-4.webp",
-        "images/spark-S9372-2.webp"
+        "images/spark-S9372-5.webp",
+        "images/spark-S9372-6.webp",
+        "images/spark-S9372-7.webp",
+        "images/spark-S9372-8.webp",
+        "images/spark-S9372-9.webp"
       ],
       "properties": {
         "Manufacturer": "Audi",
@@ -27708,7 +27831,12 @@
         "images/spark-S9373-1.webp",
         "images/spark-S9373-2.webp",
         "images/spark-S9373-3.webp",
-        "images/spark-S9373-4.webp"
+        "images/spark-S9373-4.webp",
+        "images/spark-S9373-5.webp",
+        "images/spark-S9373-6.webp",
+        "images/spark-S9373-7.webp",
+        "images/spark-S9373-8.webp",
+        "images/spark-S9373-9.webp"
       ],
       "properties": {
         "Manufacturer": "Audi",

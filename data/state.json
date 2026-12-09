@@ -56,8 +56,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-08T13:43:30.278906+00:00",
-  "total": 1050,
+  "updated_at": "2026-12-09T11:53:29.601378+00:00",
+  "total": 1054,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -605,6 +605,32 @@
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/nIaZnEkt/[Miniatura]BBR332A16_1.jpg.aspx",
       "availability": ""
     },
+    "bbr-bbrc332a16dr-cof": {
+      "product_id": "bbr-bbrc332a16dr-cof",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - COFFRET Leclerc - WORLDWIDE PREVIEW",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a16dr-cof_ferrari-sf26-f1-chinese-grand-prix---coffret-leclerc---worldwide-preview.aspx",
+      "product_number": "BBRC332A16DR-COF",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/aajsD9Za/[Miniatura]BBRC332A16DR-COF_3.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332a44dr-cof": {
+      "product_id": "bbr-bbrc332a44dr-cof",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - COFFRET Hamilton - WORLDWIDE PREVIEW",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44dr-cof_ferrari-sf26-f1-chinese-grand-prix---coffret-hamilton---worldwide-preview.aspx",
+      "product_number": "BBRC332A44DR-COF",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/UYUTYfE0/[Miniatura]BBRC332A44DR-COF_3.jpg.aspx",
+      "availability": ""
+    },
     "bbr-bbrc332a44drset": {
       "product_id": "bbr-bbrc332a44drset",
       "source": "bbr",
@@ -851,6 +877,32 @@
       "model": "SF-26",
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/Dtj9wPp5/[Miniatura]7.jpg.aspx",
       "availability": "Pre-order"
+    },
+    "bbr-bbrmin312": {
+      "product_id": "bbr-bbrmin312",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli Winner Japanese GP 2026 - LUXURY PACK",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin312_mercedes-amg-f1-e-performance-kimi-antonelli--winner-japanese--gp-2026---luxury-pack.aspx",
+      "product_number": "BBRMIN312",
+      "scale": "1/18",
+      "year": "2026",
+      "model": "Mercedes",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/Zb87XxIZ/[Miniatura]BBRMIN312_4.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrmin43212": {
+      "product_id": "bbr-bbrmin43212",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Chinese GP 2026",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43212_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-chinese-gp-2026.aspx",
+      "product_number": "BBRMIN43212",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "Mercedes",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/KjlDa19v/[Miniatura]BBRMIN43212_3.jpg.aspx",
+      "availability": ""
     },
     "burago-183284": {
       "product_id": "burago-183284",
@@ -7220,6 +7272,7 @@
     "minichamps-minichamps-1660070": {
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/537262081",
+      "image_url": "https://www.minichamps.de/media/67/76/ac/1796813130/00_537262081.jpg?ts=1796813130",
       "product_number": "537262081",
       "source": "minichamps",
       "manufacturer": "Minichamps",
@@ -7275,6 +7328,7 @@
     "minichamps-minichamps-1661368": {
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/530266681",
+      "image_url": "https://www.minichamps.de/media/25/71/6f/1796813915/00_530266681.jpg?ts=1796813915",
       "product_number": "530266681",
       "source": "minichamps",
       "manufacturer": "Minichamps",
@@ -10538,7 +10592,7 @@
       "source_id": "df38917a-7ed4-430e-9935-9abe45fd76d8",
       "name": "Audi Revolut F1 Team R26 No.27 Australian GP 2026 \nNico Hulkenberg",
       "url": "https://www.sparkmodel.com/products/df38917a-7ed4-430e-9935-9abe45fd76d8",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/57fb5308-0b4a-48a1-9cd6-8d29699efff2.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/9f8cfadf-5cae-4541-aa77-b5342d69ef82.webp",
       "availability": "In development",
       "product_number": "S9372",
       "scale": "1/43",
@@ -10550,7 +10604,7 @@
       "source_id": "1e0516d7-3ca4-4ff7-9692-3af3cc243987",
       "name": "Audi Revolut F1 Team R26 No.5 Australian GP 2026\nAudi First Race, First Point \nGabriel Bortoleto",
       "url": "https://www.sparkmodel.com/products/1e0516d7-3ca4-4ff7-9692-3af3cc243987",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/3d6c08de-0e11-4ab4-95a8-e6555d1c029f.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/5a7843d2-804d-4d07-a1f2-7738febc82a4.webp",
       "availability": "In development",
       "product_number": "S9373",
       "scale": "1/43",
@@ -12203,10 +12257,17 @@
     }
   },
   "changes": {
-    "added": [],
+    "added": [
+      "bbr-bbrc332a16dr-cof",
+      "bbr-bbrc332a44dr-cof",
+      "bbr-bbrmin312",
+      "bbr-bbrmin43212"
+    ],
     "changed": [
-      "spark-64S142",
-      "spark-64S143"
+      "minichamps-minichamps-1660070",
+      "minichamps-minichamps-1661368",
+      "spark-S9372",
+      "spark-S9373"
     ],
     "removed": []
   }
