@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:34:29.678562+00:00",
+  "generated_at": "2026-12-10T13:36:51.061091+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -3183,7 +3183,7 @@
       "gtin": "4893993280711",
       "weight": "",
       "length": "",
-      "availability": "Available",
+      "availability": "Catalogue",
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/191771-6.jpg",
         "https://bucket.carmodel.com/images/cm-lg/191771_1-6.jpg",
@@ -11727,6 +11727,77 @@
       "image_urls": [
         "https://bucket.carmodel.com/images/cm-lg/209554.jpg",
         "https://bucket.carmodel.com/images/cm-lg/209554_1.jpg"
+      ]
+    },
+    {
+      "id": "burago-209830",
+      "name": "MERCEDES GP ANDREA KIMI ANTONELLI - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION WINNER MONZA ITALY GP 2026",
+      "url": "https://www.carmodel.com/burago/18-18006mo12/1-18/mercedes-gp/andrea-kimi-antonelli-f1-w17e-performance-team-amg-petronas-n-12-world-champion-winner-monza-italy-gp-2026/209830",
+      "images": [
+        "images/burago-209830-1.jpg"
+      ],
+      "properties": {
+        "Trademark": "BURAGO",
+        "Brand": "MERCEDES GP",
+        "Model": "ANDREA KIMI ANTONELLI - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION WINNER MONZA ITALY GP 2026",
+        "Scale": "1/18",
+        "Carmodel code": "CAR209830",
+        "Manufacturer code": "18-18006MO12",
+        "Colour": "SILVER GREEN BLACK",
+        "Material": "DIE-CAST",
+        "Year": "2026",
+        "EAN": "4893993027415",
+        "Product number": "18-18006MO12",
+        "Manufacturer": "Burago",
+        "Model code": "W17",
+        "Expected release": "Available within quarter 2/2027"
+      },
+      "description": "1/18 BURAGO - MERCEDES GP - ANDREA KIMI ANTONELLI - F1  W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION WINNER MONZA ITALY GP 2026",
+      "brand": "Burago",
+      "price": "80.95",
+      "currency": "EUR",
+      "gtin": "4893993027415",
+      "weight": "",
+      "length": "",
+      "availability": "Coming soon",
+      "image_urls": [
+        "https://bucket.carmodel.com/images/cm-lg/209830-1.jpg"
+      ]
+    },
+    {
+      "id": "burago-209831",
+      "name": "MERCEDES GP WITH SHOWCASE - ANDREA KIMI ANTONELLI - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION WINNER MONZA ITALY GP 2026",
+      "url": "https://www.carmodel.com/burago/18-18027mo12/1-18/mercedes-gp/with-showcase-andrea-kimi-antonelli-f1-w17e-performance-team-amg-petronas-n-12-world-champion-winner-monza-italy-gp-2026/209831",
+      "images": [
+        "images/burago-209831-1.jpg"
+      ],
+      "properties": {
+        "Trademark": "BURAGO",
+        "Brand": "MERCEDES GP",
+        "Model": "WITH SHOWCASE - ANDREA KIMI ANTONELLI - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION WINNER MONZA ITALY GP 2026",
+        "Scale": "1/18",
+        "Carmodel code": "CAR209831",
+        "Manufacturer code": "18-18027MO12",
+        "Colour": "SILVER GREEN BLACK",
+        "Material": "DIE-CAST",
+        "Year": "2026",
+        "EAN": "4893993027408",
+        "Notes": "DE LUXE VERSION",
+        "Product number": "18-18027MO12",
+        "Manufacturer": "Burago",
+        "Model code": "W17",
+        "Expected release": "Available within quarter 2/2027"
+      },
+      "description": "1/18 BURAGO - MERCEDES GP - WITH SHOWCASE - ANDREA KIMI ANTONELLI - F1  W17E PERFORMANCE TEAM AMG PETRONAS N 12 WORLD CHAMPION WINNER MONZA ITALY GP 2026",
+      "brand": "Burago",
+      "price": "98.95",
+      "currency": "EUR",
+      "gtin": "4893993027408",
+      "weight": "",
+      "length": "",
+      "availability": "Coming soon",
+      "image_urls": [
+        "https://bucket.carmodel.com/images/cm-lg/209831-1.jpg"
       ]
     },
     {
