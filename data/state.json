@@ -57,7 +57,7 @@
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
   "updated_at": "2026-12-10T02:34:17.968360+00:00",
-  "total": 1054,
+  "total": 1064,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -618,6 +618,32 @@
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/aajsD9Za/[Miniatura]BBRC332A16DR-COF_3.jpg.aspx",
       "availability": ""
     },
+    "bbr-bbrc332a16pre": {
+      "product_id": "bbr-bbrc332a16pre",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - PREMIUM EDITION Leclerc - fourth position",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a16pre_ferrari-sf26-f1-chinese-grand-prix---premium-edition-leclerc---fourth-position.aspx",
+      "product_number": "BBRC332A16PRE",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/f7uUoglD/[Miniatura]BBRC332A16PRE_1.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332a44": {
+      "product_id": "bbr-bbrc332a44",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - metal diecast Hamilton - third position",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44_ferrari-sf26-f1-chinese-grand-prix---metal-diecast-hamilton---third-position.aspx",
+      "product_number": "BBRC332A44",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/LWFpLdhb/[Miniatura]BBRC332A44_1.jpg.aspx",
+      "availability": ""
+    },
     "bbr-bbrc332a44dr-cof": {
       "product_id": "bbr-bbrc332a44dr-cof",
       "source": "bbr",
@@ -642,6 +668,71 @@
       "year": "2026",
       "model": "SF-26",
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/eNUJeZ7J/[Miniatura]BBRC332A44DRSET_4.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332a44pre": {
+      "product_id": "bbr-bbrc332a44pre",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Chinese Grand Prix - PREMIUM EDITION Hamilton - third position",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332a44pre_ferrari-sf26-f1-chinese-grand-prix---premium-edition-hamilton---third-position.aspx",
+      "product_number": "BBRC332A44PRE",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/WjAVMfPP/[Miniatura]BBRC332A44PRE_1.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332b16dr": {
+      "product_id": "bbr-bbrc332b16dr",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Japanese Grand Prix - DRIVER INCLUDED - metal diecast Leclerc - third position",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16dr_ferrari-sf26-f1-japanese-grand-prix---driver-included---metal-diecast-leclerc---third-position.aspx",
+      "product_number": "BBRC332B16DR",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/XXRPVFjy/[Miniatura]BBR332B16DR_1.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332b16drset": {
+      "product_id": "bbr-bbrc332b16drset",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Japanese Grand Prix Hamilton - Leclerc",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16drset_ferrari-sf26-f1-japanese-grand-prix-hamilton---leclerc-.aspx",
+      "product_number": "BBRC332B16DRSET",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/AOuMesmp/[Miniatura]BBRC332B16DRSET_3.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332b16pre": {
+      "product_id": "bbr-bbrc332b16pre",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Japanese Grand Prix - PREMIUM EDITION Leclerc - third position",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b16pre_ferrari-sf26-f1-japanese-grand-prix---premium-edition-leclerc---third-position.aspx",
+      "product_number": "BBRC332B16PRE",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/73kTd38A/[Miniatura]BBRC332B16PRE_1.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrc332b44pre": {
+      "product_id": "bbr-bbrc332b44pre",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Ferrari SF26 F1 Japanese Grand Prix - REMIUM EDITION Hamilton - 6th position",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrc332b44pre_ferrari-sf26-f1-japanese-grand-prix---remium-edition-hamilton---6th-position.aspx",
+      "product_number": "BBRC332B44PRE",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "SF-26",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/DW0J2vUA/[Miniatura]BBRC332B44PRE_1.jpg.aspx",
       "availability": ""
     },
     "bbr-bbrc332c16": {
@@ -878,6 +969,19 @@
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/Dtj9wPp5/[Miniatura]7.jpg.aspx",
       "availability": "Pre-order"
     },
+    "bbr-bbrmin022": {
+      "product_id": "bbr-bbrmin022",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli Pole position Chinese GP 2026 - LUXURY PACK",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin022_mercedes-amg-f1-e-performance-kimi-antonelli--pole-position-chinese-gp-2026---luxury-pack.aspx",
+      "product_number": "BBRMIN022",
+      "scale": "1/18",
+      "year": "2026",
+      "model": "Mercedes",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/0SCznVVC/[Miniatura]BBRMIN022_11.jpg.aspx",
+      "availability": ""
+    },
     "bbr-bbrmin312": {
       "product_id": "bbr-bbrmin312",
       "source": "bbr",
@@ -891,6 +995,19 @@
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/Zb87XxIZ/[Miniatura]BBRMIN312_4.jpg.aspx",
       "availability": ""
     },
+    "bbr-bbrmin312wdc": {
+      "product_id": "bbr-bbrmin312wdc",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Mercedes-AMG Kimi Antonelli F1 World Champion 2026 GP Mexico 2026 - COFFRET",
+      "url": "https://www.bbrmodelstore.com/english/car-model-preo_bbrmin312wdc_mercedes-amg-kimi-antonelli-f1-world-champion-2026---gp-mexico-2026-----coffret.aspx",
+      "product_number": "BBRMIN312WDC",
+      "scale": "1/18",
+      "year": "2026",
+      "model": "Mercedes",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/ZdHYUrxd/[Miniatura]1.jpg.aspx",
+      "availability": "Pre-order"
+    },
     "bbr-bbrmin43212": {
       "product_id": "bbr-bbrmin43212",
       "source": "bbr",
@@ -903,6 +1020,19 @@
       "model": "Mercedes",
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/KjlDa19v/[Miniatura]BBRMIN43212_3.jpg.aspx",
       "availability": ""
+    },
+    "bbr-bbrmin43wdc": {
+      "product_id": "bbr-bbrmin43wdc",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Mercedes-AMG Kimi Antonelli F1 World Champion 2026 GP Mexico 2026- COFFRET",
+      "url": "https://www.bbrmodelstore.com/english/car-model-preo_bbrmin43wdc_mercedes-amg-kimi-antonelli-f1-world-champion-2026-gp-mexico-2026---coffret.aspx",
+      "product_number": "BBRMIN43WDC",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "Mercedes",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/9CBjh2NU/[Miniatura]2.jpg.aspx",
+      "availability": "Pre-order"
     },
     "burago-183284": {
       "product_id": "burago-183284",

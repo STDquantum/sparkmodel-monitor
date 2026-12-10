@@ -159,12 +159,13 @@ def publish():
     for product_id in sorted(changed_ids):
         old, new = previous.get(product_id), current.get(product_id)
         if new is None:
-            entries.append({"type": "removed", "id": product_id, "name": old["name"], "url": old.get("url", ""), **product_meta(old), "fields": [], "images": {}})
+            if old is not None and not product_id.startswith("bbr-"):
+                entries.append({"type": "removed", "id": product_id, "name": old["name"], "url": old.get("url", ""), **product_meta(old), "fields": [], "images": {}})
             continue
         fields = changes_for(old or {}, new) if old else []
         before_cover = old_state.get(product_id, {}).get("image_url", "")
         after_cover = new_state.get(product_id, {}).get("image_url", "")
-        if old and before_cover != after_cover:
+        if old and product_id in new_state and before_cover != after_cover:
             fields.append({"field": "封面链接", "before": before_cover, "after": after_cover})
         images = compare_images(old or {}, new, image_hashes(old, True) if old else [], image_hashes(new))
         if old is None or fields or any(images.values()):

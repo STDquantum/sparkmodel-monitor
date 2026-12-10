@@ -321,8 +321,9 @@ def load_snapshot():
 
 def remove_images(product_id, keep=()):
     keep = set(keep)
-    for image in IMAGES.glob(f"{product_id}-*"):
-        if image.name not in keep:
+    prefix = f"{product_id}-"
+    for image in IMAGES.glob(f"{prefix}*"):
+        if image.stem.removeprefix(prefix).isdigit() and image.name not in keep:
             image.unlink()
 
 
@@ -345,7 +346,11 @@ def refresh_ids(items, products, changes):
         and not products[product_id].get("images")
     }
     candidates = (changed | (set(items) - set(products)) | missing_search_images) & set(items)
-    return sorted(pid for pid in candidates if items[pid].get('source') != 'carmodel' or monitor.carmodel.enabled())
+    return sorted(
+        pid for pid in candidates
+        if (items[pid].get("source") != "carmodel" or monitor.carmodel.enabled())
+        and (items[pid].get("source") != "bbr" or pid in changed)
+    )
 
 
 def year_from_title(name):
@@ -353,15 +358,60 @@ def year_from_title(name):
     return match.group(0) if match else ""
 
 
-def build_bbr_product(product_id, listing):
+def fetch_bbr_images(listing):
     html = monitor.request(listing['url'], source_request=True, referer=monitor.BBR_BASE)
     images = re.findall(r'<a\s+href="([^"]*\[SlideShowBig\][^"]+)"', html, re.I)
     images = list(dict.fromkeys(quote(urljoin(monitor.BBR_BASE, html_unescape(x)), safe=':/%?=&[]') for x in images if '/prodotti/' in x.lower()))
-    if not images and listing.get('image_url'): images = [listing['image_url']]
-    props = {'Year':'2026', 'Product number':listing['product_number'], 'Scale':listing.get('scale',''), 'Model':listing.get('model','')}
-    return dict(id=product_id, name=listing['name'], url=listing['url'], images=download_unique_images(images, product_id),
+    if not images and listing.get('image_url'):
+        images = [listing['image_url']]
+    gallery = {}
+    for url in images:
+        with urlopen(Request(url, headers={"User-Agent": monitor.USER_AGENT, "Referer": listing["url"]}), timeout=20) as response:
+            data = response.read()
+            content_type = response.headers.get_content_type()
+        if not data or not (content_type.startswith("image/") or content_type == "application/octet-stream"):
+            raise ValueError(f"Invalid BBR image response: {url}")
+        gallery[url] = data
+    return gallery
+
+
+def bbr_gallery_changes(listings):
+    if not listings:
+        return []
+    products = {product["id"]: product for product in load_catalog() if product["id"] in listings}
+
+    def gallery_matches(product_id, listing):
+        remote = {hashlib.sha256(data).digest() for data in fetch_bbr_images(listing).values()}
+        local = {
+            hashlib.sha256((DOCS / image).read_bytes()).digest()
+            for image in products.get(product_id, {}).get("images", [])
+            if (DOCS / image).is_file()
+        }
+        return product_id in products and remote == local
+
+    changed = {}
+    with ThreadPoolExecutor(max_workers=int(os.getenv("CATALOG_WORKERS", "6"))) as executor:
+        futures = {executor.submit(gallery_matches, key, item): key for key, item in listings.items()}
+        for future in as_completed(futures):
+            product_id = futures[future]
+            try:
+                if not future.result():
+                    changed[product_id] = listings[product_id] | {"changes": {"gallery": True}}
+            except Exception as error:
+                print(f"{product_id} gallery check failed; keeping previous images: {error}", flush=True)
+    return [changed[key] for key in sorted(changed)]
+
+
+def bbr_product_fields(product_id, listing):
+    props = {'Year':listing.get('year', '2026'), 'Product number':listing['product_number'], 'Scale':listing.get('scale',''), 'Model':listing.get('model','')}
+    return dict(id=product_id, name=listing['name'], url=listing['url'],
                 properties={k:v for k,v in props.items() if v}, description='', brand='BBR', price='', currency='EUR', gtin='', weight='', length='', availability=listing.get('availability',''))
 
+
+def build_bbr_product(product_id, listing):
+    gallery = fetch_bbr_images(listing)
+    images = download_unique_images(gallery, product_id, fetch=gallery.__getitem__)
+    return bbr_product_fields(product_id, listing) | {"images": images}
 
 
 
@@ -506,6 +556,8 @@ def build_catalog(source=None):
     products = {product["id"]: product for product in load_catalog()}
     removed = set(state.get("changes", {}).get("removed", ())) | (set(products) - set(items))
     for product_id in removed:
+        if product_id.startswith("bbr-"):
+            continue
         products.pop(product_id, None)
         remove_images(product_id)
     product_ids = refresh_ids(items, products, state.get("changes", {}))
@@ -520,6 +572,10 @@ def build_catalog(source=None):
             except Exception as error:
                 if source == 'carmodel' and isinstance(error, monitor.carmodel.SourceUnavailable):
                     raise
+                if items[product_id].get("source") == "bbr" and product_id in products:
+                    products[product_id].update(bbr_product_fields(product_id, items[product_id]))
+                    print(f"[{number}/{len(product_ids)}] {product_id} gallery refresh failed; keeping previous images: {error}", flush=True)
+                    continue
                 print(f"[{number}/{len(product_ids)}] {product_id} failed; keeping previous catalog entry: {error}", flush=True)
                 continue
             products[product_id] = product

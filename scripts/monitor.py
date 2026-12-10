@@ -901,8 +901,6 @@ def fetch_all():
     def matches_crawl(item, crawl_key):
         crawl_type, search = crawl_key
         name = item.get("name", "")
-        if crawl_type == "bbr":
-            return item.get("source") == "bbr" and (search != "mercedes" or item.get("model") == "Mercedes") and (search == "mercedes" or item.get("model") == "SF-26")
         if crawl_type.startswith("carmodel"):
             return item.get("source") == "carmodel" and item.get("year") == crawl_type[-4:] and item.get("model") == search
         if crawl_type == "sparkshop2025":
@@ -957,9 +955,12 @@ def compare(old, new):
     removed = [old[item_id] | {"product_id": item_id} for item_id in sorted(old_ids - new_ids)]
     changed = []
     for item_id in sorted(old_ids & new_ids):
+        fields = ("image_url", "availability")
+        if new[item_id].get("source") == "bbr":
+            fields += ("name", "url", "product_number", "scale", "year", "model")
         changes = {
             field: (old[item_id].get(field, ""), new[item_id].get(field, ""))
-            for field in ("image_url", "availability")
+            for field in fields
             if old[item_id].get(field, "") != new[item_id].get(field, "")
         }
         if changes:
@@ -1033,6 +1034,10 @@ def changed_line(item):
     if "availability" in item["changes"]:
         old, new = item["changes"]["availability"]
         labels.append(f"Availability：{availability_label(old) or '—'} → {availability_label(new) or '—'}")
+    if "gallery" in item["changes"]:
+        labels.append("样图已更新")
+    field_labels = {"name": "名称", "url": "商品链接", "product_number": "货号", "scale": "比例", "year": "年份", "model": "车型"}
+    labels.extend(f"{label}已更新" for field, label in field_labels.items() if field in item["changes"])
     return f"{line(item)}（{'；'.join(labels)}）"
 
 
@@ -1044,9 +1049,9 @@ def build_message(total, added, changed, removed, initial=False):
     availability_changes = sum("availability" in item["changes"] for item in changed)
     sections = [
         f"### {keyword} Spark Model 变化提醒",
-        f"Formula 1 当前 **{total}** 件；新增 **{len(added)}**，封面变化 **{cover_changes}**，Availability 变化 **{availability_changes}**，下架 **{len(removed)}**。",
+        f"Formula 1 目录共 **{total}** 件；新增 **{len(added)}**，修改 **{len(changed)}**（封面变化 **{cover_changes}**，Availability 变化 **{availability_changes}**），下架 **{len(removed)}**。",
     ]
-    for title, items, formatter in (("新增", added, line), ("字段变化", changed, changed_line), ("下架", removed, line)):
+    for title, items, formatter in (("新增", added, line), ("修改", changed, changed_line), ("下架", removed, line)):
         if items:
             sections.extend((f"#### {title}", *map(formatter, items[:20])))
             if len(items) > 20:
@@ -1094,8 +1099,20 @@ def main():
         save_state(current, added=current)
         print(f"Initialized with {len(current)} products")
         return True
+    active_bbr = {key: item for key, item in current.items() if item.get("source") == "bbr"}
+    # BBR's store only shows its current listings. Keep the last snapshot for missing products.
+    for product_id, item in previous.items():
+        if item.get("source") == "bbr":
+            current.setdefault(product_id, item)
     print(f"Comparing snapshots: previous={len(previous)}, current={len(current)}", flush=True)
     added, changed, removed = compare(previous, current)
+    if active_bbr:
+        from catalog import bbr_gallery_changes
+
+        listing_changes = {item["product_id"] for item in added + changed}
+        changed.extend(bbr_gallery_changes({
+            key: item for key, item in active_bbr.items() if key not in listing_changes
+        }))
     print(f"Detected changes: added={len(added)}, changed={len(changed)}, removed={len(removed)}", flush=True)
     if not any((added, changed, removed)):
         saved_sources = json.loads(STATE_FILE.read_text(encoding="utf-8")).get("sources")
