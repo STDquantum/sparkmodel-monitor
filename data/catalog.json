@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:36:51.061091+00:00",
+  "generated_at": "2026-12-10T17:20:45.063649+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -13836,7 +13836,9 @@
       "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - CHINA GP 2025",
       "url": "https://www.minichamps.de/en/detail/019a8919bb187118a1ebe4ef6fffae08?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
       "images": [
-        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg"
+        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg",
+        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-2.jpg",
+        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-3.jpg"
       ],
       "properties": {
         "Year": "2025",
@@ -14886,10 +14888,11 @@
         "Product number": "BBR252116",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "FERRARI",
         "Driver": "LECLERC, CHARLES",
-        "Material": "RESIN"
+        "Material": "RESIN",
+        "First delivery": "Calendar week 51/2026"
       },
       "description": "",
       "brand": "BBR",
@@ -14898,7 +14901,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-019ef970b0ae70989b0997fcdaa3020a",
@@ -14910,10 +14913,11 @@
         "Product number": "BBR252144",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "FERRARI",
         "Driver": "HAMILTON, LEWIS",
-        "Material": "RESIN"
+        "Material": "RESIN",
+        "First delivery": "Calendar week 51/2026"
       },
       "description": "",
       "brand": "BBR",
@@ -14922,7 +14926,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-019ef970b1b87244b3c6accd8cecea50",
@@ -19262,7 +19266,7 @@
         "Product number": "117260312",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "in stock",
+        "Availability": "sold out",
         "Brand": "MERCEDES-BENZ",
         "Driver": "ANTONELLI, KIMI",
         "Material": "RESIN",
@@ -19276,7 +19280,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-minichamps-1660041",
@@ -19746,7 +19750,7 @@
         "Product number": "417260187",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "in stock",
+        "Availability": "sold out",
         "Brand": "HAAS",
         "Driver": "BEARMAN, OLIVER",
         "Material": "RESIN",
@@ -19760,7 +19764,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-minichamps-1660060",
