@@ -1,6 +1,162 @@
 {
   "updates": [
     {
+      "date": "2026-12-10T02:34:29.678562+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660025",
+          "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - G. RUSSELL - WINNER AUSTRALIAN GP 2026",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETRONAS-F1-TEAM-W17-G.-RUSSELL-WINNER-AUSTRALIAN-GP-2026/117260163",
+          "product_number": "117260163",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "sold out",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660038",
+          "name": "MERCEDES-AMG PETR. F1 TEAM W17 - KIMI ANTONELLI – WINNER CHINESE GP 2026 W/PITBOARD",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETR.-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-CHINESE-GP-2026-W-PITBOARD/117260212",
+          "product_number": "117260212",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "sold out",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660040",
+          "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - KIMI ANTONELLI - WINNER JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETRONAS-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-JAPANESE-GP-2026/117260312",
+          "product_number": "117260312",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "sold out",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661367",
+          "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-JAPANESE-GP-2026/530266604",
+          "product_number": "530266604",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/6f/f9/80/1793781588/00_530266604.jpg?ts=1793781588",
+              "after": "https://www.minichamps.de/media/ce/32/e5/1796818605/00_530266604.jpg?ts=1796818605"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-minichamps-1661367-1.jpg",
+              "images/minichamps-minichamps-1661367-2.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-minichamps-1661367-1.jpg": "d11a513c0ff9df3ff6384aa2b9da978763c24542a4c57998af324481fb474e9b",
+              "images/minichamps-minichamps-1661367-2.jpg": "49c23c0047d566e70071c3e6d6f81d217bab9a53a01add9f86daf3602c2898ea"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 2
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1086",
+          "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner/ls18f1086-de",
+          "product_number": "LS18F1086",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9a/f8/5d/1784563140/8eb49ab4490140c5a0b1bfacea79f0b1.webp?ts=1792037283",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9a/f8/5d/1784563140/8eb49ab4490140c5a0b1bfacea79f0b1.webp?ts=1796867650"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-09T11:53:43.418164+00:00",
       "entries": [
         {
@@ -16380,17 +16536,11 @@
             }
           ],
           "images": {
-            "added": [
-              "images/minichamps-minichamps-1661367-1.jpg",
-              "images/minichamps-minichamps-1661367-2.jpg"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-minichamps-1661367-1.jpg": "99e4611bcca21ee72b02ba534c15982f2005808ac4cba065d0c3ae4fad34af1d",
-              "images/minichamps-minichamps-1661367-2.jpg": "4223b83a01a91b3b28553063bdb11aeef1517e2d064e2d182f511b7401cceab5"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 2,
