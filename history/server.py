@@ -79,6 +79,8 @@ def history_with_image_changes(events):
             new = [i for i in new if new_hashes[i]]
             replaced = min(len(removed), len(new))
             changes.append({'replaced': new[:replaced], 'added': new[replaced:],
+                            'replacement_sources': {after: old_paths[before]
+                                                    for before, after in zip(removed[:replaced], new[:replaced])},
                             'removed': [old_paths[i] for i in removed[replaced:]]})
         yield {**event, 'image_changes': changes}
         previous_products, previous_hashes = products, hashes
@@ -130,8 +132,7 @@ def catalog_snapshot(revision=None):
     return json.loads(read('docs/catalog.json'))['products']
 
 
-def build():
-    head = git('rev-parse', 'HEAD').decode().strip()
+def build(head):
     current = catalog_snapshot()
     stamp = hashlib.sha256(json.dumps(current, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()
     if CACHE.exists():
@@ -142,7 +143,7 @@ def build():
         except (ValueError, OSError):
             pass
     print('正在读取 Git 历史，首次运行可能需要一些时间……', flush=True)
-    lines = git('log', '--first-parent', '--reverse', '--format=%H%x09%cI', '--', 'docs/catalog.json', 'docs/toc.js', 'docs/data/catalog', 'docs/images', 'docs/manual-images').decode().splitlines()
+    lines = git('log', '--first-parent', '--reverse', '--format=%H%x09%cI', head, '--', 'docs/catalog.json', 'docs/toc.js', 'docs/data/catalog', 'docs/images', 'docs/manual-images').decode().splitlines()
     histories = defaultdict(list)
     previous = {}
     prior_commit = None
@@ -175,22 +176,35 @@ def build():
     return data
 
 DATA = None
+DATA_LOCK = threading.Lock()
+
+
+def current_data():
+    global DATA
+    with DATA_LOCK:
+        head = git('rev-parse', 'HEAD').decode().strip()
+        if DATA is None or DATA['head'] != head:
+            DATA = build(head)
+        return DATA
+
+
 class Handler(BaseHTTPRequestHandler):
     def send(self, data, mime='application/json; charset=utf-8', status=200):
         self.send_response(status); self.send_header('Content-Type', mime); self.send_header('Content-Length', str(len(data))); self.send_header('Cache-Control', 'no-store'); self.end_headers(); self.wfile.write(data)
     def do_GET(self):
         u = urlsplit(self.path)
         if u.path == '/api/list':
+            data = current_data()
             items = []
-            for k, events in DATA['histories'].items():
+            for k, events in data['histories'].items():
                 last = events[-1]; latest = next((e for e in reversed(events) if e['products']), last)
                 p = latest['products'][0] if latest['products'] else {}
                 properties = p.get('properties') or {}
                 items.append({'key': k, 'id': p.get('id', ''), 'name': p.get('name', ''), 'url': p.get('url', ''), 'brand': p.get('brand', ''), 'year': properties.get('Year', ''), 'scale': properties.get('Scale', ''), 'product_number': k, 'type': 'removed' if not last['products'] else 'added' if last['reason'] == '出现' else 'changed', 'search_text': json.dumps([e['products'] for e in events], ensure_ascii=False), 'count': len(events), 'removed': not bool(last['products']), 'date': latest['date'], 'updated_at': last['date'], 'image': (p.get('images') or [''])[0], 'commit': latest['commit'], 'duplicates': len(latest['products'])})
-            self.send(json.dumps({'items': items, 'snapshots': DATA['snapshots']}, ensure_ascii=False).encode())
+            self.send(json.dumps({'items': items, 'snapshots': data['snapshots'], 'head': data['head']}, ensure_ascii=False).encode())
         elif u.path == '/api/history':
             k = parse_qs(u.query).get('key', [''])[0]
-            events = list(history_with_image_changes(DATA['histories'].get(k, [])))
+            events = list(history_with_image_changes(current_data()['histories'].get(k, [])))
             self.send(json.dumps(events, ensure_ascii=False).encode())
         elif u.path == '/image':
             q = parse_qs(u.query); rev = q.get('rev', [''])[0]; path = q.get('path', [''])[0]
@@ -206,6 +220,10 @@ class Handler(BaseHTTPRequestHandler):
             except (OSError, ValueError, subprocess.CalledProcessError): self.send(b'Image unavailable', 'text/plain', 404)
         elif u.path == '/f1-teams.js':
             self.send((ROOT / 'docs' / 'f1-teams.js').read_bytes(), 'text/javascript; charset=utf-8')
+        elif u.path == '/gallery-gestures.js':
+            self.send((ROOT / 'docs' / 'gallery-gestures.js').read_bytes(), 'text/javascript; charset=utf-8')
+        elif u.path == '/image-compare.js':
+            self.send((HERE / 'image-compare.js').read_bytes(), 'text/javascript; charset=utf-8')
         elif u.path == '/favicon.ico':
             self.send((ROOT / 'docs' / 'favicon.ico').read_bytes(), 'image/x-icon')
         elif u.path == '/dummy.png':
@@ -287,8 +305,7 @@ def batch_console_interrupt():
 
 
 def main():
-    global DATA
-    DATA = build()
+    current_data()
     try:
         server = ThreadingHTTPServer(('127.0.0.1', HISTORY_PORT), Handler)
     except OSError as error:

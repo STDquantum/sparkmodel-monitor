@@ -1,5 +1,5 @@
 /* Shared mouse and touch controls for both full-size image viewers. */
-window.bindGalleryGestures=function(image,{state,apply,constrain,move}){
+window.bindGalleryGestures=function(image,{state,apply,constrain,move,maxScale=()=>8}){
   const pointers=new Map();
   let gesture=null,lastTap=null,lastTouch=0;
   const distance=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
@@ -18,7 +18,7 @@ window.bindGalleryGestures=function(image,{state,apply,constrain,move}){
     view.dragging=!!gesture&&(points.length>=2||view.scale>1);apply();
   }
   function zoom(scale){
-    const view=state();view.scale=Math.max(1,Math.min(8,scale));
+    const view=state();view.scale=Math.max(1,Math.min(maxScale(),scale));
     if(view.scale===1)view.x=view.y=0;
     constrain();apply();
   }
@@ -35,7 +35,7 @@ window.bindGalleryGestures=function(image,{state,apply,constrain,move}){
     const view=state(),points=[...pointers.values()];
     if(gesture.pinch&&points.length>=2){
       const mid=midpoint(...points.slice(0,2));
-      view.scale=Math.max(1,Math.min(8,gesture.scale*distance(...points.slice(0,2))/gesture.distance));
+      view.scale=Math.max(1,Math.min(maxScale(),gesture.scale*distance(...points.slice(0,2))/gesture.distance));
       const ratio=view.scale/gesture.scale;
       view.x=mid.x-gesture.center.x-(gesture.midpoint.x-gesture.center.x-gesture.x)*ratio;
       view.y=mid.y-gesture.center.y-(gesture.midpoint.y-gesture.center.y-gesture.y)*ratio;

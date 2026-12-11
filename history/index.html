@@ -46,6 +46,40 @@ h2{margin:0 0 6px;font-size:23px}.event{background:white;border:1px solid #dee5e
   .stage img.dragging { cursor:grabbing;transition:none; } .nav { width:3rem;height:3rem;font-size:1.7rem;z-index:1; } .nav:disabled { opacity:.35;cursor:default; }
   #modal-thumbs { display:flex;gap:.5rem;overflow-x:auto;justify-content:center;width:min(94vw,1280px);margin:auto;padding:.1rem .35rem; } #modal-thumbs button { padding:0;border:2px solid transparent;background:#fff;border-radius:.35rem;cursor:pointer;flex:0 0 auto; } #modal-thumbs button.active { border-color:#85b9ff; } #modal-thumbs img { width:70px;height:52px;object-fit:contain;display:block; }
 @media(max-width:720px){#modal{padding:.55rem}#modal.open{grid-template-rows:auto min(68dvh,600px) auto}.modal-top{align-items:flex-start}.stage{position:relative;width:100%;grid-template-columns:minmax(0,1fr)}.stage .nav{position:absolute;top:50%;transform:translateY(-50%);width:2.4rem;height:2.65rem}.stage [data-step="-1"]{left:0}.stage [data-step="1"]{right:0}#modal-thumbs{justify-content:flex-start}}.sort-row{display:flex;gap:8px}.sort-row select{margin:0;min-width:0}.sort-row button{flex:0 0 42px;border:1px solid #526074;border-radius:8px;background:#101217;color:#fff;font-size:18px;cursor:pointer}.sort-row button:hover{background:#263448}.sort-row button[data-order="desc"]{color:#85b9ff}
+.pictures button[data-change="replaced"]{--picture-change-color:#dd9746}
+.replacement-picture{position:relative;display:grid}
+.pictures .compare-trigger{position:absolute;right:6px;bottom:6px;background:#f8e8d3;color:#54371d;border:1px solid #d3ac7d;padding:3px 7px;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.pictures .compare-trigger:hover{background:#f2d8b6}
+#image-compare{position:fixed;inset:0;width:100%;height:100%;width:100dvw;height:100dvh;max-width:none;max-height:none;margin:0;padding:clamp(.65rem,2vw,1.35rem);border:0;background:#090c12;color:#e6eaf0;overflow:hidden}
+#image-compare[open]{display:grid;grid-template-rows:auto minmax(0,1fr);gap:.75rem}
+#image-compare::backdrop{background:#05070be8}
+.compare-header,.compare-actions,.compare-pane-header,.compare-zoom{display:flex;align-items:center;gap:.5rem}
+.compare-header,.compare-pane-header{justify-content:space-between;min-width:0}
+.compare-header h2{font-size:clamp(1rem,3vw,1.35rem);margin:0;overflow-wrap:anywhere}
+.compare-header p{min-height:1.2em;font-size:.8rem;color:#acb8cb;margin:.25rem 0 0}
+.compare-actions{flex-wrap:wrap;justify-content:flex-end}
+#image-compare button{border:1px solid #536379;border-radius:.45rem;background:#1d2530;color:#eef4ff;padding:.4rem .6rem;font:inherit;font-size:.85rem;cursor:pointer}
+#image-compare button:hover:not(:disabled){background:#2b3b51}
+#image-compare button[aria-pressed="true"]{border-color:#85b9ff;background:#2b4666}
+#image-compare button:disabled{opacity:.4;cursor:default}
+#image-compare :focus-visible{outline:2px solid #85b9ff;outline-offset:2px}
+.compare-stage{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.4rem,1.5vw,1rem);min-height:0}
+.compare-pane{display:grid;grid-template-rows:auto minmax(0,1fr);min-width:0;min-height:0;border:1px solid #303d50;border-radius:.6rem;background:#151b25;overflow:hidden}
+.compare-pane-header{padding:.4rem .6rem;min-height:3rem}
+.compare-pane-header h3{margin:0;color:#e6eaf0;font-size:.9rem}
+.compare-dimensions{display:block;color:#aeb9c8;font-size:.75rem;white-space:nowrap}
+.compare-zoom{flex:none;gap:.25rem}
+.compare-zoom button{min-width:1.9rem}
+.compare-viewport{position:relative;overflow:hidden;background:#080b10}
+#image-compare .compare-viewport:focus-visible{outline-offset:-3px}
+.compare-layer{position:absolute;top:50%;left:50%;overflow:hidden;cursor:grab;touch-action:none;user-select:none;transform:translate(-50%,-50%)}
+.compare-layer.dragging{cursor:grabbing}
+.compare-layer img{display:block;width:100%;height:100%;-webkit-user-drag:none}
+.compare-layer canvas{position:absolute;top:0;left:0;pointer-events:none;image-rendering:pixelated}
+.compare-box-tools{position:absolute;z-index:1;bottom:.8rem;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:.5rem;padding:.35rem;border:1px solid #536379;border-radius:.65rem;background:#171e2bed;box-shadow:0 3px 14px #0008;white-space:nowrap}
+.compare-box-tools[hidden]{display:none}
+.compare-box-tools output{min-width:7.6rem;text-align:center;font-size:.85rem;font-variant-numeric:tabular-nums}
+@media(max-width:560px){.compare-header{flex-wrap:wrap}.compare-actions{justify-content:flex-start}.compare-pane-header{padding:.35rem;gap:.25rem}.compare-pane-header h3{font-size:.8rem}#image-compare .compare-zoom button{min-width:1.5rem;padding:.3rem .35rem}}
 </style></head>
 <body>
 <header class="page-header"><h1>商品历史</h1><p>按货号追踪 Git 中记录的商品字段和图片</p></header>
@@ -91,11 +125,43 @@ h2{margin:0 0 6px;font-size:23px}.event{background:white;border:1px solid #dee5e
   <main id="detail">
     <header id="detail-header" hidden></header>
     <div id="detail-scroll" tabindex="0" role="region" aria-label="商品历史记录">
-      <div id="detail-content"><div class="empty">选择列表中的商品，查看从首次记录到最新的变化。</div></div>
+      <div id="detail-content"><div class="empty">选择列表中的商品，查看最新的变化和历史记录。</div></div>
     </div>
   </main>
 </div>
-<div id="modal" role="dialog" aria-modal="true" aria-label="查看商品图片" aria-hidden="true"><div class="modal-top"><div class="modal-heading"><span class="modal-title" id="modal-title"></span><span class="modal-meta" id="modal-meta"></span></div><button class="close" type="button" aria-label="关闭大图">关闭 ×</button></div><div class="stage"><button class="nav" type="button" data-step="-1" aria-label="上一张图片">‹</button><img id="modal-image" alt="商品图片"><button class="nav" type="button" data-step="1" aria-label="下一张图片">›</button></div><div id="modal-thumbs"></div></div><script src="/f1-teams.js"></script><script>
+<div id="modal" role="dialog" aria-modal="true" aria-label="查看商品图片" aria-hidden="true"><div class="modal-top"><div class="modal-heading"><span class="modal-title" id="modal-title"></span><span class="modal-meta" id="modal-meta"></span></div><button class="close" type="button" aria-label="关闭大图">关闭 ×</button></div><div class="stage"><button class="nav" type="button" data-step="-1" aria-label="上一张图片">‹</button><img id="modal-image" alt="商品图片"><button class="nav" type="button" data-step="1" aria-label="下一张图片">›</button></div><div id="modal-thumbs"></div></div>
+<dialog id="image-compare" aria-labelledby="compare-title">
+  <header class="compare-header">
+    <div><h2 id="compare-title">替换图片对比</h2><p id="compare-status" role="status"></p></div>
+    <div class="compare-actions">
+      <button id="compare-lock" type="button" aria-pressed="false" hidden>同步锁定</button>
+      <button id="compare-pixels" type="button" aria-pressed="false" hidden>像素对比</button>
+      <form method="dialog"><button type="submit" autofocus>关闭 ×</button></form>
+    </div>
+  </header>
+  <div class="compare-stage">
+    <section class="compare-pane" aria-labelledby="compare-before">
+      <header class="compare-pane-header">
+        <div><h3 id="compare-before">替换前</h3><span class="compare-dimensions"></span></div>
+        <div class="compare-zoom"><button type="button" data-zoom="out" aria-label="缩小替换前图片">−</button><button type="button" data-zoom="in" aria-label="放大替换前图片">+</button></div>
+      </header>
+      <div class="compare-viewport" tabindex="0" aria-label="替换前图片，可用方向键平移"><div class="compare-layer" hidden><img alt="替换前图片" draggable="false"><canvas aria-hidden="true" hidden></canvas></div></div>
+    </section>
+    <section class="compare-pane" aria-labelledby="compare-after">
+      <header class="compare-pane-header">
+        <div><h3 id="compare-after">替换后</h3><span class="compare-dimensions"></span></div>
+        <div class="compare-zoom"><button type="button" data-zoom="out" aria-label="缩小替换后图片">−</button><button type="button" data-zoom="in" aria-label="放大替换后图片">+</button></div>
+      </header>
+      <div class="compare-viewport" tabindex="0" aria-label="替换后图片，可用方向键平移"><div class="compare-layer" hidden><img alt="替换后图片" draggable="false"><canvas aria-hidden="true" hidden></canvas></div></div>
+    </section>
+    <div class="compare-box-tools" role="group" aria-label="差异框大小" hidden>
+      <button id="compare-box-smaller" type="button" aria-label="缩小差异框">−</button>
+      <output id="compare-box-size"></output>
+      <button id="compare-box-larger" type="button" aria-label="放大差异框">+</button>
+    </div>
+  </div>
+</dialog>
+<script src="/f1-teams.js"></script><script src="/gallery-gestures.js"></script><script src="/image-compare.js" defer></script><script>
 const $=id=>document.getElementById(id); let items=[], shown=0, filtered=[], active='';
 const viewStateKey='sparkmodel-history-view-v1';
 const sidebar=$('sidebar-scroll'), detailScroll=$('detail-scroll'), filterControls=$('filter-controls');
@@ -107,7 +173,7 @@ const listObserver=new IntersectionObserver(entries=>{
   }
 },{root:sidebar,rootMargin:'0px 0px 240px'});
 const filterIds=['year-filter','team-filter','brand-filter','gp-filter','type-filter','scale-filter','sort'];
-let viewReady=false, scrollSaveTimer;
+let viewReady=false, scrollSaveTimer, loadedHead;
 window.history.scrollRestoration='manual';
 
 function readViewState(){
@@ -119,10 +185,11 @@ function saveViewState(){
   scrollSaveTimer=undefined;
   if(!viewReady)return;
   const state={
+    head:loadedHead,
     search:$('search').value,
     filters:Object.fromEntries(filterIds.map(id=>[id,$(id).value])),
     order:$('sort-order').dataset.order,
-    active,shown,sidebarTop:sidebar.scrollTop,detailTop:detailScroll.scrollTop,
+    active,shown,sidebarTop:sidebar.scrollTop,detailTopNewestFirst:detailScroll.scrollTop,
     filtersCollapsed:filterControls.hidden,
   };
   try{localStorage.setItem(viewStateKey,JSON.stringify(state))}catch{}
@@ -134,6 +201,7 @@ function scheduleScrollSave(){
 sidebar.addEventListener('scroll',scheduleScrollSave,{passive:true});
 detailScroll.addEventListener('scroll',scheduleScrollSave,{passive:true});
 window.addEventListener('pagehide',()=>{if(scrollSaveTimer!==undefined)saveViewState()});
+window.addEventListener('pageshow',event=>{if(event.persisted)window.location.reload()});
 
 function setFiltersCollapsed(collapsed){
   const button=$('toggle-filters');
@@ -242,10 +310,12 @@ function fieldValue(key,value){
   return text;
 }
 const pictureChangeLabels={added:'新增图片',replaced:'替换图片',removed:'已移除的图片'};
-function picture(commit,path,status=''){
+function picture(commit,path,status='',previousSource=''){
   const source=esc(image(commit,path));
   const label=pictureChangeLabels[status];
-  return `<button type="button" class="picture${label?' changed':''}" data-change="${status}" data-source="${source}" title="${label||'查看大图'}" aria-label="${label?label+'，查看大图':'查看大图'}"><img loading="lazy" src="${source}" alt="${label||'商品图片'}" onerror="this.alt='图片未保存'"></button>`;
+  const thumbnail=`<button type="button" class="picture${label?' changed':''}" data-change="${status}" data-source="${source}" title="${label||'查看大图'}" aria-label="${label?label+'，查看大图':'查看大图'}"><img loading="lazy" src="${source}" alt="${label||'商品图片'}" onerror="this.alt='图片未保存'"></button>`;
+  if(!previousSource)return thumbnail;
+  return `<div class="replacement-picture">${thumbnail}<button type="button" class="compare-trigger" data-before="${esc(previousSource)}" data-after="${source}">对比</button></div>`;
 }
 
 function removedPictures(commit,paths){
@@ -257,14 +327,14 @@ async function select(key,restoring=false){
   active=key;
   document.querySelectorAll('.item').forEach(item=>item.classList.toggle('active',item.dataset.key===key));
   const heading=$('detail-header'), content=$('detail-content');
-  heading.innerHTML=`<h2>${esc(key)}</h2><div class="notice">按时间从早到晚排列。商品出现时的图片、后续新增或替换的图片用绿色描边，移除图片用红色描边，变化字段用黄色底。记录时间为 Git 提交时间，并非商品实际上架或变更的确切时间。</div>`;
+  heading.innerHTML=`<h2>${esc(key)}</h2><div class="notice">按时间从新到旧排列。新增图片用绿框，替换图片用橙框，移除图片用红框，变化字段用黄色底。记录时间为 Git 提交时间，并非商品实际上架或变更的确切时间。</div>`;
   heading.hidden=false;
   content.innerHTML='<div class="empty">正在加载历史…</div>';
   detailScroll.scrollTop=0;
   if(!restoring)saveViewState();
   let events;
   try{
-    const response=await fetch('/api/history?key='+encodeURIComponent(key));
+    const response=await fetch('/api/history?key='+encodeURIComponent(key),{cache:'no-store'});
     if(!response.ok)throw new Error('Unable to load history');
     events=await response.json();
   }catch{
@@ -272,9 +342,13 @@ async function select(key,restoring=false){
     return;
   }
   if(active!==key)return;
+  const timeline=events.map((event,index)=>({
+    event,index,
+    previousEvent:events[index-1],
+    time:event.commit==='WORKTREE'?Infinity:Date.parse(event.date),
+  })).sort((a,b)=>b.time-a.time||b.index-a.index);
   let html='';
-  events.forEach((event,index)=>{
-    const previousEvent=events[index-1];
+  timeline.forEach(({event,previousEvent})=>{
     const appeared=!previousEvent?.products.length;
     const imageChanges=event.image_changes||[];
     html+=`<section class="event"><h3><span class="tag">${esc(event.reason)}</span>${esc(event.date?event.date.replace('T',' '):'当前工作区')} <span class="muted">${esc(event.commit==='WORKTREE'?'未提交':event.commit.slice(0,8))}</span></h3>`;
@@ -285,9 +359,13 @@ async function select(key,restoring=false){
     event.products.forEach((product,productIndex)=>{
       const previous=previousEvent?.products.find(item=>item.id===product.id)||previousEvent?.products[productIndex];
       const old=previous?fields(previous):{}, current=fields(product);
-      const {replaced=[],added=[],removed=[]}=imageChanges[productIndex]||{};
+      const {replaced=[],replacement_sources={},added=[],removed=[]}=imageChanges[productIndex]||{};
       if(event.products.length>1)html+=`<h4>同货号记录 ${productIndex+1} · ${esc(product.id)}</h4>`;
-      html+=`<div class="pictures">${(product.images||[]).map((path,imageIndex)=>picture(event.commit,path,replaced.includes(imageIndex)?'replaced':appeared||added.includes(imageIndex)?'added':'')).join('')}</div>`;
+      html+=`<div class="pictures">${(product.images||[]).map((path,imageIndex)=>{
+        const oldPath=replacement_sources[imageIndex];
+        const status=replaced.includes(imageIndex)?'replaced':appeared||added.includes(imageIndex)?'added':'';
+        return picture(event.commit,path,status,oldPath&&previousEvent?image(previousEvent.commit,oldPath):'');
+      }).join('')}</div>`;
       html+=removedPictures(previousEvent?.commit,removed);
       html+=`<div class="fields">${Object.entries(current).map(([k,v])=>`<div class="field ${previous&&val(old[k])!==val(v)?'changed':''}"><b>${esc(k)}：</b>${fieldValue(k,v)}</div>`).join('')}${Object.keys(old).filter(k=>!(k in current)).map(k=>`<div class="field changed"><b>${esc(k)}：</b>（已删除）</div>`).join('')}</div>`;
     });
@@ -295,18 +373,24 @@ async function select(key,restoring=false){
   });
   content.innerHTML=html;
 }
-fetch('/api/list').then(r=>r.json()).then(async data=>{
+fetch('/api/list',{cache:'no-store'}).then(response=>{
+  if(!response.ok)throw new Error('Unable to load product list');
+  return response.json();
+}).then(async data=>{
+  loadedHead=data.head;
   items=data.items.map(item=>({...item,scale:scale(item.scale)})).sort((a,b)=>a.key.localeCompare(b.key,undefined,{numeric:true}));
   const state=readViewState();
+  const sameHead=Boolean(loadedHead&&state?.head===loadedHead);
   setupFilters();
   restoreFilters(state);
-  const previousCount=Number.isInteger(state?.shown)?Math.max(100,state.shown):100;
+  const previousCount=sameHead&&Number.isInteger(state.shown)?Math.max(100,state.shown):100;
   refresh(previousCount);
   if(items.some(item=>item.key===state?.active))await select(state.active,true);
   await new Promise(requestAnimationFrame);
-  sidebar.scrollTop=Number.isFinite(state?.sidebarTop)?state.sidebarTop:0;
-  if(active&&active===state?.active)detailScroll.scrollTop=Number.isFinite(state.detailTop)?state.detailTop:0;
+  sidebar.scrollTop=sameHead&&Number.isFinite(state.sidebarTop)?state.sidebarTop:0;
+  if(active&&active===state?.active)detailScroll.scrollTop=sameHead&&Number.isFinite(state.detailTopNewestFirst)?state.detailTopNewestFirst:0;
   viewReady=true;
+  saveViewState();
 }).catch(()=>$('count').textContent='加载失败，请检查启动窗口。');
 
 const modal=document.querySelector('#modal'),modalImage=document.querySelector('#modal-image'),modalThumbs=document.querySelector('#modal-thumbs');
@@ -315,7 +399,7 @@ function applyView(){modalImage.style.transform=`translate(${gallery.x}px,${gall
 function resetView(){Object.assign(gallery,{scale:1,x:0,y:0,dragging:false,swiping:false});applyView()}
 function constrainPan(){const clamp=(value,limit)=>Math.max(-limit,Math.min(limit,value));gallery.x=clamp(gallery.x,modalImage.offsetWidth*gallery.scale/2);gallery.y=clamp(gallery.y,modalImage.offsetHeight*gallery.scale/2)}
 function showImage(){const button=gallery.buttons[gallery.index];if(!button)return;modalImage.src=button.dataset.source;modalImage.alt=button.querySelector('img')?.alt||'更新图片';document.querySelector('#modal-meta').textContent=`${'商品图片'} · 图片 ${gallery.index+1} / ${gallery.buttons.length}`;modalThumbs.innerHTML=gallery.buttons.map((item,index)=>`<button type="button" data-index="${index}" class="${index===gallery.index?'active':''}" aria-label="查看第 ${index+1} 张图片"><img src="${esc(item.dataset.source)}" alt="${index+1}"></button>`).join('');modal.querySelectorAll('[data-step]').forEach(item=>item.disabled=gallery.buttons.length<2);resetView()}
-function openGallery(button){const card=button.closest('.event');gallery.buttons=[...button.parentElement.querySelectorAll('.picture')];gallery.index=gallery.buttons.indexOf(button);document.querySelector('#modal-title').textContent=active+' · '+(card.querySelector('h3')?.textContent||'商品图片');returnFocus=button;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');showImage();modal.querySelector('.close').focus()}
+function openGallery(button){const card=button.closest('.event');gallery.buttons=[...button.closest('.pictures').querySelectorAll('.picture')];gallery.index=gallery.buttons.indexOf(button);document.querySelector('#modal-title').textContent=active+' · '+(card.querySelector('h3')?.textContent||'商品图片');returnFocus=button;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');showImage();modal.querySelector('.close').focus()}
 function closeGallery(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');returnFocus?.focus()}
 function moveImage(step){if(gallery.buttons.length<2)return;gallery.index=(gallery.index+step+gallery.buttons.length)%gallery.buttons.length;showImage()}
 $('detail').addEventListener('click',event=>{const button=event.target.closest('.picture');if(button)openGallery(button)});
