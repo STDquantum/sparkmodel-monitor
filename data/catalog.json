@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:20:45.063649+00:00",
+  "generated_at": "2026-12-11T08:36:45.123357+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -13836,9 +13836,7 @@
       "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - CHINA GP 2025",
       "url": "https://www.minichamps.de/en/detail/019a8919bb187118a1ebe4ef6fffae08?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
       "images": [
-        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg",
-        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-2.jpg",
-        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-3.jpg"
+        "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg"
       ],
       "properties": {
         "Year": "2025",
@@ -18818,7 +18816,7 @@
         "Product number": "417260312",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "sold out",
+        "Availability": "in stock",
         "Brand": "MERCEDES-BENZ",
         "Driver": "ANTONELLI, KIMI",
         "Material": "RESIN",
@@ -18832,7 +18830,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Sold out"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1660025",
@@ -19200,7 +19198,7 @@
         "Product number": "117260212",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "in stock",
+        "Availability": "sold out",
         "Brand": "MERCEDES-BENZ",
         "Driver": "ANTONELLI, KIMI",
         "Material": "RESIN",
@@ -19214,7 +19212,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-minichamps-1660039",
@@ -19995,10 +19993,7 @@
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/537262081",
       "images": [
-        "images/minichamps-minichamps-1660070-1.jpg",
-        "images/minichamps-minichamps-1660070-2.jpg",
-        "images/minichamps-minichamps-1660070-3.jpg",
-        "images/minichamps-minichamps-1660070-4.jpg"
+        "images/minichamps-minichamps-1660070-1.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -20125,8 +20120,7 @@
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-JAPANESE-GP-2026/530266604",
       "images": [
-        "images/minichamps-minichamps-1661367-1.jpg",
-        "images/minichamps-minichamps-1661367-2.jpg"
+        "images/minichamps-minichamps-1661367-1.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -20153,8 +20147,7 @@
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/530266681",
       "images": [
-        "images/minichamps-minichamps-1661368-1.jpg",
-        "images/minichamps-minichamps-1661368-2.jpg"
+        "images/minichamps-minichamps-1661368-1.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -22706,7 +22699,9 @@
       "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner/ls18f1086-de",
       "images": [
-        "images/shop-ferrari-LS18F1086-1.webp"
+        "images/shop-ferrari-LS18F1086-1.webp",
+        "images/shop-ferrari-LS18F1086-2.webp",
+        "images/shop-ferrari-LS18F1086-3.webp"
       ],
       "properties": {
         "Year": "2026",
@@ -23421,7 +23416,8 @@
       "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-winner-british-gp-2026-charles-leclerc/lsf1088-de",
       "images": [
-        "images/shop-ferrari-LSF1088-1.webp"
+        "images/shop-ferrari-LSF1088-1.webp",
+        "images/shop-ferrari-LSF1088-2.webp"
       ],
       "properties": {
         "Year": "2026",
@@ -23445,7 +23441,9 @@
       "name": "Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-3rd-british-gp-2026-lewis-hamilton/lsf1089-de",
       "images": [
-        "images/shop-ferrari-LSF1089-1.webp"
+        "images/shop-ferrari-LSF1089-1.webp",
+        "images/shop-ferrari-LSF1089-2.webp",
+        "images/shop-ferrari-LSF1089-3.webp"
       ],
       "properties": {
         "Year": "2026",
@@ -27612,7 +27610,9 @@
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Monaco GP 2026 \nKimi Antonelli \n(With fugurine, number and pit board)",
       "url": "https://www.sparkmodel.com/products/4340140b-d4a5-4e3b-b58f-e56ce626a857",
       "images": [
-        "images/spark-S9340-1.webp"
+        "images/spark-S9340-1.webp",
+        "images/spark-S9340-2.webp",
+        "images/spark-S9340-3.webp"
       ],
       "properties": {
         "Manufacturer": "Mercedes F1",

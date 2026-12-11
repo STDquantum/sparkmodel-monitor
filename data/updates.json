@@ -1,6 +1,705 @@
 {
   "updates": [
     {
+      "date": "2026-12-11T08:36:45.123357+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-019a89196ed9706e9c2e0076229414bd",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - WINNER CHINA GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a89196ed9706e9c2e0076229414bd?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537251981",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/7a/2b/76/1796893852/00_537251981.jpg?ts=1796893852",
+              "after": "https://www.minichamps.de/media/c8/39/54/1796931163/00_537251981_01a26171.jpg?ts=1796931163"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919aa52720db1d38c984d6611f9",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - MONACO GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919aa52720db1d38c984d6611f9?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537252581",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/80/df/e0/1796893998/00_537252581.jpg?ts=1796893998",
+              "after": "https://www.minichamps.de/media/d2/c3/14/1796931164/00_537252581_01a26171.jpg?ts=1796931164"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919b9da704b9258d7e7c8052159",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - AUSTRALIAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919b9da704b9258d7e7c8052159?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530256481",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/e6/38/eb/1796892909/00_530256481.jpg?ts=1796892909",
+              "after": "https://www.minichamps.de/media/f5/82/d6/1796931159/00_530256481_01a26171.jpg?ts=1796931159"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg": "86da385a245ac691a439f281fbaa9581d6541fbc29491cbf2bb8dbe1b1558fc4"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919bb187118a1ebe4ef6fffae08",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - CHINA GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919bb187118a1ebe4ef6fffae08?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530256504",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/90/b2/13/1796891449/00_530256504.jpg?ts=1796891449",
+              "after": "https://www.minichamps.de/media/0b/78/49/1796931160/00_530256504_01a26171.jpg?ts=1796931160"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 2,
+            "hashes": {
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg": "b9eab02c1a757503169fd609944b58b869d1dce7ca0563c3c177529d4d9d7b1c"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919bc457175a62709bc602d3e77",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - WINNER CHINA GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919bc457175a62709bc602d3e77?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530256581",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/5e/a7/3a/1796893263/00_530256581.jpg?ts=1796893263",
+              "after": "https://www.minichamps.de/media/3b/58/76/1796931160/00_530256581_01a26171.jpg?ts=1796931160"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919bc457175a62709bc602d3e77-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919bc457175a62709bc602d3e77-1.jpg": "a1003bf527fa3380254f703325c4003ca06587ab1fd19fdca4fc06e2da9e65ae"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919bd5871eb9c9080ee353c5639",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - WINNER MONACO GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919bd5871eb9c9080ee353c5639?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530257104",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/f4/b6/c7/1796893346/00_530257104.jpg?ts=1796893346",
+              "after": "https://www.minichamps.de/media/ba/94/e2/1796931161/00_530257104_01a26171.jpg?ts=1796931161"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919bd5871eb9c9080ee353c5639-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919bd5871eb9c9080ee353c5639-1.jpg": "81b8d06ba474a1be0a490ec46ef2e2ff26f0905357c49298ab916a2c8b6ea309"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919be727364ac6da8d37bab9fc9",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - MONACO GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919be727364ac6da8d37bab9fc9?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530257181",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/5a/31/86/1796893415/00_530257181.jpg?ts=1796893415",
+              "after": "https://www.minichamps.de/media/f6/58/56/1796931161/00_530257181_01a26171.jpg?ts=1796931161"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919be727364ac6da8d37bab9fc9-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919be727364ac6da8d37bab9fc9-1.jpg": "3d5ec00f2d7a927694c6ddd18c76db4fe4fee3e75ebf637fa0fef507f7e9f6e7"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919f27d71289a1cf73da2ba06ab",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - WINNER BRITISH GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919f27d71289a1cf73da2ba06ab?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530257504",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/40/10/1d/1796893652/00_530257504.jpg?ts=1796893652",
+              "after": "https://www.minichamps.de/media/3b/8e/24/1796931161/00_530257504_01a26171.jpg?ts=1796931161"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919f27d71289a1cf73da2ba06ab-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919f27d71289a1cf73da2ba06ab-1.jpg": "dd130a2466ad5684d1e2700d424a2121f19cf4b02876329199a0bb070a970fd8"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919f3a97043ad1a3387e95a1e64",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - 2ND BRITISH GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919f3a97043ad1a3387e95a1e64?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530257581",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/fe/9a/69/1796893584/00_530257581.jpg?ts=1796893584",
+              "after": "https://www.minichamps.de/media/bf/d9/b8/1796931162/00_530257581_01a26171.jpg?ts=1796931162"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919f3a97043ad1a3387e95a1e64-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919f3a97043ad1a3387e95a1e64-1.jpg": "1e94684646f1535c9c026c70028ead5bd502cd8443ee1ec2b39873b7f90277a3"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919f74570718a513af8f72e4e9d",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - WINNER BRITISH GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919f74570718a513af8f72e4e9d?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537255404",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/32/b4/d5/1796894485/00_537255404.jpg?ts=1796894485",
+              "after": "https://www.minichamps.de/media/4c/67/9a/1796931165/00_537255404_01a26171.jpg?ts=1796931165"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919f74570718a513af8f72e4e9d-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919f74570718a513af8f72e4e9d-1.jpg": "e51fc96b6cf4123c9217b8f7de1db9df303ca3c4c6e243271fcfc6670e0bc9ac"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919f8517060bf66a3368e31e16b",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - 2ND BRITISH GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919f8517060bf66a3368e31e16b?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537255481",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/88/b0/f8/1796894578/00_537255481.jpg?ts=1796894578",
+              "after": "https://www.minichamps.de/media/12/9a/9d/1796931165/00_537255481_01a26171.jpg?ts=1796931165"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019a8919f8517060bf66a3368e31e16b-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919f8517060bf66a3368e31e16b-1.jpg": "94fabbc00999968b04117ec2cb233e3da0c6b8a0650378e16a2519d7c5b8b48d"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019ef970b2d37258976dddf3dc33a82b",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - HUNGARIAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef970b2d37258976dddf3dc33a82b?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537253181",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/9b/91/38/1796894252/00_537253181.jpg?ts=1796894252",
+              "after": "https://www.minichamps.de/media/b1/f3/d2/1796931164/00_537253181_01a26171.jpg?ts=1796931164"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019ef970c11172a1812db97dfc4ddb12",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - MEXICAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef970c11172a1812db97dfc4ddb12?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537253781",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/31/ce/df/1796894352/00_537253781.jpg?ts=1796894352",
+              "after": "https://www.minichamps.de/media/43/33/a3/1796931164/00_537253781_01a26171.jpg?ts=1796931164"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019ef971dc9c71dd89ab87ec07a7e2ca",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - MEXICAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef971dc9c71dd89ab87ec07a7e2ca?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "537256281",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/40/04/0e/1796894698/00_537256281.jpg?ts=1796894698",
+              "after": "https://www.minichamps.de/media/f8/22/71/1796931166/00_537256281_01a26171.jpg?ts=1796931166"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-019ef971dc9c71dd89ab87ec07a7e2ca-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019ef971dc9c71dd89ab87ec07a7e2ca-1.jpg": "e895f1506a677801d2ed084e173d73308ce9b79423d2cd4a68f7e010bc3423ed"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1659916",
+          "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - KIMI ANTONELLI - WINNER JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETRONAS-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-JAPANESE-GP-2026/417260312",
+          "product_number": "417260312",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "sold out",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660038",
+          "name": "MERCEDES-AMG PETR. F1 TEAM W17 - KIMI ANTONELLI – WINNER CHINESE GP 2026 W/PITBOARD",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETR.-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-CHINESE-GP-2026-W-PITBOARD/117260212",
+          "product_number": "117260212",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Available",
+              "after": "Sold out"
+            },
+            {
+              "field": "Availability",
+              "before": "in stock",
+              "after": "sold out"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660070",
+          "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/537262081",
+          "product_number": "537262081",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/67/76/ac/1796813130/00_537262081.jpg?ts=1796813130",
+              "after": "https://www.minichamps.de/media/20/b3/4b/1796931166/00_537262081_01a26171.jpg?ts=1796931166"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-minichamps-1660070-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 3,
+            "hashes": {
+              "images/minichamps-minichamps-1660070-1.jpg": "292c7f5013c9ccf19b063f8c0772d45389163217b03158eaa1f78b20aa4af78b"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661367",
+          "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-JAPANESE-GP-2026/530266604",
+          "product_number": "530266604",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/ce/32/e5/1796818605/00_530266604.jpg?ts=1796818605",
+              "after": "https://www.minichamps.de/media/89/93/c6/1796931162/00_530266604_01a26171.jpg?ts=1796931162"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-minichamps-1661367-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 1,
+            "hashes": {
+              "images/minichamps-minichamps-1661367-1.jpg": "38169c971f6153d79aaaade71ce5f155cc1118aba2ee5f591d23aa1d7a3841b6"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661368",
+          "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/530266681",
+          "product_number": "530266681",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/25/71/6f/1796813915/00_530266681.jpg?ts=1796813915",
+              "after": "https://www.minichamps.de/media/e8/db/52/1796931163/00_530266681_01a26171.jpg?ts=1796931163"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/minichamps-minichamps-1661368-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 1,
+            "hashes": {
+              "images/minichamps-minichamps-1661368-1.jpg": "967cc4aa69088434338bd4099fdb41c570553fe9578f1621fba47de9b30ef2ee"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1086",
+          "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner/ls18f1086-de",
+          "product_number": "LS18F1086",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9a/f8/5d/1784563140/8eb49ab4490140c5a0b1bfacea79f0b1.webp?ts=1796867650",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/3d/ce/f2/1796976152/66ffb882318e478cbd5248501c932246.webp?ts=1796976156"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1086-2.webp",
+              "images/shop-ferrari-LS18F1086-3.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LS18F1086-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1086-2.webp": "db4af519ae5ddd0d35105756d4085c0b513fdfbfd7edf78a7675a03255d56ee9",
+              "images/shop-ferrari-LS18F1086-3.webp": "5f4994d2c62be4014b229031657d1786bdb4213085478d1e79eacea88f8fbce7",
+              "images/shop-ferrari-LS18F1086-1.webp": "f6e3ca705bb1972d70db46e0f10cad204a829e1fd0ab9280e0f0574d68a8846f"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1088",
+          "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-winner-british-gp-2026-charles-leclerc/lsf1088-de",
+          "product_number": "LSF1088",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/98/36/36/1784563436/743c3e81ea0d4beb93db4bfd62d0c9c8.webp?ts=1794377462",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/d5/7c/c4/1796969439/ed2a4daadc5646cf84e379ea2c076546.webp?ts=1796969470"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1088-2.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LSF1088-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1088-2.webp": "78305ece64341e83e88a0454b07fd8394943c1cc0c3c9d8e0b9005e02e781415",
+              "images/shop-ferrari-LSF1088-1.webp": "e6ca328d957a7a36c66d69a2788d84f463fe241d0871f1f7bc8d4d1c1d0ab1e3"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1089",
+          "name": "Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-3rd-british-gp-2026-lewis-hamilton/lsf1089-de",
+          "product_number": "LSF1089",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9d/75/47/1784563440/7d8ec6a6b46f4e79a01f31e81561541e.webp?ts=1794377463",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/bf/a6/82/1796969625/c831e2f1186e453ead87a531e90fcc21.webp?ts=1796969634"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1089-2.webp",
+              "images/shop-ferrari-LSF1089-3.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LSF1089-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1089-2.webp": "a40840f0052a3cf8f3937315731e024d2fa00730799e795b698f2ef627d82243",
+              "images/shop-ferrari-LSF1089-3.webp": "eb9b724d60576f189bc8246067fb381f2b3efb68e336cf3a4813d7335415c075",
+              "images/shop-ferrari-LSF1089-1.webp": "db16253485f831332e624bc7eef543d674be5fff581312157a84ec7f7b8bc58b"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9340",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Monaco GP 2026 \nKimi Antonelli \n(With fugurine, number and pit board)",
+          "url": "https://www.sparkmodel.com/products/4340140b-d4a5-4e3b-b58f-e56ce626a857",
+          "product_number": "S9340",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6f93b41b-d24d-4e12-b7bb-87a8fe911eb0.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d6db3d20-231b-4da9-801c-ee8ccc1ab667.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9340-2.webp",
+              "images/spark-S9340-3.webp"
+            ],
+            "changed": [
+              "images/spark-S9340-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9340-2.webp": "145a31909a231d915725c1dda04bdf4a9dbdc75cbb4d6c06bb5573320cc8f24a",
+              "images/spark-S9340-3.webp": "59f04b94ff8924b80ca59f7fe403468cf287d3c5e3e800e262ffc7ac1a4c8069",
+              "images/spark-S9340-1.webp": "3bfea4b7d3900334744f94b864e92b621deb5c51cf48573b091b3df8b0ec8b36"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-10T17:20:45.063649+00:00",
       "entries": [
         {
@@ -79,14 +778,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg": "99c23282c85e7e9583dd608114f4738dbc1f9d8557c1f5f7e5fe736a0ae9091f"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -108,20 +803,11 @@
             }
           ],
           "images": {
-            "added": [
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-2.jpg",
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-3.jpg"
-            ],
-            "changed": [
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg"
-            ],
+            "added": [],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-2.jpg": "b8082b3407f61b1572f300e5b1f074e779bae27551e5a12d83eedb902fe4e4e4",
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-3.jpg": "b09c7d0e3f0aa4b97aa7641a3e7b96dd56bc38844772d8b86f3e1d323cf2b3f2",
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg": "a7edbc20abda9846e3e426c4fac488ce3819ff5be5614e076f47fc92de49c790"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 2,
@@ -144,14 +830,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919bc457175a62709bc602d3e77-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919bc457175a62709bc602d3e77-1.jpg": "405a55114371063ae8afe02edab21115150ea89e1e4eca2efa1ccf4022f6934d"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -174,14 +856,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919bd5871eb9c9080ee353c5639-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919bd5871eb9c9080ee353c5639-1.jpg": "06c296fb6d934d81b15bc75bb8c3207bff3c8c38cdbcab0d6254b6aa95337327"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -204,14 +882,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919be727364ac6da8d37bab9fc9-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919be727364ac6da8d37bab9fc9-1.jpg": "ed4af1d69d9cd543862c14bf88728c988853e1e26bd09f3d7d5c4fb28b147fda"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -234,14 +908,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919f27d71289a1cf73da2ba06ab-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919f27d71289a1cf73da2ba06ab-1.jpg": "5534631accfc035f91075f7adabd38b84ff637ff575805c4affeaabe4ae779b2"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -264,14 +934,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919f3a97043ad1a3387e95a1e64-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919f3a97043ad1a3387e95a1e64-1.jpg": "490bda356808a45ee23afa50dacf3fadebbdf1a4fda9e50296e7641640a104ab"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -294,14 +960,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919f74570718a513af8f72e4e9d-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919f74570718a513af8f72e4e9d-1.jpg": "4d2f43786109a56e3aaf16d0abe4baf49afbd8dfcb2bbf8bd3a648b03acae13d"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -324,14 +986,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919f8517060bf66a3368e31e16b-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919f8517060bf66a3368e31e16b-1.jpg": "db62a7f46242eb27f91f63757284523d633b3af09a0ef4a69af3ac852f28f774"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -486,14 +1144,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019ef971dc9c71dd89ab87ec07a7e2ca-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019ef971dc9c71dd89ab87ec07a7e2ca-1.jpg": "122e2c63bfa86180c0e2766a358c039ec65c064f6627ae8e4b4120f28a6055cd"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -1062,16 +1716,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-minichamps-1661367-1.jpg",
-              "images/minichamps-minichamps-1661367-2.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-minichamps-1661367-1.jpg": "d11a513c0ff9df3ff6384aa2b9da978763c24542a4c57998af324481fb474e9b",
-              "images/minichamps-minichamps-1661367-2.jpg": "49c23c0047d566e70071c3e6d6f81d217bab9a53a01add9f86daf3602c2898ea"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -1264,21 +1912,11 @@
             }
           ],
           "images": {
-            "added": [
-              "images/minichamps-minichamps-1660070-1.jpg",
-              "images/minichamps-minichamps-1660070-2.jpg",
-              "images/minichamps-minichamps-1660070-3.jpg",
-              "images/minichamps-minichamps-1660070-4.jpg"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-minichamps-1660070-1.jpg": "cdeb5d5772318b02b1a5ba24f1672c587f81d580881d2c1ec4bf7e338373e840",
-              "images/minichamps-minichamps-1660070-2.jpg": "dc39d756b8e6ae044e409f2a4a21b276126b315c655d0c16f41f2fb849dca02b",
-              "images/minichamps-minichamps-1660070-3.jpg": "a3212ddbd97e9b731718e84442c26e83cf44520273cd2e00538d88c4ba413c44",
-              "images/minichamps-minichamps-1660070-4.jpg": "e3e12fa1f8397a1104762f087b3ac7acc78eaf0494310d9072d178689871fcfa"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 4,
@@ -1300,17 +1938,11 @@
             }
           ],
           "images": {
-            "added": [
-              "images/minichamps-minichamps-1661368-1.jpg",
-              "images/minichamps-minichamps-1661368-2.jpg"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-minichamps-1661368-1.jpg": "2608b086aeb9cee0a65f0cde17717a5e470e7758087e3495b1dcdea600f588a4",
-              "images/minichamps-minichamps-1661368-2.jpg": "a83815fe499e2d2d81c9e9121eb571e8f8ab6d4a68db6ea9ae7c2ec3f9f1c3df"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 2,
@@ -29081,15 +29713,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9340-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9340-1.webp": "ced38f2f8e40052c5b2da6280c2bd24263c26c43b04b1f4bfc9d96ac4c2a9c1d"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
