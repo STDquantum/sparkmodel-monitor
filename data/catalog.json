@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:36:45.123357+00:00",
+  "generated_at": "2026-12-12T01:55:53.549814+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1812,6 +1812,34 @@
       "weight": "",
       "length": "",
       "availability": ""
+    },
+    {
+      "id": "bbr-bbrmin43222",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Pole position Chinese GP 2026",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43222_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-pole-position-chinese-gp-2026.aspx",
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRMIN43222",
+        "Scale": "1/43",
+        "Model": "Mercedes"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": "",
+      "images": [
+        "images/bbr-bbrmin43222-1.jpg",
+        "images/bbr-bbrmin43222-2.jpg",
+        "images/bbr-bbrmin43222-3.jpg",
+        "images/bbr-bbrmin43222-4.jpg",
+        "images/bbr-bbrmin43222-5.jpg",
+        "images/bbr-bbrmin43222-6.jpg",
+        "images/bbr-bbrmin43222-7.jpg"
+      ]
     },
     {
       "id": "bbr-bbrmin43wdc",
@@ -19941,7 +19969,7 @@
         "Product number": "417260387",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "available for preorder",
+        "Availability": "in stock",
         "Brand": "HAAS",
         "Driver": "BEARMAN, OLIVER",
         "Material": "RESIN",
@@ -19955,7 +19983,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "available for preorder"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1660069",
