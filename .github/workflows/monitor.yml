@@ -23,17 +23,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check website and notify
+      - name: Check website, notify and build after a change
         env:
           DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
           DINGTALK_KEYWORD: ${{ vars.DINGTALK_KEYWORD }}
-        run: python scripts/monitor.py
-      - name: Build local product catalogue after a change
-        run: |
-          git add data/state.json
-          if git diff --cached --quiet; then exit 0; fi
-          python scripts/catalog.py
-          python scripts/updates.py
+        run: python scripts/run_monitor.py
       - name: Save snapshot and static site
         run: |
           git add data docs

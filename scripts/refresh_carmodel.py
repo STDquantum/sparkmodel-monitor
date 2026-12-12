@@ -54,8 +54,7 @@ def refresh(args):
         if not any((added, changed, removed)) and not any(products[pid].get('source') == 'carmodel' for pid in pending):
             print('No Burago changes; existing snapshot, catalogue and history kept')
             return
-        catalog.build_catalog(source='carmodel')
-        updates.publish()
+        updates.publish(*catalog.build_catalog(source='carmodel', publish=False))
 
 if __name__ == "__main__":
     sys.exit(main())

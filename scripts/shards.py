@@ -20,8 +20,9 @@ def source(path, data):
             + compact(path) + ']=' + compact(data).replace('</', '<\\/') + ';\n')
 
 
-def read_script(path):
-    text = (DOCS / path).read_text(encoding='utf-8')
+def read_script(path, text=None):
+    if text is None:
+        text = (DOCS / path).read_text(encoding='utf-8')
     marker = f'window.DATA_SHARDS[{compact(path)}]='
     if marker not in text:
         raise ValueError(f'Invalid shard: {path}')
@@ -39,7 +40,7 @@ def write_script(path, data):
     return hashlib.sha256(payload.encode('utf-8')).hexdigest()[:20]
 
 
-def stable_groups(kind, records, previous, revisions):
+def stable_groups(kind, records, previous, revisions, old_keys_by_path):
     """Keep old members; fill only the active tail; split only overflowing shards."""
     descriptors = previous.get(kind, [])
     next_id = previous.get('next_ids', {}).get(kind, 1)
@@ -60,7 +61,9 @@ def stable_groups(kind, records, previous, revisions):
         return len(source(data_path(group_id), payload).encode('utf-8')) <= SHARD_BYTES
 
     def prefix(group_id, keys):
-        low, high = 1, len(keys)
+        if fits(group_id, keys):
+            return len(keys)
+        low, high = 1, len(keys) - 1
         while low < high:
             middle = (low + high + 1) // 2
             if fits(group_id, keys[:middle]):
@@ -71,7 +74,7 @@ def stable_groups(kind, records, previous, revisions):
 
     for descriptor in descriptors:
         group_id = descriptor['id']
-        old_keys = list(read_script(descriptor['data'])['items'])
+        old_keys = old_keys_by_path[descriptor['data']] if kind == 'updates' else descriptor['keys']
         keys = [key for key in old_keys if key in records]
         known.update(keys)
         last_id = group_id
@@ -123,17 +126,23 @@ def stable_groups(kind, records, previous, revisions):
     return result, head, next_id
 
 
-def publish():
-    previous = read_script('toc.js') if (DOCS / 'toc.js').exists() and '"toc.js"' in (DOCS / 'toc.js').read_text(encoding='utf-8') else {}
+def publish(catalog=None, history=None):
+    toc_path = DOCS / 'toc.js'
+    text = toc_path.read_text(encoding='utf-8') if toc_path.exists() else ''
+    previous = read_script('toc.js', text) if '"toc.js"' in text else {}
     if previous.get('version') != VERSION:
         previous = {}
-    catalog = manual_products.merge(json.loads(CATALOG_FILE.read_text(encoding='utf-8')), manual_products.read_data())
-    history = json.loads(UPDATES_FILE.read_text(encoding='utf-8')) if UPDATES_FILE.exists() else {'updates': []}
+    if catalog is None:
+        catalog = manual_products.merge(json.loads(CATALOG_FILE.read_text(encoding='utf-8')), manual_products.read_data())
+    if history is None:
+        history = json.loads(UPDATES_FILE.read_text(encoding='utf-8')) if UPDATES_FILE.exists() else {'updates': []}
     products = {str(product['id']): product for product in catalog['products']}
     brands = {key: value.get('brand', '') for key, value in products.items()}
-    old_brands = {}
+    old_brands, old_keys_by_path = {}, {}
     for descriptor in previous.get('updates', []):
-        for key, record in read_script(descriptor['data'])['items'].items():
+        items = read_script(descriptor['data'])['items']
+        old_keys_by_path[descriptor['data']] = list(items)
+        for key, record in items.items():
             old_brands[key] = record.get('brand', '')
 
     def brand_of(entry, key):
@@ -161,7 +170,7 @@ def publish():
 
     revisions, heads, next_ids, manifests = {}, {}, {}, {}
     for kind, records in [('catalog', products), ('updates', entries)]:
-        manifests[kind], heads[kind], next_ids[kind] = stable_groups(kind, records, previous, revisions)
+        manifests[kind], heads[kind], next_ids[kind] = stable_groups(kind, records, previous, revisions, old_keys_by_path)
 
     def facets(rows, catalog_rows=False):
         years, brands_set, scales, availability = set(), set(), set(), set()

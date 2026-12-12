@@ -19,8 +19,6 @@ import monitor
 import manual_products
 from paths import DOCS, CATALOG_FILE
 
-IMAGES = DOCS / "images"
-
 
 class DetailParser(HTMLParser):
     def __init__(self):
@@ -268,16 +266,17 @@ def download_image(url, product_id, index, *, fetch=None):
     for attempt in range(3):
         try:
             if fetch is not None:
-                destination.write_bytes(fetch(url))
+                data = fetch(url)
             else:
                 with urlopen(Request(url, headers={"User-Agent": monitor.USER_AGENT}), timeout=90) as response:
-                    destination.write_bytes(response.read())
+                    data = response.read()
+            destination.write_bytes(data)
             break
         except (HTTPError, URLError, TimeoutError, IncompleteRead):
             if attempt == 2:
                 raise
             time.sleep(2**attempt)
-    return relative.as_posix()
+    return relative.as_posix(), hashlib.sha256(data).digest()
 
 
 def download_unique_images(urls, product_id, *, workers=1, fetch=None):
@@ -292,15 +291,13 @@ def download_unique_images(urls, product_id, *, workers=1, fetch=None):
             downloaded = list(executor.map(lambda pair: download_image(pair[1], product_id, pair[0], fetch=fetch), indexed))
     else:
         downloaded = [download_image(url, product_id, index, fetch=fetch) for index, url in indexed]
-    for relative in downloaded:
+    for relative, image_hash in downloaded:
         image_path = DOCS / relative
-        image_hash = hashlib.sha256(image_path.read_bytes()).digest()
         if image_hash in seen_hashes:
             image_path.unlink()
             continue
         seen_hashes.add(image_hash)
         local_images.append(relative)
-    remove_images(product_id, [Path(image).name for image in local_images])
     return local_images
 
 
@@ -319,20 +316,11 @@ def load_snapshot():
     return state
 
 
-def remove_images(product_id, keep=()):
-    keep = set(keep)
-    prefix = f"{product_id}-"
-    for image in IMAGES.glob(f"{prefix}*"):
-        if image.stem.removeprefix(prefix).isdigit() and image.name not in keep:
-            image.unlink()
-
-
-def remove_unused_images(products):
-    used = {Path(image).name for product in products for image in product.get("images", ())}
-    if IMAGES.exists():
-        for image in IMAGES.iterdir():
-            if image.is_file() and image.name not in used:
-                image.unlink()
+def remove_unused_images(products, candidates):
+    used = {image for product in products for image in product.get("images", ())}
+    for image in candidates - used:
+        if Path(image).parent == Path("images"):
+            (DOCS / image).unlink(missing_ok=True)
 
 
 def refresh_ids(items, products, changes):
@@ -375,33 +363,6 @@ def fetch_bbr_images(listing):
     return gallery
 
 
-def bbr_gallery_changes(listings):
-    if not listings:
-        return []
-    products = {product["id"]: product for product in load_catalog() if product["id"] in listings}
-
-    def gallery_matches(product_id, listing):
-        remote = {hashlib.sha256(data).digest() for data in fetch_bbr_images(listing).values()}
-        local = {
-            hashlib.sha256((DOCS / image).read_bytes()).digest()
-            for image in products.get(product_id, {}).get("images", [])
-            if (DOCS / image).is_file()
-        }
-        return product_id in products and remote == local
-
-    changed = {}
-    with ThreadPoolExecutor(max_workers=int(os.getenv("CATALOG_WORKERS", "6"))) as executor:
-        futures = {executor.submit(gallery_matches, key, item): key for key, item in listings.items()}
-        for future in as_completed(futures):
-            product_id = futures[future]
-            try:
-                if not future.result():
-                    changed[product_id] = listings[product_id] | {"changes": {"gallery": True}}
-            except Exception as error:
-                print(f"{product_id} gallery check failed; keeping previous images: {error}", flush=True)
-    return [changed[key] for key in sorted(changed)]
-
-
 def bbr_product_fields(product_id, listing):
     props = {'Year':listing.get('year', '2026'), 'Product number':listing['product_number'], 'Scale':listing.get('scale',''), 'Model':listing.get('model','')}
     return dict(id=product_id, name=listing['name'], url=listing['url'],
@@ -417,14 +378,14 @@ def build_bbr_product(product_id, listing):
 
 
 
-def build_product(product_id, listing):
+def build_product(product_id, listing, detail=None):
     source = listing.get("source", "sparkmodel")
     if source == "bbr":
         return build_bbr_product(product_id, listing)
     if source == "carmodel":
         return monitor.carmodel.build_product(product_id, listing)
     if source == "minichamps":
-        fields, scraped_properties, images = parse_minichamps_detail(monitor.minichamps_request(listing["url"]))
+        fields, scraped_properties, images = detail or parse_minichamps_detail(monitor.minichamps_request(listing["url"]))
         name = fields.get("name") or listing["name"]
         if not images and listing.get("image_url"):
             images = [listing["image_url"]]
@@ -445,7 +406,8 @@ def build_product(product_id, listing):
         }
     if source == "sparkmodel":
         source_id = listing.get("source_id") or product_id.removeprefix("spark-2026-").removeprefix("spark-2025-")
-        detail = json.loads(monitor.request(f"{monitor.SPARK_API_URL}/{source_id}"))
+        if detail is None:
+            detail = json.loads(monitor.request(f"{monitor.SPARK_API_URL}/{source_id}"))
         image_payload = json.loads(monitor.request(f"{monitor.SPARK_API_URL}/{source_id}/images?sort=position"))
         images = [
             f"https://minimax.fra1.cdn.digitaloceanspaces.com/published/{filename}-desktop-2x.webp"
@@ -549,27 +511,30 @@ def build_product(product_id, listing):
     }
 
 
-def build_catalog(source=None):
+def build_catalog(source=None, *, publish=True, prefetched=None):
+    prefetched = prefetched or {}
     DOCS.mkdir(exist_ok=True)
     state = load_snapshot()
     items = state["items"]
     products = {product["id"]: product for product in load_catalog()}
+    old_images = {image for product in products.values() for image in product.get("images", [])}
     removed = set(state.get("changes", {}).get("removed", ())) | (set(products) - set(items))
     for product_id in removed:
         if product_id.startswith("bbr-"):
             continue
         products.pop(product_id, None)
-        remove_images(product_id)
     product_ids = refresh_ids(items, products, state.get("changes", {}))
     if source is not None:
         product_ids = [pid for pid in product_ids if items[pid].get('source') == source]
+    failed = False
     with ThreadPoolExecutor(max_workers=int(os.getenv("CATALOG_WORKERS", "6"))) as executor:
-        futures = {executor.submit(build_product, product_id, items[product_id]): product_id for product_id in product_ids}
+        futures = {executor.submit(build_product, product_id, items[product_id], prefetched.get(product_id)): product_id for product_id in product_ids}
         for number, future in enumerate(as_completed(futures), start=1):
             product_id = futures[future]
             try:
                 product = future.result()
             except Exception as error:
+                failed = True
                 if source == 'carmodel' and isinstance(error, monitor.carmodel.SourceUnavailable):
                     raise
                 if items[product_id].get("source") == "bbr" and product_id in products:
@@ -583,11 +548,16 @@ def build_catalog(source=None):
 
     catalog = {"generated_at": datetime.now(timezone.utc).isoformat(), "products": [products[key] for key in sorted(products)]}
     CATALOG_FILE.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    remove_unused_images(catalog["products"])
-    manual_products.sync_hashes(catalog)
-    import shards
-    shards.publish()
+    # A failed download may leave files that never appeared in the old catalogue.
+    if failed and (DOCS / "images").is_dir():
+        old_images.update("images/" + f.name for f in (DOCS / "images").iterdir() if f.is_file())
+    remove_unused_images(catalog["products"], old_images)
+    manual = manual_products.sync_hashes(catalog)
+    if publish:
+        import shards
+        shards.publish(catalog=manual_products.merge(catalog, manual))
     print(f"Updated {len(products)} products in {DOCS}")
+    return catalog, manual
 
 
 if __name__ == "__main__":

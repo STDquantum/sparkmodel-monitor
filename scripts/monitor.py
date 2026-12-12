@@ -822,9 +822,10 @@ def fetch_bbr(keyword):
 
 
 
-def fetch_all():
+def fetch_all(previous=None):
     products = {}
-    previous = load_state() or {}
+    if previous is None:
+        previous = load_state() or {}
     failed_crawls = set()
     unavailable_sources = set()
 
@@ -941,12 +942,15 @@ def fetch_all():
     return products
 
 
-def load_state():
+def load_snapshot():
     if not STATE_FILE.exists():
-        return None
+        return {}
     with STATE_FILE.open(encoding="utf-8") as file:
-        state = json.load(file)
-    return state.get("items")
+        return json.load(file)
+
+
+def load_state():
+    return load_snapshot().get("items")
 
 
 def compare(old, new):
@@ -982,7 +986,7 @@ def catalog_metadata():
     }
 
 
-def with_metadata(items, metadata, fetch_missing=False):
+def with_metadata(items, metadata, fetch_missing=False, prefetched=None):
     result = []
     for index, item in enumerate(items):
         details = metadata.get(item["product_id"]) or {
@@ -994,7 +998,8 @@ def with_metadata(items, metadata, fetch_missing=False):
             try:
                 if source == "minichamps":
                     from catalog import parse_minichamps_detail
-                    _, properties, _ = parse_minichamps_detail(minichamps_request(item["url"]))
+                    detail = parse_minichamps_detail(minichamps_request(item["url"]))
+                    _, properties, _ = detail
                 elif source == "sparkmodel":
                     source_id = item.get("source_id") or item["product_id"].removeprefix("spark-2026-").removeprefix("spark-2025-")
                     detail = json.loads(request(
@@ -1009,6 +1014,8 @@ def with_metadata(items, metadata, fetch_missing=False):
                     }
                 else:
                     properties = {}
+                if prefetched is not None and source in ("sparkmodel", "minichamps"):
+                    prefetched[item["product_id"]] = detail
             except Exception as error:
                 print(f"Optional detail lookup skipped for {item['product_id']}; keeping listing data ({error})", flush=True)
                 properties = {}
@@ -1034,8 +1041,6 @@ def changed_line(item):
     if "availability" in item["changes"]:
         old, new = item["changes"]["availability"]
         labels.append(f"Availability：{availability_label(old) or '—'} → {availability_label(new) or '—'}")
-    if "gallery" in item["changes"]:
-        labels.append("样图已更新")
     field_labels = {"name": "名称", "url": "商品链接", "product_number": "货号", "scale": "比例", "year": "年份", "model": "车型"}
     labels.extend(f"{label}已更新" for field, label in field_labels.items() if field in item["changes"])
     return f"{line(item)}（{'；'.join(labels)}）"
@@ -1089,40 +1094,34 @@ def save_state(items, added=(), changed=(), removed=()):
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def main():
+def main(prefetched=None):
     print(f"[{datetime.now().astimezone():%H:%M:%S}] Starting product monitoring", flush=True)
-    current = fetch_all()
-    previous = load_state()
+    snapshot = load_snapshot()
+    previous = snapshot.get("items")
+    current = fetch_all(previous or {})
     if previous is None:
         print("No previous snapshot; sending initial monitoring message", flush=True)
         send_dingtalk(build_message(len(current), [], [], [], initial=True))
         save_state(current, added=current)
         print(f"Initialized with {len(current)} products")
         return True
-    active_bbr = {key: item for key, item in current.items() if item.get("source") == "bbr"}
     # BBR's store only shows its current listings. Keep the last snapshot for missing products.
     for product_id, item in previous.items():
         if item.get("source") == "bbr":
             current.setdefault(product_id, item)
     print(f"Comparing snapshots: previous={len(previous)}, current={len(current)}", flush=True)
     added, changed, removed = compare(previous, current)
-    if active_bbr:
-        from catalog import bbr_gallery_changes
-
-        listing_changes = {item["product_id"] for item in added + changed}
-        changed.extend(bbr_gallery_changes({
-            key: item for key, item in active_bbr.items() if key not in listing_changes
-        }))
     print(f"Detected changes: added={len(added)}, changed={len(changed)}, removed={len(removed)}", flush=True)
     if not any((added, changed, removed)):
-        saved_sources = json.loads(STATE_FILE.read_text(encoding="utf-8")).get("sources")
+        saved_sources = snapshot.get("sources")
         if saved_sources != list(SOURCE_URLS):
             save_state(current)
+            return True
         print(f"No change ({len(current)} products)")
         return False
     metadata = catalog_metadata()
-    added = with_metadata(added, metadata, fetch_missing=True)
-    changed = with_metadata(changed, metadata, fetch_missing=True)
+    added = with_metadata(added, metadata, fetch_missing=True, prefetched=prefetched)
+    changed = with_metadata(changed, metadata, fetch_missing=True, prefetched=prefetched)
     removed = with_metadata(removed, metadata)
     send_dingtalk(build_message(len(current), added, changed, removed))
     save_state(

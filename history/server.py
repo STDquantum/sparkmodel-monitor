@@ -135,10 +135,11 @@ def catalog_snapshot(revision=None):
 def build(head):
     current = catalog_snapshot()
     stamp = hashlib.sha256(json.dumps(current, ensure_ascii=False, sort_keys=True).encode('utf-8')).hexdigest()
+    cached = {}
     if CACHE.exists():
         try:
             cached = json.loads(CACHE.read_text(encoding='utf-8'))
-            if cached.get('format') == 5 and cached.get('head') == head and cached.get('stamp') == stamp:
+            if cached.get('format') == 6 and cached.get('head') == head and cached.get('stamp') == stamp:
                 return cached
         except (ValueError, OSError):
             pass
@@ -147,7 +148,19 @@ def build(head):
     histories = defaultdict(list)
     previous = {}
     prior_commit = None
-    for i, line in enumerate(lines):
+    # Only extend an exact first-parent prefix. Discard transient worktree events.
+    prefix = cached.get('commits', []) if cached.get('format') == 6 else []
+    start = 0
+    if prefix and lines[:len(prefix)] == prefix:
+        start = len(prefix)
+        prior_commit = cached.get('last_snapshot', prefix[-1].split('\t')[0])
+        if prior_commit:
+            previous = group(catalog_snapshot(prior_commit))
+        for k, events in cached['histories'].items():
+            committed = [event for event in events if event['commit'] != 'WORKTREE']
+            if committed:
+                histories[k] = committed
+    for i, line in enumerate(lines[start:], start):
         commit, date = line.split('\t', 1)
         try:
             now = group(catalog_snapshot(commit))
@@ -171,7 +184,7 @@ def build(head):
         old, new = previous.get(k), now.get(k)
         if old != new:
             histories[k].append({'commit': 'WORKTREE', 'date': '', 'products': new or [], 'reason': '本地变更' if new else '本地移除'})
-    data = {'format': 5, 'head': head, 'stamp': stamp, 'snapshots': len(lines), 'histories': histories}
+    data = {'format': 6, 'commits': lines, 'last_snapshot': prior_commit, 'head': head, 'stamp': stamp, 'snapshots': len(lines), 'histories': histories}
     CACHE.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     return data
 

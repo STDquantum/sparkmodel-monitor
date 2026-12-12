@@ -8,6 +8,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from paths import ROOT, DOCS, STATE_FILE, CATALOG_FILE, UPDATES_FILE
+import manual_products
 from image_diff import match_image_hashes
 
 CATALOG = CATALOG_FILE
@@ -32,11 +33,6 @@ def digest(data):
     return hashlib.sha256(data).hexdigest() if data is not None else None
 
 
-def publish_web():
-    import shards
-    shards.publish()
-
-
 def record_product_updates(entries, timestamp):
     """Keep the latest report timestamp by product number, in China local time."""
     if PRODUCT_UPDATED.exists():
@@ -55,45 +51,56 @@ def record_product_updates(entries, timestamp):
     PRODUCT_UPDATED.write_text(f"window.PRODUCT_UPDATED={payload};\n", encoding="utf-8")
 
 
-def image_hashes(product, previous=False):
+def image_hashes(product, previous=False, cache=None):
     hashes = []
     for image in product.get("images", []):
         path = f"docs/{image}"
-        data = committed(path) if previous else (DOCS / image).read_bytes()
-        hashes.append(digest(data))
+        hashes.append(digest(committed(path)) if previous else current_image_hash(image, cache))
     return hashes
 
 
-def current_image_hash(path):
+def current_image_hash(path, cache=None):
     if not path.startswith("images/") or ".." in Path(path).parts:
         return None
+    if cache is not None and path in cache:
+        return cache[path] or None
     image = DOCS / path
-    return digest(image.read_bytes()) if image.is_file() else None
+    value = digest(image.read_bytes()) if image.is_file() else None
+    if cache is not None:
+        cache[path] = value
+    return value
 
 
-def stamp_images(entry):
+def stamp_images(entry, cache=None):
     images = entry.get("images", {})
     entry["image_counts"] = {key: len(images.get(key, [])) for key in ("added", "changed")}
     images["hashes"] = {
-        path: current_image_hash(path)
+        path: current_image_hash(path, cache)
         for key in ("added", "changed") for path in images.get(key, [])
     }
 
 
-def prune_old_images(history):
+def prune_old_images(history, cache=None):
+    dirty = False
     for run in history.get("updates", []):
         for entry in run.get("entries", []):
             images = entry.get("images", {})
+            dirty |= "image_counts" not in entry
             entry.setdefault("image_counts", {key: len(images.get(key, [])) for key in ("added", "changed")})
             hashes = images.get("hashes", {})
             for key in ("added", "changed"):
-                images[key] = [
+                kept = [
                     path for path in images.get(key, [])
-                    if hashes.get(path) and current_image_hash(path) == hashes[path]
+                    if hashes.get(path) and current_image_hash(path, cache) == hashes[path]
                 ]
-            images["hashes"] = {
+                dirty |= kept != images.get(key)
+                images[key] = kept
+            retained = {
                 path: hashes[path] for key in ("added", "changed") for path in images.get(key, [])
             }
+            dirty |= retained != images.get("hashes")
+            images["hashes"] = retained
+    return dirty
 
 
 def compare_images(old, new, old_hashes, new_hashes):
@@ -143,8 +150,13 @@ def previous_snapshot():
     return old_json("state.json", {"items": {}}) if state is None else state
 
 
-def publish():
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+def publish(catalog=None, manual=None):
+    import shards
+    if catalog is None:
+        catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    if manual is None:
+        manual = manual_products.sync_hashes(catalog)
+    cache = manual["imageHashes"].copy()
     old_catalog = old_json("data/catalog.json", None)
     if old_catalog is None:
         old_catalog = old_json("docs/catalog.json", {"products": []})
@@ -167,27 +179,23 @@ def publish():
         after_cover = new_state.get(product_id, {}).get("image_url", "")
         if old and product_id in new_state and before_cover != after_cover:
             fields.append({"field": "封面链接", "before": before_cover, "after": after_cover})
-        images = compare_images(old or {}, new, image_hashes(old, True) if old else [], image_hashes(new))
+        images = compare_images(old or {}, new, image_hashes(old, True) if old else [], image_hashes(new, cache=cache))
         if old is None or fields or any(images.values()):
             entries.append({"type": "added" if old is None else "changed", "id": product_id, "name": new["name"], "url": new.get("url", ""), **product_meta(new), "fields": fields, "images": images})
-    if not entries:
-        history = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.exists() else {"updates": []}
-        prune_old_images(history)
+    original = REPORT.read_text(encoding="utf-8") if REPORT.exists() else ""
+    history = json.loads(original) if original else {"updates": []}
+    dirty = prune_old_images(history, cache)
+    if entries:
+        catalog_text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
+        if CATALOG.read_text(encoding="utf-8") != catalog_text:
+            CATALOG.write_text(catalog_text, encoding="utf-8")
+        for entry in entries:
+            stamp_images(entry, cache)
+        history["updates"].insert(0, {"date": catalog["generated_at"], "entries": entries})
+        record_product_updates(entries, catalog["generated_at"])
+    if entries or not original or dirty:
         REPORT.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        publish_web()
-        print("No catalogue changes; update report unchanged")
-        return
-    catalog_text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
-    if CATALOG.read_text(encoding="utf-8") != catalog_text:
-        CATALOG.write_text(catalog_text, encoding="utf-8")
-    history = json.loads(REPORT.read_text(encoding="utf-8")) if REPORT.exists() else {"updates": []}
-    prune_old_images(history)
-    for entry in entries:
-        stamp_images(entry)
-    history["updates"].insert(0, {"date": catalog["generated_at"], "entries": entries})
-    record_product_updates(entries, catalog["generated_at"])
-    REPORT.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    publish_web()
+    shards.publish(catalog=manual_products.merge(catalog, manual), history=history)
     print(f"Published update report: {len(entries)} products")
 
 

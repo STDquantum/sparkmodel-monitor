@@ -9,6 +9,8 @@ from pathlib import Path
 
 from paths import DOCS, CATALOG_FILE
 FILE = DOCS / 'manual-products.js'
+CACHE = DOCS.parent / 'tmp' / 'image-hashes.json'
+
 
 def read_data():
     if not FILE.exists():
@@ -18,30 +20,66 @@ def read_data():
         raise ValueError('Invalid manual-products.js')
     return json.loads(match.group(1))
 
-def image_hash(src):
+
+def image_hash(src, root=None):
     path = (DOCS / src).resolve()
-    if not path.is_relative_to(DOCS.resolve()) or not path.is_file():
+    if not path.is_relative_to(root or DOCS.resolve()) or not path.is_file():
         return ''
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def sync_hashes(catalog=None, data=None):
+
+def sync_hashes(catalog=None, data=None, *, changed=None, force=False):
     catalog = catalog or json.loads(CATALOG_FILE.read_text(encoding='utf-8'))
     data = data if data is not None else read_data()
     sources = {src for p in catalog['products'] for src in p.get('images', [])}
     sources.update(src for entry in data['entries'].values() for src in entry.get('images', []))
-    data['imageHashes'] = {src: image_hash(src) for src in sorted(sources)}
-    temp = FILE.with_suffix('.js.tmp')
-    temp.write_text('window.MANUAL_PRODUCT_DATA=' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
-    temp.replace(FILE)
+    hashes = data.get('imageHashes', {})
+    try:
+        cached = json.loads(CACHE.read_text(encoding='utf-8')) if not force else {}
+    except (OSError, ValueError):
+        cached = {}
+    if not isinstance(cached, dict):
+        cached = {}
+    root = DOCS.resolve()
+    stamps = {}
+    updated = {}
+    for src in sorted(sources):
+        if changed is not None and src not in changed and src in hashes and not force:
+            updated[src] = hashes[src]
+            if src in cached:
+                stamps[src] = cached[src]
+            continue
+        try:
+            info = (DOCS / src).stat()
+        except FileNotFoundError:
+            updated[src] = ''
+            continue
+        stamp = [info.st_size, info.st_mtime_ns, info.st_ino, info.st_ctime_ns]
+        digest = hashes.get(src)
+        if not digest or cached.get(src) != stamp + [digest]:
+            digest = image_hash(src, root)
+        updated[src] = digest
+        stamps[src] = stamp + [digest]
+    if updated != hashes or changed is not None or not FILE.exists():
+        data['imageHashes'] = updated
+        temp = FILE.with_suffix('.js.tmp')
+        temp.write_text('window.MANUAL_PRODUCT_DATA=' + json.dumps(data, ensure_ascii=False, indent=2) + ';\n', encoding='utf-8')
+        temp.replace(FILE)
+    if stamps != cached or force:
+        CACHE.parent.mkdir(exist_ok=True)
+        temp = CACHE.with_suffix('.' + uuid.uuid4().hex + '.tmp')
+        temp.write_text(json.dumps(stamps, ensure_ascii=False), encoding='utf-8')
+        temp.replace(CACHE)
     return data
 
+
 def merge(catalog, data):
-    result = copy.deepcopy(catalog)
+    result = dict(catalog)
     products = {str(p['id']): p for p in result['products']}
     for product_id, entry in data['entries'].items():
         if product_id not in products:
             products[product_id] = {'id': product_id, 'images': [], 'properties': {}}
-        product = products[product_id]
+        product = products[product_id] = dict(products[product_id])
         product.update(entry['fields'])
         product['properties'] = {**product.get('properties', {}), **entry['properties']}
         for key in entry.get('hiddenProperties', []):
@@ -136,7 +174,9 @@ def save_product(payload):
         entry['hiddenHashes'] = [h for h in entry['hiddenHashes'] if h != digest]
         if src not in entry['images']: entry['images'].append(src)
     data['entries'][product_id] = entry
-    data = sync_hashes(catalog, data)
+    changed = set(current['images']) | set(entry['images'])
+    data = sync_hashes(catalog, data, changed=changed)
     import shards
-    shards.publish()
-    return {'id': product_id, 'catalog': merge(catalog, data)}
+    merged = merge(catalog, data)
+    shards.publish(catalog=merged)
+    return {'id': product_id, 'catalog': merged}

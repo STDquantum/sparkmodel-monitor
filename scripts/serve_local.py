@@ -94,12 +94,13 @@ class Handler(SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', type=int, default=410)
+    parser.add_argument('--rehash', action='store_true', help='Recompute all image hashes')
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--page', choices=['both', 'index.html', 'annotate.html', 'product-editor.html'], default='both')
     args = parser.parse_args()
     with LOCK:
         read_times()
-        manual_products.sync_hashes()
+        manual_products.sync_hashes(force=args.rehash)
     server = ThreadingHTTPServer(('127.0.0.1', args.port), Handler)
     pages = ['annotate.html', 'product-editor.html'] if args.page == 'both' else [args.page]
     for page in pages:

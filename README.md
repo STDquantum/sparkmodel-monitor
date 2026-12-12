@@ -121,16 +121,18 @@ Carmodel 使用 Encyclopedia（`enc=1`）检索，覆盖符合年份、品牌和
 ```powershell
 $env:DINGTALK_WEBHOOK = '钉钉机器人的完整 HTTPS Webhook 地址'
 $env:DINGTALK_KEYWORD = '成绩'
-python scripts/monitor.py
-python scripts/catalog.py
-python scripts/updates.py
+python scripts/run_monitor.py
 ```
 
-三个脚本按代码块顺序执行，执行条件为各步骤成功。
+GitHub Actions 和上述入口依次执行检索、通知、目录更新与差异发布。快照无变化时跳过构建。通知与目录共用本轮已获取的商品详情，最后统一发布一次分片。下列脚本也可单独执行。
+
+BBR 每轮检索列表并保留未出现在本轮列表中的历史商品。仅新增商品或封面链接、销售状态、名称、商品链接、货号、比例、年份、车型变化时抓取相应商品的详情和全部图片。列表字段不变时不检查图库，原链接换图或仅增加副图不会触发更新。
+
+本地图片校验缓存保存在 `tmp/image-hashes.json`，首次运行会建立缓存。手动保存时仅校验相关图片。如需强制重算全部哈希，用 `python scripts/serve_local.py --rehash` 启动服务。
 
 | 脚本 | 职责 | 输出 |
 | --- | --- | --- |
-| `scripts/monitor.py` | 检索来源商品，比较列表、封面、Availability 和适用商品的 Shop 图库，发送钉钉通知 | `data/state.json` |
+| `scripts/monitor.py` | 检索来源商品，比较封面链接、Availability 及 BBR 的其他列表字段，发送钉钉通知 | `data/state.json` |
 | `scripts/catalog.py` | 读取快照，采集详情与图片，生成商品目录并整理图片引用 | `data/catalog.json`、`docs/data/`、`docs/images/` |
 | `scripts/updates.py` | 比较目录与 Git 基线，生成商品字段及图片的差异记录 | `data/updates.json`、`docs/data/`、`docs/toc.js` |
 
@@ -186,7 +188,7 @@ Spark 与 Sparkmodelshop 按货号去重，Spark 官网条目具有优先级。S
 
 `Monitor Spark Models` 工作流支持定时触发与手动 **Run workflow**，调度间隔为 10 分钟，单次任务上限为 30 分钟，同组任务采用排队方式。
 
-云端采集来源为 Spark、Looksmart 和 Minichamps，Carmodel 数据取自仓库。`data/state.json` 出现差异时，工作流生成商品目录与差异记录，并使用 `contents: write` 权限提交、推送 `data/` 和 `docs/` 中的变动。
+云端采集来源为 Spark、Sparkmodelshop、Looksmart、Minichamps 和 BBR，Carmodel 数据取自仓库。`data/state.json` 出现差异时，工作流生成商品目录与差异记录，并使用 `contents: write` 权限提交、推送 `data/` 和 `docs/` 中的变动。
 
 ### 静态站点配置
 
