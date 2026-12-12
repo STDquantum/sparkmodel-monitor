@@ -1,6 +1,78 @@
 {
   "updates": [
     {
+      "date": "2026-12-12T01:55:53.549814+00:00",
+      "entries": [
+        {
+          "type": "added",
+          "id": "bbr-bbrmin43222",
+          "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Pole position Chinese GP 2026",
+          "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43222_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-pole-position-chinese-gp-2026.aspx",
+          "product_number": "BBRMIN43222",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/bbr-bbrmin43222-1.jpg",
+              "images/bbr-bbrmin43222-2.jpg",
+              "images/bbr-bbrmin43222-3.jpg",
+              "images/bbr-bbrmin43222-4.jpg",
+              "images/bbr-bbrmin43222-5.jpg",
+              "images/bbr-bbrmin43222-6.jpg",
+              "images/bbr-bbrmin43222-7.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/bbr-bbrmin43222-1.jpg": "7b87b1162223c5484417a6059ca892d8080e02a71a8a3d98a92f7f1e3a837714",
+              "images/bbr-bbrmin43222-2.jpg": "722ee3a5a85bb33e3434cd48184f53e549870a92b596f896bae4e1346dedb4b3",
+              "images/bbr-bbrmin43222-3.jpg": "4074d15e112f96e6071c711dad65e409596d3de3bcf4be0dba9308503a4ef503",
+              "images/bbr-bbrmin43222-4.jpg": "1c4fa26402fd604690da6f1fbdace87ee09cb0a9dbb59329636130afc48df8e5",
+              "images/bbr-bbrmin43222-5.jpg": "1c3b460e8ebacd1e5c36d08a5ae8b24c13f37ce3730b4557b9c28a7c1ceff3e0",
+              "images/bbr-bbrmin43222-6.jpg": "c4669c029f71a61e21166816a66c74831f64124a68c55b389081f60fd51dd091",
+              "images/bbr-bbrmin43222-7.jpg": "4c0fc5850ff18ccf94b6e67f3c13304bc081b118793a6de07397817fdd1ccc51"
+            }
+          },
+          "image_counts": {
+            "added": 7,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660066",
+          "name": "TGR HAAS F1 TEAM VF-26 - OLIVER BEARMAN - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/TGR-HAAS-F1-TEAM-VF-26-OLIVER-BEARMAN-JAPANESE-GP-2026/417260387",
+          "product_number": "417260387",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "available for preorder",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-11T08:36:45.123357+00:00",
       "entries": [
         {
