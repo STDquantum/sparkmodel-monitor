@@ -56,7 +56,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-12T01:55:43.111283+00:00",
+  "updated_at": "2026-12-13T06:40:00.762158+00:00",
   "total": 1067,
   "items": {
     "bbr-bbr1229c16": {
@@ -7055,7 +7055,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     "minichamps-minichamps-1660026": {
       "name": "ORACLE RED BULL RACING RB22 - MAX VERSTAPPEN - AUSTRALIAN GP 2026",
@@ -12430,11 +12430,9 @@
     }
   },
   "changes": {
-    "added": [
-      "bbr-bbrmin43222"
-    ],
+    "added": [],
     "changed": [
-      "minichamps-minichamps-1660066"
+      "minichamps-minichamps-1660025"
     ],
     "removed": []
   }
