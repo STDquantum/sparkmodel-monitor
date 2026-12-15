@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T03:00:03.398165+00:00",
+  "generated_at": "2026-12-15T07:38:32.535337+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -12477,99 +12477,119 @@
     },
     {
       "id": "looksmart-21488",
-      "name": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place – Scale 1:18",
-      "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place-scale-118/",
+      "name": "Ferrari SF-26 United States GP 2026 - Charles Leclerc 2nd Place",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place/ls18f1094-de",
       "images": [
-        "images/looksmart-LS18F1094-1.jpg"
+        "images/shop-ferrari-LS18F1094-1.webp"
       ],
       "properties": {
-        "Manufacturer": "Ferrari",
-        "Model": "SF-26",
-        "Scale": "1/18",
         "Year": "2026",
+        "Scale": "1/18",
+        "Material": "Resin",
+        "Manufacturer": "Looksmart",
         "Product number": "LS18F1094",
-        "Color": "Race livery"
+        "Model": "SF-26"
       },
-      "description": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place Product Code: LS18F1094 Color: Race livery Avaliability: Future production PREORDER NOW",
+      "description": "GTIN/EAN: 9580006152466",
       "brand": "Looksmart",
-      "price": "",
-      "currency": "",
-      "gtin": "",
-      "weight": "",
+      "price": "270",
+      "currency": "EUR",
+      "gtin": "9580006152466",
+      "weight": "2 kg",
       "length": "",
-      "availability": "Future production PREORDER NOW"
+      "availability": "Pre-order",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1095-500x333.jpg",
+        "images": []
+      }
     },
     {
       "id": "looksmart-21490",
-      "name": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place – Scale 1:43",
-      "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-143-copy/",
+      "name": "Ferrari SF-26 United States GP 2026 - Charles Leclerc 2nd Place",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place/lsf1095-de",
       "images": [
-        "images/looksmart-LSF1095-1.jpg"
+        "images/shop-ferrari-LSF1095-1.webp"
       ],
       "properties": {
-        "Manufacturer": "Ferrari",
-        "Model": "SF-26",
-        "Scale": "1/43",
         "Year": "2026",
+        "Scale": "1/43",
+        "Material": "Resin",
+        "Manufacturer": "Looksmart",
         "Product number": "LSF1095",
-        "Color": "Race livery"
+        "Model": "SF-26"
       },
-      "description": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place Product Code: LSF1095 Color: Race livery Avaliability: Future production PREORDER NOW",
+      "description": "GTIN/EAN: 9580006145710",
       "brand": "Looksmart",
-      "price": "",
-      "currency": "",
-      "gtin": "",
-      "weight": "",
+      "price": "115",
+      "currency": "EUR",
+      "gtin": "9580006145710",
+      "weight": "0.18 kg",
       "length": "",
-      "availability": "Future production PREORDER NOW"
+      "availability": "Pre-order",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-143-copy/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1095-500x333.jpg",
+        "images": []
+      }
     },
     {
       "id": "looksmart-21491",
-      "name": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton – Scale 1:18",
-      "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-118/",
+      "name": "Ferrari SF-26 United States GP 2026 - Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-lewis-hamilton/ls18f1095-de",
       "images": [
-        "images/looksmart-LS18F1095-1.jpg"
+        "images/shop-ferrari-LS18F1095-1.webp"
       ],
       "properties": {
-        "Manufacturer": "Ferrari",
-        "Model": "SF-26",
-        "Scale": "1/18",
         "Year": "2026",
+        "Scale": "1/18",
+        "Material": "Resin",
+        "Manufacturer": "Looksmart",
         "Product number": "LS18F1095",
-        "Color": "Race livery"
+        "Model": "SF-26"
       },
-      "description": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton Product Code: LS18F1095 Color: Race livery Avaliability: Future production PREORDER NOW",
+      "description": "GTIN/EAN: 9580006152473",
       "brand": "Looksmart",
-      "price": "",
-      "currency": "",
-      "gtin": "",
-      "weight": "",
+      "price": "270",
+      "currency": "EUR",
+      "gtin": "9580006152473",
+      "weight": "2 kg",
       "length": "",
-      "availability": "Future production PREORDER NOW"
+      "availability": "Pre-order",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1096-500x333.jpg",
+        "images": []
+      }
     },
     {
       "id": "looksmart-21493",
-      "name": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton – Scale 1:43",
-      "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-143/",
+      "name": "Ferrari SF-26 United States GP 2026 - Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-lewis-hamilton/lsf1096-de",
       "images": [
-        "images/looksmart-LSF1096-1.jpg"
+        "images/shop-ferrari-LSF1096-1.webp"
       ],
       "properties": {
-        "Manufacturer": "Ferrari",
-        "Model": "SF-26",
-        "Scale": "1/43",
         "Year": "2026",
+        "Scale": "1/43",
+        "Material": "Resin",
+        "Manufacturer": "Looksmart",
         "Product number": "LSF1096",
-        "Color": "Race livery"
+        "Model": "SF-26"
       },
-      "description": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton Product Code: LSF1096 Color: Race livery Avaliability: Future production PREORDER NOW",
+      "description": "GTIN/EAN: 9580006145727",
       "brand": "Looksmart",
-      "price": "",
-      "currency": "",
-      "gtin": "",
-      "weight": "",
+      "price": "115",
+      "currency": "EUR",
+      "gtin": "9580006145727",
+      "weight": "0.18 kg",
       "length": "",
-      "availability": "Future production PREORDER NOW"
+      "availability": "Pre-order",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1096-500x333.jpg",
+        "images": []
+      }
     },
     {
       "id": "minichamps-019a89193bb272329a64a830fd7f80a5",
@@ -15776,7 +15796,7 @@
         "Product number": "537253704",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "sold out",
+        "Availability": "available for preorder",
         "Brand": "MCLAREN",
         "Driver": "NORRIS, LANDO",
         "Material": "RESIN"
@@ -15788,7 +15808,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Sold out"
+      "availability": "available for preorder"
     },
     {
       "id": "minichamps-019ef970c11172a1812db97dfc4ddb12",
@@ -19162,7 +19182,7 @@
         "Product number": "417260312",
         "Scale": "1/43",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "in stock",
+        "Availability": "sold out",
         "Brand": "MERCEDES-BENZ",
         "Driver": "ANTONELLI, KIMI",
         "Material": "RESIN",
@@ -19176,7 +19196,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-minichamps-1660025",
@@ -24330,7 +24350,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1004",
@@ -24604,7 +24624,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1014",
@@ -24772,7 +24792,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1113",
@@ -24807,7 +24827,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1114",
@@ -24865,7 +24885,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1117",
@@ -25037,7 +25057,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1252",
@@ -25074,7 +25094,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1253",
@@ -25111,7 +25131,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-18S1255",
@@ -30643,16 +30663,17 @@
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nBritish GP 2025\nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/fb9443d4-2fc5-40d3-b018-18029c203e4b",
       "images": [
-        "images/spark-S9599-1.webp",
-        "images/spark-S9599-2.webp",
         "images/spark-S9599-3.webp",
-        "images/spark-S9599-4.webp",
         "images/spark-S9599-5.webp",
         "images/spark-S9599-6.webp",
+        "images/spark-S9599-1.webp",
+        "images/spark-S9599-2.webp",
+        "images/spark-S9599-4.webp",
         "images/spark-S9599-7.webp",
         "images/spark-S9599-8.webp",
         "images/spark-S9599-9.webp",
-        "images/spark-S9599-10.webp"
+        "images/spark-S9599-10.webp",
+        "images/spark-S9599-11.webp"
       ],
       "properties": {
         "Manufacturer": "Racing Bulls",
@@ -33287,12 +33308,12 @@
       "name": "Haas VF-25 No.31 MoneyGram Haas F1 Team\nJapanese GP 2025\nEsteban Ocon",
       "url": "https://www.sparkmodel.com/products/ee16270a-6806-4198-9535-edfc54830a1f",
       "images": [
-        "images/spark-Y439-1.webp",
-        "images/spark-Y439-2.webp",
         "images/spark-Y439-3.webp",
-        "images/spark-Y439-4.webp",
         "images/spark-Y439-5.webp",
         "images/spark-Y439-6.webp",
+        "images/spark-Y439-1.webp",
+        "images/spark-Y439-2.webp",
+        "images/spark-Y439-4.webp",
         "images/spark-Y439-7.webp",
         "images/spark-Y439-8.webp",
         "images/spark-Y439-9.webp",
