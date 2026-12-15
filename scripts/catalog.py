@@ -95,6 +95,7 @@ class LooksmartDetailParser(HTMLParser):
         self.capture = None
         self.capture_depth = None
         self.gallery_depth = None
+        self.gallery_link = False
         self.text = []
         self.fields = {}
         self.images = []
@@ -118,9 +119,10 @@ class LooksmartDetailParser(HTMLParser):
             self.text = []
         elif tag == "a" and self.gallery_depth is not None:
             href = attributes.get("href", "")
-            if self.div_depth and "/wp-content/uploads/" in href and href not in self.images:
+            self.gallery_link = "/wp-content/uploads/" in href
+            if self.gallery_link and href not in self.images:
                 self.images.append(href)
-        elif tag == "img" and self.gallery_depth is not None:
+        elif tag == "img" and self.gallery_depth is not None and not self.gallery_link:
             url = attributes.get("data-large_image") or attributes.get("data-src") or attributes.get("src")
             if url and url not in self.images:
                 self.images.append(url)
@@ -132,6 +134,8 @@ class LooksmartDetailParser(HTMLParser):
             self.text.append(data)
 
     def handle_endtag(self, tag):
+        if tag == "a":
+            self.gallery_link = False
         if tag == "h1" and self.capture == "name":
             self.fields["name"] = " ".join("".join(self.text).split())
             self.capture = None
@@ -378,6 +382,13 @@ def build_bbr_product(product_id, listing):
 
 
 
+def ferrari_image_id(listing, source):
+    sku = listing["product_number"].strip().upper()
+    if not re.fullmatch(r"[A-Z0-9_-]+", sku):
+        raise ValueError(f"Invalid Ferrari product code: {sku}")
+    return f"{source}-{sku}"
+
+
 def build_product(product_id, listing, detail=None):
     source = listing.get("source", "sparkmodel")
     if source == "bbr":
@@ -447,7 +458,9 @@ def build_product(product_id, listing, detail=None):
         fields, images = parse_looksmart_detail(monitor.request(listing["url"]))
         if not images and listing.get("image_url"):
             images = [listing["image_url"]]
-        local_images = download_unique_images(images, product_id)
+        if fields.get("sku") and fields["sku"].strip().upper() != listing["product_number"]:
+            raise ValueError("Looksmart product number mismatch")
+        local_images = download_unique_images(images, ferrari_image_id(listing, "looksmart"))
         name = fields.get("name") or listing["name"]
         scale_match = re.search(r"\b1[:/]\s*(5|8|12|18|43|64)\b", name, re.I)
         scale = listing.get("scale") or (f"1/{scale_match.group(1)}" if scale_match else "")
@@ -483,14 +496,17 @@ def build_product(product_id, listing, detail=None):
         if properties["Product number"].strip().upper() != listing["product_number"].strip().upper():
             raise RuntimeError("Sparkmodelshop listing/detail product number mismatch")
         properties = {"Year": listing.get("year", "2025"), "Scale": listing.get("scale", ""), **properties}
-        model = re.search(r"\b(?:RB21|VCARB\s*02|SF-26)\b", fields.get("name") or listing["name"], re.I)
+        model = re.search(r"\b(?:RB21|VCARB\s*02|SF-2[56])\b", fields.get("name") or listing["name"], re.I)
         if model:
             properties.setdefault("Model", model.group(0))
     else:
         fields, properties, images = parse_detail(monitor.request(listing["url"]))
     if not images and listing.get("image_url"):
         images = [listing["image_url"]]
-    local_images = download_unique_images(images, product_id)
+    image_id = product_id
+    if source == "sparkmodelshop" and listing.get("manufacturer", "").lower() == "looksmart":
+        image_id = ferrari_image_id(listing, "shop-ferrari")
+    local_images = download_unique_images(images, image_id)
     name = fields.get("name") or listing["name"]
     if title_year := year_from_title(name):
         properties["Year"] = title_year
@@ -511,6 +527,46 @@ def build_product(product_id, listing, detail=None):
     }
 
 
+def refresh_product(pid, listing, detail, previous):
+    product = build_product(pid, listing, detail)
+    ls = listing.get("looksmart")
+    if not ls:
+        return product
+
+    cover = ls.get("image_url", "")
+    cached = previous.get("looksmart", {})
+    if cached.get("image_url") == cover and cached.get("url") == ls["url"]:
+        extra = cached["images"]
+    else:
+        fields, urls = parse_looksmart_detail(monitor.request(ls["url"]))
+        if fields.get("sku", "").strip().upper() != listing["product_number"]:
+            raise ValueError("Looksmart product number mismatch")
+        if not urls:
+            raise ValueError("Looksmart gallery missing")
+        # Stage the complete gallery before replacing any previously published file.
+        image_id = ferrari_image_id(listing, "looksmart")
+        staged = download_unique_images(urls, image_id + "-pending") if len(urls) > 1 else []
+        extra = []
+        for path in staged:
+            if len(staged) < 2:
+                (DOCS / path).unlink()
+                continue
+            final = path.replace("-pending-", "-")
+            (DOCS / path).replace(DOCS / final)
+            extra.append(final)
+
+    def digest(path):
+        return hashlib.sha256((DOCS / path).read_bytes()).digest()
+
+    primary = {digest(path) for path in product["images"]}
+    keep = [path for path in extra if digest(path) not in primary]
+    for path in set(extra) - set(keep):
+        (DOCS / path).unlink(missing_ok=True)
+    product["looksmart"] = {"url": ls["url"], "image_url": cover, "images": keep}
+    product["images"].extend(keep)
+    return product
+
+
 def build_catalog(source=None, *, publish=True, prefetched=None):
     prefetched = prefetched or {}
     DOCS.mkdir(exist_ok=True)
@@ -528,7 +584,7 @@ def build_catalog(source=None, *, publish=True, prefetched=None):
         product_ids = [pid for pid in product_ids if items[pid].get('source') == source]
     failed = False
     with ThreadPoolExecutor(max_workers=int(os.getenv("CATALOG_WORKERS", "6"))) as executor:
-        futures = {executor.submit(build_product, product_id, items[product_id], prefetched.get(product_id)): product_id for product_id in product_ids}
+        futures = {executor.submit(refresh_product, product_id, items[product_id], prefetched.get(product_id), products.get(product_id, {})): product_id for product_id in product_ids}
         for number, future in enumerate(as_completed(futures), start=1):
             product_id = futures[future]
             try:

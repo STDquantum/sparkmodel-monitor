@@ -164,14 +164,14 @@ python scripts/updates.py --base <提交或分支>
 | 来源 | 2025 赛季车型 | 2026 赛季车型 |
 | --- | --- | --- |
 | Spark | C45、A525、FW47、MCL39、W16、RB21、VF-25、VCARB 02、AMR25 | VF26、MAC26、FW48、AMR26、A526、W17、R26、MCL40、VCARB03、RB22 |
-| Sparkmodelshop | VCARB 02、RB21 | SF-26（Looksmart 商品） |
-| Looksmart | SF-25 | — |
+| Sparkmodelshop | VCARB 02、RB21、SF-25（Looksmart 商品） | SF-26（Looksmart 商品） |
+| Looksmart | SF-25 | SF-26 |
 | Minichamps | 2025 Formula 1 分类 | W17、VF-26、AMR26、VCARB 03、MAC-26、A526、Audi R26、RB22、FW48、MCL40、SF-26 |
 | Carmodel（Burago） | AMR25、A525、RB21、SF-25、MCL39、W16 | AMR26、A526、SF-26、RB22、MCL40、W17、VCARB-03、VF-26、FW48、MAC-26、R26 |
 
 Spark 与 Sparkmodelshop 按货号去重，Spark 官网条目具有优先级。Shop 补充范围为符合配置条件的 2025 Spark 商品。Spark 的 2026 商品按标题年份与比例规则筛选。
 
-2026 SF-26 Looksmart 商品直接从 Sparkmodelshop 采集商品信息和图片，排除 1/5 比例。
+SF-25 和 SF-26 的 Looksmart 商品按货号合并，沿用已有商品 ID。两站都有时，商品信息和首图以 Sparkmodelshop 为准。首次匹配或 Looksmart 封面、商品链接变化时，检查 Looksmart 详情图库。仅有一张图时跳过，多张时按原顺序追加到 Sparkmodelshop 图片之后，跳过内容相同的图片。只有一家收录时，保留该站的图片，包括单张占位图。
 
 ## GitHub Actions 与 Pages
 

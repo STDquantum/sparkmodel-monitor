@@ -1,6 +1,1656 @@
 {
   "updates": [
     {
+      "date": "2026-12-15T03:00:03.398165+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "looksmart-19955",
+          "name": "Ferrari SF-25 Monaco GP 2025 - Charles Leclerc - 2nd Place",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place/ls18f1075-de",
+          "product_number": "LS18F1075",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Monaco GP 2025 – Charles Leclerc – 2nd Place 1:18",
+              "after": "Ferrari SF-25 Monaco GP 2025 - Charles Leclerc - 2nd Place"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "270"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place-118/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place/ls18f1075-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1075-DS1-8-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/43/ac/b8/1791275254/b1fdd4917e7b4aaa974cf0864dd55821.webp?ts=1792037296"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1075-1.webp",
+              "images/shop-ferrari-LS18F1075-2.webp",
+              "images/shop-ferrari-LS18F1075-3.webp",
+              "images/shop-ferrari-LS18F1075-4.webp",
+              "images/shop-ferrari-LS18F1075-5.webp",
+              "images/shop-ferrari-LS18F1075-6.webp",
+              "images/shop-ferrari-LS18F1075-7.webp",
+              "images/shop-ferrari-LS18F1075-8.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 9
+              },
+              {
+                "from": 2,
+                "to": 10
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1075-1.webp": "c7a51c9787dac2e2d8d5a745ac6f40ca8892dfef18e7b63d946fe8737f9e31c1",
+              "images/shop-ferrari-LS18F1075-2.webp": "2211b8379e64415793844b5448e3db4e5f33ccd90f9c41bea8ac41bebae65fe9",
+              "images/shop-ferrari-LS18F1075-3.webp": "e2969f7616f29e65425ce0f5f7406fe61af187da6168d177e6762c2bc71c4e2c",
+              "images/shop-ferrari-LS18F1075-4.webp": "8f695e8d1f2fa476507e9056d6503f35d7d8a33de2cd7dad149bc928076aa823",
+              "images/shop-ferrari-LS18F1075-5.webp": "0e2d13955d47c8f3c88eaf82c5c6cf5b9d5d9d79423e1f76a8299319890d3856",
+              "images/shop-ferrari-LS18F1075-6.webp": "a2e116835da003dc4940bfff21ca934ed935f05ed348e260d147025154696acc",
+              "images/shop-ferrari-LS18F1075-7.webp": "08ecb0d4e36428ed970f36180614889e583b01d82478a8e7ddb621f83a870c66",
+              "images/shop-ferrari-LS18F1075-8.webp": "0791b14230f6e16e117536e92546a1a64f891d657689201686466ba38ab277f7"
+            }
+          },
+          "image_counts": {
+            "added": 8,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-19958",
+          "name": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/ls18f1076-de",
+          "product_number": "LS18F1076",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Miami GP 2025 – Charles Leclerc 1:18",
+              "after": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "270"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-charles-leclerc-118/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/ls18f1076-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1076-DS1-6-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e9/18/93/1790585456/0b1daa82ca2144e7b6371c540c12d519.webp?ts=1794375350"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1076-1.webp",
+              "images/shop-ferrari-LS18F1076-2.webp",
+              "images/shop-ferrari-LS18F1076-3.webp",
+              "images/shop-ferrari-LS18F1076-4.webp",
+              "images/shop-ferrari-LS18F1076-5.webp",
+              "images/shop-ferrari-LS18F1076-6.webp",
+              "images/shop-ferrari-LS18F1076-7.webp",
+              "images/shop-ferrari-LS18F1076-8.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 9
+              },
+              {
+                "from": 2,
+                "to": 10
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1076-1.webp": "7a090352c2e06fce095c96cecbea8875ef53f05a2def968420dfa9402a1520a1",
+              "images/shop-ferrari-LS18F1076-2.webp": "381dedbb089456a587794d113ef5d3c0ce6a77464977c552b0ee06f7b4483bfd",
+              "images/shop-ferrari-LS18F1076-3.webp": "f0919c73164efe69437d06e554b5f2b2d574fa1918acbc6c16a643ca6103be73",
+              "images/shop-ferrari-LS18F1076-4.webp": "a7be4bae094a6a93fbec779f482a4a2c8f105a64dbb5243a09326ade933c14b9",
+              "images/shop-ferrari-LS18F1076-5.webp": "8b49fd07154b15eb411dbacd16b7170116940fdab9a4943952e197094b639c79",
+              "images/shop-ferrari-LS18F1076-6.webp": "fb2d8c61756b32b3e6dfde3c3eac21e3d22f13b62b626832038166460ad10392",
+              "images/shop-ferrari-LS18F1076-7.webp": "734bad871fc49ff0a7ef450f9c9983f7027aebb4f36838f7e0fa63fd88611b44",
+              "images/shop-ferrari-LS18F1076-8.webp": "7b7fe9d7ad51be6fd928cc8fbcb14a65bc12fb5119479547dfb515f315eb3460"
+            }
+          },
+          "image_counts": {
+            "added": 8,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-19960",
+          "name": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/lsf1076-de",
+          "product_number": "LSF1076",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Miami GP 2025 – Charles Leclerc 1:43",
+              "after": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Pre-order"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "115"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-charles-leclerc-143/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/lsf1076-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/05/LSF1076-DS1-9-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/75/de/9f/1791364397/906e6725975248e5b2aeae9184c999ee.webp?ts=1792037211"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1076-1.webp",
+              "images/shop-ferrari-LSF1076-2.webp",
+              "images/shop-ferrari-LSF1076-3.webp",
+              "images/shop-ferrari-LSF1076-4.webp",
+              "images/shop-ferrari-LSF1076-5.webp",
+              "images/shop-ferrari-LSF1076-6.webp",
+              "images/shop-ferrari-LSF1076-7.webp",
+              "images/shop-ferrari-LSF1076-8.webp",
+              "images/shop-ferrari-LSF1076-9.webp",
+              "images/shop-ferrari-LSF1076-10.webp",
+              "images/shop-ferrari-LSF1076-11.webp",
+              "images/shop-ferrari-LSF1076-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1076-1.webp": "89304aa289db9c24aad56c7bd82d5696efabed2584735880c41f21c63af982d4",
+              "images/shop-ferrari-LSF1076-2.webp": "c1b951b4525b2e3fa5792f571db4ed7317c75c933ab2b89ce1ce18557c489727",
+              "images/shop-ferrari-LSF1076-3.webp": "64dc1ba21904059901cb634347df849ace86a7c23c982dbef21de13fb3fb8ea5",
+              "images/shop-ferrari-LSF1076-4.webp": "1ef34e03317dae89f3c536e2d21ec761d4b591c40fa0b8c74d39abfa59f80789",
+              "images/shop-ferrari-LSF1076-5.webp": "f234c28a411b2503d1879e10ef32d1cac835717075b1351b4b9581ef0dd1df05",
+              "images/shop-ferrari-LSF1076-6.webp": "9abc57b12293268126da136c0f28d61049deef1e2438c4cdbd25dfa7647ab3de",
+              "images/shop-ferrari-LSF1076-7.webp": "4a616609ae79f258f4d0efa392907a5f1f6f9d29fee0318911a702490a0cf271",
+              "images/shop-ferrari-LSF1076-8.webp": "f74ed12eee13410b37e381145937ab729d4bc27d3f486aaaccb3722d84e35f49",
+              "images/shop-ferrari-LSF1076-9.webp": "bcf81abcac144c458ba59a55e3fe61731a9039bbde9742d820c9e3b325793df9",
+              "images/shop-ferrari-LSF1076-10.webp": "4d733c3f06a4f5ada23e06df63b31f87a77b535fa69a948b44a9f640647bba53",
+              "images/shop-ferrari-LSF1076-11.webp": "577940c993fe39664faa25467fcc455aab4d60e85e88602927344dba9703ad22",
+              "images/shop-ferrari-LSF1076-12.webp": "bf2f3c7870f58b7e970aadf1b911e2f44fb4fcd777d0a84348827cb85cb61eb0"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-19961",
+          "name": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/ls18f1077-de",
+          "product_number": "LS18F1077",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Miami GP 2025 – Lewis Hamilton 1:18",
+              "after": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "270"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-lewis-hamilton-118/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/ls18f1077-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1077-DS1-13-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/76/8d/fd/1790585133/14ffb1a4c2394e5d8b469fcbac1e08c4.webp?ts=1794375420"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1077-1.webp",
+              "images/shop-ferrari-LS18F1077-2.webp",
+              "images/shop-ferrari-LS18F1077-3.webp",
+              "images/shop-ferrari-LS18F1077-4.webp",
+              "images/shop-ferrari-LS18F1077-5.webp",
+              "images/shop-ferrari-LS18F1077-6.webp",
+              "images/shop-ferrari-LS18F1077-7.webp",
+              "images/shop-ferrari-LS18F1077-8.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 9
+              },
+              {
+                "from": 2,
+                "to": 10
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1077-1.webp": "9ac88b24ebda273771bb91d0fb75686bfb5f5b8831708f03418a4d1f633ddbc7",
+              "images/shop-ferrari-LS18F1077-2.webp": "d01e1fa6c80a273ca9e2532da9799cb46323ca627298ff55753c6ce0c25a9dc3",
+              "images/shop-ferrari-LS18F1077-3.webp": "389fb63b2deca6b5373745e2f4cf94ab0337fa7875e894018694afee495ccf95",
+              "images/shop-ferrari-LS18F1077-4.webp": "e48f3b76b2d12a48b422f30b2a0c972dbf7858a103d1abd3eccd1131cf6165de",
+              "images/shop-ferrari-LS18F1077-5.webp": "d318185420df766ea87b7c63f4dbae849a47e5c55566705a281e3218fc44e1fb",
+              "images/shop-ferrari-LS18F1077-6.webp": "38f8c7fb5c49a8e07e89a91524471d9a6c101d4a19edff98b46808c09526639c",
+              "images/shop-ferrari-LS18F1077-7.webp": "b4fd8361764bbbbc713b4b984ffea1000cad75bfcc11473e8e6bdef5ff1d3f28",
+              "images/shop-ferrari-LS18F1077-8.webp": "4d05b0c619aafb90b9bb7ea50069f4c2787b438b515fae8de9f5bf0659f081ef"
+            }
+          },
+          "image_counts": {
+            "added": 8,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-19963",
+          "name": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/lsf1077-de",
+          "product_number": "LSF1077",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Miami GP 2025 – Lewis Hamilton 1:43",
+              "after": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Pre-order"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "115"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-lewis-hamilton-143/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/lsf1077-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/05/LSF1077-DS1-8-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/94/1e/09/1791364428/1ebb6f5bc7ce475e826b1c3d2557884d.webp?ts=1792037209"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1077-1.webp",
+              "images/shop-ferrari-LSF1077-2.webp",
+              "images/shop-ferrari-LSF1077-3.webp",
+              "images/shop-ferrari-LSF1077-4.webp",
+              "images/shop-ferrari-LSF1077-5.webp",
+              "images/shop-ferrari-LSF1077-6.webp",
+              "images/shop-ferrari-LSF1077-7.webp",
+              "images/shop-ferrari-LSF1077-8.webp",
+              "images/shop-ferrari-LSF1077-9.webp",
+              "images/shop-ferrari-LSF1077-10.webp",
+              "images/shop-ferrari-LSF1077-11.webp",
+              "images/shop-ferrari-LSF1077-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1077-1.webp": "0abb73f75f74d354c5d9b0ea6609f1931bcb1cbb57b2e1103ad50123982c32ba",
+              "images/shop-ferrari-LSF1077-2.webp": "614ca9f8531d2a255d4b6d02246ce98554f535f604f14662e190bd545047e694",
+              "images/shop-ferrari-LSF1077-3.webp": "26b6ed78a79496b2d27f252b2748aed3966fed02ab95b2dc0ae00d5b0d1cf368",
+              "images/shop-ferrari-LSF1077-4.webp": "5161ce69dd05dbf2e5e9d2e3dd3f0961f07ce1bb2d85b741121ddfdd6f7f0b85",
+              "images/shop-ferrari-LSF1077-5.webp": "96d60c0b195a8db77af49c4d9faa40e17f578f18b6ccaa76cdccd36ce9988905",
+              "images/shop-ferrari-LSF1077-6.webp": "b5f45d5d7adbd5e3d482b22aa11a7862348d7ebb7e7e4bd47b62f2776d0e8026",
+              "images/shop-ferrari-LSF1077-7.webp": "4daacc2d1175a2213bf315bc13159a4b34af522d91dc8327ce10e8f98204de8a",
+              "images/shop-ferrari-LSF1077-8.webp": "e317f7facf51119e3ea2a25778329710f49c5dccc770889e013cf1bd962e23bc",
+              "images/shop-ferrari-LSF1077-9.webp": "967af790f132f5c928e61f458c128d98b6e66b5650a97a93ff5d4986f06117fb",
+              "images/shop-ferrari-LSF1077-10.webp": "21f0c73adef0c39655849a71222df8530e492b1b0e49d0f5952740ea92c7d557",
+              "images/shop-ferrari-LSF1077-11.webp": "1392248b4746fc9180ef39d97587e6f8ccb4bbba349ff3c5bf69b6655253b575",
+              "images/shop-ferrari-LSF1077-12.webp": "45eadce02b09e3c00cbb523a43b17b31888225c26ddbf31a2f62c7a9df729a75"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20242",
+          "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/ls64026-de",
+          "product_number": "LS64026",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:64",
+              "after": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc"
+            },
+            {
+              "field": "Availability",
+              "before": "Future production PREORDER NOW",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "35"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-164/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/ls64026-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Diecast"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS64026-9-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/51/52/90/1790585527/1414f1f023da44ed84bcea7804c76914.webp?ts=1796867660"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS64026-1.webp",
+              "images/shop-ferrari-LS64026-2.webp",
+              "images/shop-ferrari-LS64026-3.webp",
+              "images/shop-ferrari-LS64026-4.webp",
+              "images/shop-ferrari-LS64026-5.webp",
+              "images/shop-ferrari-LS64026-6.webp",
+              "images/shop-ferrari-LS64026-7.webp",
+              "images/shop-ferrari-LS64026-8.webp",
+              "images/shop-ferrari-LS64026-9.webp",
+              "images/shop-ferrari-LS64026-10.webp",
+              "images/shop-ferrari-LS64026-11.webp",
+              "images/shop-ferrari-LS64026-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS64026-1.webp": "aa733e0f3119b946995f00261ef24f6cdb63b1ef66e0919af2ea4bbb03628459",
+              "images/shop-ferrari-LS64026-2.webp": "9d8873061be7cc104cc7095df7db844665fb4157bc45700a3dbd5d84f0b2fbb7",
+              "images/shop-ferrari-LS64026-3.webp": "773a48b981541eb683850ae642d30f12f697db2bcc523f9e6974152bd8a83b0e",
+              "images/shop-ferrari-LS64026-4.webp": "1b5b0ce223bb4c2ba654fec01334fc15245a79412e1128a299442553b4b2bdc3",
+              "images/shop-ferrari-LS64026-5.webp": "97c865fdebb42486a3563543191ec88185f91c7d986cdf38d936c57b37a2a0e6",
+              "images/shop-ferrari-LS64026-6.webp": "58fbbcc0fe15e6bdb9df14f4ba5c47df5f4a02cc716cb66f27c01126a4bd5a38",
+              "images/shop-ferrari-LS64026-7.webp": "bbebdc36e75e7432dc0c219e670aa8a68b74681e63a7fa9341d3fbc090cc1711",
+              "images/shop-ferrari-LS64026-8.webp": "eb68485e84f070da009d081c2db1d79872a9839b007f902f86aacf7e802c8471",
+              "images/shop-ferrari-LS64026-9.webp": "971e98587b3defc17f2f81d224b32ce42d07973932ec4411aaf13c327ebf785a",
+              "images/shop-ferrari-LS64026-10.webp": "38fe7f2dfd8b628f269a68d5eca2cc74da29d6bae49a1630fb92dc299b943a98",
+              "images/shop-ferrari-LS64026-11.webp": "8a668e36092a3c58e34064a8084ac4588c7a500794569c6488d68a4e4e389403",
+              "images/shop-ferrari-LS64026-12.webp": "c7aa545ed59438e7c0893cdf48d40c91948bdfa02bdf6724afed37949a1abc1a"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20244",
+          "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/lsf1078-de",
+          "product_number": "LSF1078",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:43",
+              "after": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "115"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-143/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/lsf1078-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/09/LSF1078-DS2-7-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e6/87/88/1789715835/bf84063ce8ea4bf6ac5e9ec437469bd8.webp?ts=1795569876"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1078-1.webp",
+              "images/shop-ferrari-LSF1078-2.webp",
+              "images/shop-ferrari-LSF1078-3.webp",
+              "images/shop-ferrari-LSF1078-4.webp",
+              "images/shop-ferrari-LSF1078-5.webp",
+              "images/shop-ferrari-LSF1078-6.webp",
+              "images/shop-ferrari-LSF1078-7.webp",
+              "images/shop-ferrari-LSF1078-8.webp",
+              "images/shop-ferrari-LSF1078-9.webp",
+              "images/shop-ferrari-LSF1078-10.webp",
+              "images/shop-ferrari-LSF1078-11.webp",
+              "images/shop-ferrari-LSF1078-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1078-1.webp": "28dea91148280c863deae755e63370e8c0b230cefdc46e0edd192ab78713f1a1",
+              "images/shop-ferrari-LSF1078-2.webp": "5d1740592fb05851a833fe70b1adc3072ba888b65bc2dd7a861cb5eb9ccdd07f",
+              "images/shop-ferrari-LSF1078-3.webp": "1c237a4503b970ba31fbdef1fe8472ed7b5430bc2630adceb785be6851962adb",
+              "images/shop-ferrari-LSF1078-4.webp": "65135ee4c57cf0053fa1926646a75afe312fa99a1f48471d498eb029de01b411",
+              "images/shop-ferrari-LSF1078-5.webp": "2bc8a556ad971ac69049b43661fcd07ea3ba9bd4af8107d61b5136b3a5824893",
+              "images/shop-ferrari-LSF1078-6.webp": "f57bbca6a207f704f6560b18de5e560df74896b79bad2efc1ca9c2dc1247cbfe",
+              "images/shop-ferrari-LSF1078-7.webp": "04e654030b9c39e3fa18e6400447ebc7d111f5f4c10fd15cf493856676263709",
+              "images/shop-ferrari-LSF1078-8.webp": "5a8c1b52e718edb59026804ca776e3c52b58bd814939b586942df207a077f5bf",
+              "images/shop-ferrari-LSF1078-9.webp": "58de93a85ddf3b6171ba24c346c6de66b3ec22211a971668480f5c875f0f44e7",
+              "images/shop-ferrari-LSF1078-10.webp": "a7e347f3cfebc897c983bb4b860214efe8fd097449a8c4307bf2c52c2d0fbb50",
+              "images/shop-ferrari-LSF1078-11.webp": "1783a8cf5d2f6f28767c66cdf5e69fba92ec0e1bfaae0ffc585d8e879e44dc86",
+              "images/shop-ferrari-LSF1078-12.webp": "e920759fe631eacabb4bd4deea19b6b95e0f6870b8a8f6763b4c9e81ead7621f"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20245",
+          "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/ls18f1078-de",
+          "product_number": "LS18F1078",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:18",
+              "after": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "270"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-118/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/ls18f1078-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS18F1078-4-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/b5/31/76/1791364378/8460c9f36c82411fa97e89e25e973031.webp?ts=1796350409"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1078-1.webp",
+              "images/shop-ferrari-LS18F1078-2.webp",
+              "images/shop-ferrari-LS18F1078-3.webp",
+              "images/shop-ferrari-LS18F1078-4.webp",
+              "images/shop-ferrari-LS18F1078-5.webp",
+              "images/shop-ferrari-LS18F1078-6.webp",
+              "images/shop-ferrari-LS18F1078-7.webp",
+              "images/shop-ferrari-LS18F1078-8.webp",
+              "images/shop-ferrari-LS18F1078-9.webp",
+              "images/shop-ferrari-LS18F1078-10.webp",
+              "images/shop-ferrari-LS18F1078-11.webp",
+              "images/shop-ferrari-LS18F1078-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1078-1.webp": "2cb4d2788041653b1a6a11115df5e3452e3639f74861c0f1db3eff3780c37f77",
+              "images/shop-ferrari-LS18F1078-2.webp": "d1c3b4d314939467ed1ddb087cf04b3acc4fe1fe24a9aff99556e07fde2c72df",
+              "images/shop-ferrari-LS18F1078-3.webp": "65a80f95c03ddd68436674f56e29c65f69aebe20f5c0c75767deb1d67bca9a93",
+              "images/shop-ferrari-LS18F1078-4.webp": "2597941cec6cc1337a6f269f000229109c564c8d98ea3051dd6df9ddfa5f9893",
+              "images/shop-ferrari-LS18F1078-5.webp": "3a44392d3e6f735b7dd42009b161e3e9f92fa70382566d0f13cf529ac80f63a9",
+              "images/shop-ferrari-LS18F1078-6.webp": "44f5aa81491627a86be25c63520b27313965ac93211e2e14ef0aa5a781fd8c88",
+              "images/shop-ferrari-LS18F1078-7.webp": "c9f7ceb298d6edb2ffae5c84c59a5df5fc211ca7e0472a68b1f232b152e5b645",
+              "images/shop-ferrari-LS18F1078-8.webp": "d5cc2d5870436be0a309d79ebfee6cbe94856c0f34269b779a24fbe42c237b28",
+              "images/shop-ferrari-LS18F1078-9.webp": "05e17977aa986df3a2c650cf53b4a16bec4af6839ab920e7637ed225e20196c4",
+              "images/shop-ferrari-LS18F1078-10.webp": "d0bbc0ed90bdfca27903e39589bbd061e6123d0546df56fe0c8b26acd5b59aad",
+              "images/shop-ferrari-LS18F1078-11.webp": "cd72569834c5c42b68ec56eeeda210517d4586c823c4e0a74534c6e1f023cea3",
+              "images/shop-ferrari-LS18F1078-12.webp": "46a992c058bf9c6921a9d4cbdaf11d7da572fac202e2db7b51935de565238a4a"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20246",
+          "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/ls18f1079-de",
+          "product_number": "LS18F1079",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:18",
+              "after": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "270"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-118/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/ls18f1079-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS18F1079-5-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/42/4e/f5/1790585414/ef459aeed9ad4b16996cac8972db89c9.webp?ts=1796350411"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1079-1.webp",
+              "images/shop-ferrari-LS18F1079-2.webp",
+              "images/shop-ferrari-LS18F1079-3.webp",
+              "images/shop-ferrari-LS18F1079-4.webp",
+              "images/shop-ferrari-LS18F1079-5.webp",
+              "images/shop-ferrari-LS18F1079-6.webp",
+              "images/shop-ferrari-LS18F1079-7.webp",
+              "images/shop-ferrari-LS18F1079-8.webp",
+              "images/shop-ferrari-LS18F1079-9.webp",
+              "images/shop-ferrari-LS18F1079-10.webp",
+              "images/shop-ferrari-LS18F1079-11.webp",
+              "images/shop-ferrari-LS18F1079-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1079-1.webp": "e66c7a30903c16645677a763465ca21b60fd1c7349621152c97c35c5b4ab60d6",
+              "images/shop-ferrari-LS18F1079-2.webp": "2597941cec6cc1337a6f269f000229109c564c8d98ea3051dd6df9ddfa5f9893",
+              "images/shop-ferrari-LS18F1079-3.webp": "65a80f95c03ddd68436674f56e29c65f69aebe20f5c0c75767deb1d67bca9a93",
+              "images/shop-ferrari-LS18F1079-4.webp": "d1c3b4d314939467ed1ddb087cf04b3acc4fe1fe24a9aff99556e07fde2c72df",
+              "images/shop-ferrari-LS18F1079-5.webp": "4fd061b37cb2949ebedc49870498aab72fef6d4d142fd40fb14e35144e7ef15f",
+              "images/shop-ferrari-LS18F1079-6.webp": "9826c457b0df5001c377d7b669fbee632e6051c662f48ce7daa29b11c49dd2d4",
+              "images/shop-ferrari-LS18F1079-7.webp": "0345bc16553283c60810a98eb04826f2338b8721221025273aecd17230e15984",
+              "images/shop-ferrari-LS18F1079-8.webp": "dd218df0daa87facec00e0e930afef9cfeb5dd003305d5d8ee8462d292a88638",
+              "images/shop-ferrari-LS18F1079-9.webp": "2ac2bbfa8c84b4589f9bfad4125c5690a8e5f03b5436b66c455d11c32f8f2c8a",
+              "images/shop-ferrari-LS18F1079-10.webp": "198624932d9a7fc64f075d85b85e06c712e219b29ebf09591af9c701c399819c",
+              "images/shop-ferrari-LS18F1079-11.webp": "f68cf80db6d21d7f9190c23a166f77beb9447efb2c55718667819c3ee8b046fa",
+              "images/shop-ferrari-LS18F1079-12.webp": "515883cdeaea937cd7069640b0b30d7d486e48e6fb85445f595d265c7877894f"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20248",
+          "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/lsf1079-de",
+          "product_number": "LSF1079",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:43",
+              "after": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "115"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-143/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/lsf1079-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/09/LSF1079-DS2-14-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/04/f3/a5/1790147837/b4f10efd46d44741920147bad8911dca.webp?ts=1793097122"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1079-1.webp",
+              "images/shop-ferrari-LSF1079-2.webp",
+              "images/shop-ferrari-LSF1079-3.webp",
+              "images/shop-ferrari-LSF1079-4.webp",
+              "images/shop-ferrari-LSF1079-5.webp",
+              "images/shop-ferrari-LSF1079-6.webp",
+              "images/shop-ferrari-LSF1079-7.webp",
+              "images/shop-ferrari-LSF1079-8.webp",
+              "images/shop-ferrari-LSF1079-9.webp",
+              "images/shop-ferrari-LSF1079-10.webp",
+              "images/shop-ferrari-LSF1079-11.webp",
+              "images/shop-ferrari-LSF1079-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1079-1.webp": "7ccbb437b8e37348c7076799c472f7a38dc97022909cd6ec25bafbb1c9a363a0",
+              "images/shop-ferrari-LSF1079-2.webp": "2afa0bf143fa6fd6ec64d846697acf1696636ac2d585b530089078325eb27b1f",
+              "images/shop-ferrari-LSF1079-3.webp": "74dbc1454bf71c0d43041563769f4a6fc7831327bcfc16785087b9852fb0f6ca",
+              "images/shop-ferrari-LSF1079-4.webp": "5dc3c01a041b839bc881ff7711fed873f2997535060c007c917df54561fac61a",
+              "images/shop-ferrari-LSF1079-5.webp": "b24ff34e91226992167876b6265bfa72b608df8ce5534111ab0974af29182e8f",
+              "images/shop-ferrari-LSF1079-6.webp": "be81be71834aa48504e62c8fd92beae1fd5636e63512946892b40c7e339e0d70",
+              "images/shop-ferrari-LSF1079-7.webp": "557a521cd182e72def10f825bbd0bab5046b73ad435cbbae7d7d8ac0fac6a38a",
+              "images/shop-ferrari-LSF1079-8.webp": "2ff1f53be0a707b5ff97ac72a5536ec2f8e7b31e39279283d9668848735fb235",
+              "images/shop-ferrari-LSF1079-9.webp": "9caa8065b287b5410b4276c7661a58398216808f864d3155d51061f9d698a30a",
+              "images/shop-ferrari-LSF1079-10.webp": "fed75b50f9205f29f7003dc93989052733ef452541ce27fef4d969731d822614",
+              "images/shop-ferrari-LSF1079-11.webp": "b136c7a18f68dd2978b54fb0d551a578dd97462d11d5652e666cf19b6e148190",
+              "images/shop-ferrari-LSF1079-12.webp": "b4279bc0d6ae4c029c5519d875308e9c468e1c433288548f61258a81d0267403"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20249",
+          "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/ls64027-de",
+          "product_number": "LS64027",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:64",
+              "after": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "35"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-164/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/ls64027-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Diecast"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS64027-9-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/aa/f9/1c/1790585516/9547efd1d52c42e5bc583e96b8afad2c.webp?ts=1794376350"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS64027-1.webp",
+              "images/shop-ferrari-LS64027-2.webp",
+              "images/shop-ferrari-LS64027-3.webp",
+              "images/shop-ferrari-LS64027-4.webp",
+              "images/shop-ferrari-LS64027-5.webp",
+              "images/shop-ferrari-LS64027-6.webp",
+              "images/shop-ferrari-LS64027-7.webp",
+              "images/shop-ferrari-LS64027-8.webp",
+              "images/shop-ferrari-LS64027-9.webp",
+              "images/shop-ferrari-LS64027-10.webp",
+              "images/shop-ferrari-LS64027-11.webp",
+              "images/shop-ferrari-LS64027-12.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 13
+              },
+              {
+                "from": 2,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS64027-1.webp": "40db0ae71178b46d0b4928b899e0c92cb480da7627c2e2ff1e27153ba376cd20",
+              "images/shop-ferrari-LS64027-2.webp": "45089a982e57a3f23f924ce876d0767a7dd6f70efca5fd083cd9411a3aa9626d",
+              "images/shop-ferrari-LS64027-3.webp": "e079f75cf2ddad6a17310b197c0506b0b5c61d5d99401fe2fd49b655959170d1",
+              "images/shop-ferrari-LS64027-4.webp": "5a9d59026ce1e7ff1c9bad5ac6924086cab209c3311a51508cfb70b9afee249f",
+              "images/shop-ferrari-LS64027-5.webp": "d704f9f8d8a5558421f93556342c255ddf9d25e7c020f3bcdfd240794406cc31",
+              "images/shop-ferrari-LS64027-6.webp": "018158fda6276c0c181d197e38b5578b70084150b6b169453672b109ea6869a0",
+              "images/shop-ferrari-LS64027-7.webp": "cc7bf9d58f2d53bab7fcb42a78b76552b65e80ff2a281b58d1bbaf991a0be9e0",
+              "images/shop-ferrari-LS64027-8.webp": "c5b667c5a9fdc3f2b77a00b9f018b1f2b39d948d6040ce1a29697888d8a9a5e9",
+              "images/shop-ferrari-LS64027-9.webp": "09ade89cf2a3ad71d46d3747d29f97bbc3e90d51f015ffb37642928589da8a81",
+              "images/shop-ferrari-LS64027-10.webp": "1968476ddc8b7761da9171cc5558ad12a94634af001b78f44f5d5053d8406789",
+              "images/shop-ferrari-LS64027-11.webp": "f44da09566afa8701558e2e7b3691d3bb2d9d404ace639033c7603866b342664",
+              "images/shop-ferrari-LS64027-12.webp": "a5127999b56d0aee2c67075ca6f7f191a4321efeea66af7f84c451cbe0a158c3"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20508",
+          "name": "Ferrari SF-25 No.44 Winner Sprint Race China GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-winner-sprint-race-china-gp-2025-lewis-hamilton/ls1215-de",
+          "product_number": "LS1215",
+          "scale": "1/12",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 China GP Sprint Race Winner 2025 Lewis Hamilton Scale 1:12",
+              "after": "Ferrari SF-25 No.44 Winner Sprint Race China GP 2025 Lewis Hamilton"
+            },
+            {
+              "field": "Availability",
+              "before": "Yes",
+              "after": "Available"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "900"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-china-gp-sprint-race-winner-2025-lewis-hamilton-scale-112/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-winner-sprint-race-china-gp-2025-lewis-hamilton/ls1215-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/12/LS1215-6-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/a8/c4/7b/1791274710/3ad907ad8bc845f4b24361fea94c9219.webp?ts=1792037316"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS1215-1.webp",
+              "images/shop-ferrari-LS1215-2.webp",
+              "images/shop-ferrari-LS1215-3.webp",
+              "images/shop-ferrari-LS1215-4.webp",
+              "images/shop-ferrari-LS1215-5.webp",
+              "images/shop-ferrari-LS1215-6.webp",
+              "images/shop-ferrari-LS1215-7.webp",
+              "images/shop-ferrari-LS1215-8.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 9
+              },
+              {
+                "from": 2,
+                "to": 10
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS1215-1.webp": "299d08dec4781f3e80d6ecfcb3daef4d3e28e6ebd81eee1483fd194de00d7913",
+              "images/shop-ferrari-LS1215-2.webp": "ee9696b04c5d226c0a55f41989e015fd09f6d2be7485366faf5a6d117e6db487",
+              "images/shop-ferrari-LS1215-3.webp": "c7a397a08be4fa671f400d7436eafff71640365db2972d3d7febbb0df1835261",
+              "images/shop-ferrari-LS1215-4.webp": "be3ca8cdea9679377a43c4234d1009742dfdb57665386c69a55059e50de74423",
+              "images/shop-ferrari-LS1215-5.webp": "634042197d69a07fb15e0a51359b2bb42b7cc201c7f1b0c4d9241a661f9ed164",
+              "images/shop-ferrari-LS1215-6.webp": "c04aed8d45e5aff467f9acd2b6448ff281738ca7bae7d2603dffa443b413d322",
+              "images/shop-ferrari-LS1215-7.webp": "6ad373231235130bdb89ee9db7915a8d0633c1e12b21dcb8ac36d2823dd40b0d",
+              "images/shop-ferrari-LS1215-8.webp": "e3825771134e6b75892013ca9a7564e4aae2b697904b6d319612ced71e79d7cd"
+            }
+          },
+          "image_counts": {
+            "added": 8,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20510",
+          "name": "Ferrari SF-25 No.16 2nd Monaco GP 2025 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-2nd-monaco-gp-2025-charles-leclerc/ls1216-de",
+          "product_number": "LS1216",
+          "scale": "1/12",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Ferrari SF-25 Monaco GP 2nd Place 2025 Charles Leclerc Scale 1:12",
+              "after": "Ferrari SF-25 No.16 2nd Monaco GP 2025 Charles Leclerc"
+            },
+            {
+              "field": "Availability",
+              "before": "Future production",
+              "after": "Pre-order"
+            },
+            {
+              "field": "价格",
+              "before": "",
+              "after": "900"
+            },
+            {
+              "field": "商品链接",
+              "before": "https://looksmartmodels.com/product/ferrari-sf-25-monaco-gp-2nd-place-2025-charles-leclerc-scale-112/",
+              "after": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-2nd-monaco-gp-2025-charles-leclerc/ls1216-de"
+            },
+            {
+              "field": "Color",
+              "before": "Race Livery",
+              "after": ""
+            },
+            {
+              "field": "Manufacturer",
+              "before": "Ferrari",
+              "after": "Looksmart"
+            },
+            {
+              "field": "Material",
+              "before": "",
+              "after": "Resin"
+            },
+            {
+              "field": "Model",
+              "before": "SF-25",
+              "after": ""
+            },
+            {
+              "field": "封面链接",
+              "before": "https://looksmartmodels.com/wp-content/uploads/2025/12/ferrari-sf-25-monaco-gp-2025-1-1200x800-1-500x333.jpg",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/7f/7a/34/1791982620/70b8ec50394d421c9638255af186307b.webp?ts=1794375270"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS1216-1.webp",
+              "images/shop-ferrari-LS1216-2.webp",
+              "images/shop-ferrari-LS1216-3.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 4
+              },
+              {
+                "from": 2,
+                "to": 5
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS1216-1.webp": "2eabf83d9c32913713a6a71a01d156bce9b4ec3ef98b1ce3878c31a1ce892e79",
+              "images/shop-ferrari-LS1216-2.webp": "71673d314b3e3a2594399ca57c38cba3cefd4d62c5a68184042b3063c496dba6",
+              "images/shop-ferrari-LS1216-3.webp": "ebb0d647ee54f226a46a6be48c7335dd7849fcf0a5ac401c542c7b583e631677"
+            }
+          },
+          "image_counts": {
+            "added": 3,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "looksmart-21488",
+          "name": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place – Scale 1:18",
+          "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place-scale-118/",
+          "product_number": "LS18F1094",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1094-1.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1094-1.jpg": "89b16ebce51088be149ce0ea0a07d4a7366b90f24f426a458b8c142ef081bc1b"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "looksmart-21490",
+          "name": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place – Scale 1:43",
+          "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-143-copy/",
+          "product_number": "LSF1095",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1095-1.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1095-1.jpg": "89b16ebce51088be149ce0ea0a07d4a7366b90f24f426a458b8c142ef081bc1b"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "looksmart-21491",
+          "name": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton – Scale 1:18",
+          "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-118/",
+          "product_number": "LS18F1095",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1095-1.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1095-1.jpg": "60d7ca70735cef6665eddb843012da554e6b903f231830700a096e400a977d91"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "looksmart-21493",
+          "name": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton – Scale 1:43",
+          "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-143/",
+          "product_number": "LSF1096",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1096-1.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1096-1.jpg": "60d7ca70735cef6665eddb843012da554e6b903f231830700a096e400a977d91"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1080",
+          "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.16-3rd-australian-gp-2026-charles-leclerc/ls18f1080-de",
+          "product_number": "LS18F1080",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1080-1.jpg",
+              "images/looksmart-LS18F1080-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1080-1.jpg": "ee25e004c60128e692c63d36a91835174b89f7dc43a3a670c21643d6e130b440",
+              "images/looksmart-LS18F1080-2.jpg": "f04a2974cfc58358ebd46905f73fa9a1ab9fda8b7a2c7b6870238165d300fb4b"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1081",
+          "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.44-3rd-chinese-gp-2026-lewis-hamilton/ls18f1081-de",
+          "product_number": "LS18F1081",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1081-1.jpg",
+              "images/looksmart-LS18F1081-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1081-1.jpg": "2ee0840bfc1635e2445040805d75fe1d225ce6ebe66685de7a1331530a29739b",
+              "images/looksmart-LS18F1081-2.jpg": "88edfc5dd45b3787296bfe2923418bf3f47fd9573b8eb39e66ab6d02037638ad"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1082",
+          "name": "Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-3rd-japanese-gp-2026-charles-leclerc/ls18f1082-de",
+          "product_number": "LS18F1082",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1082-1.jpg",
+              "images/looksmart-LS18F1082-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1082-1.jpg": "5c31a152a8aa8fdcb5de2ea29784decb2af821a0d2f40ff542e6bfff419da942",
+              "images/looksmart-LS18F1082-2.jpg": "9d5bbbce47d4791f64b11cf06baa6a84dd0fcb5b82a520726622f33391907a02"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1083",
+          "name": "Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-2nd-canadian-gp-2026-lewis-hamilton/ls18f1083-de",
+          "product_number": "LS18F1083",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1083-1.jpg",
+              "images/looksmart-LS18F1083-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1083-1.jpg": "3db28f6ff7aed66fd03c9e031479900786f859b5c78b45ba108cad0e06a3f227",
+              "images/looksmart-LS18F1083-2.jpg": "d340e83506c712e91520702facce0fe6860dff31e1e6d99acbb847ad127cb170"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1084",
+          "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-canadian-gp-2026-charles-leclerc/ls18f1084-de",
+          "product_number": "LS18F1084",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1084-1.jpg",
+              "images/looksmart-LS18F1084-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1084-1.jpg": "8c22f549bddab890587616d7018624297fd5e4555450bce2f9e2c463c1084937",
+              "images/looksmart-LS18F1084-2.jpg": "d345da642f8a276bc13810fe63163312be90c653e7aa0ee58d3693f531d63192"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS64031",
+          "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.16-3rd-australian-gp-2026-charles-leclerc/ls64031-de",
+          "product_number": "LS64031",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS64031-1.jpg",
+              "images/looksmart-LS64031-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS64031-1.jpg": "e7d3481ccc9b01f3b7954cf2fbce731c4b54b960fbe84dbf14248ff64f822a18",
+              "images/looksmart-LS64031-2.jpg": "4fc84637f121189b8b1075a686364ed5acd92a5411a0b1eaeebe2a89f5348a44"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1080",
+          "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.16-3rd-australian-gp-2026-charles-leclerc/lsf1080-de",
+          "product_number": "LSF1080",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1080-1.jpg",
+              "images/looksmart-LSF1080-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1080-1.jpg": "4e20b8613c9d45cb58400df23627080e091bfcedcf17e8f28e35b48de47d43e5",
+              "images/looksmart-LSF1080-2.jpg": "283df46e4bb7439134740dbf5f0ee441b349c096589ffc98947ccc2c3fc5a9c0"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1081",
+          "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.44-3rd-chinese-gp-2026-lewis-hamilton/lsf1081-de",
+          "product_number": "LSF1081",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1081-1.jpg",
+              "images/looksmart-LSF1081-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1081-1.jpg": "c457f8d473692cd3aa59046acbe683c09c6ba008a67847734792b13569933682",
+              "images/looksmart-LSF1081-2.jpg": "3a38b9971bc8ce9f31d2cd6efe2127af8ac4643bc7ca61fc8d858a21ffaf7c56"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1082",
+          "name": "Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-3rd-japanese-gp-2026-charles-leclerc/lsf1082-de",
+          "product_number": "LSF1082",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1082-1.jpg",
+              "images/looksmart-LSF1082-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1082-1.jpg": "a36a9a2334c70a2132a14ce9c2adbbf7da03f9e3628dbf4125b1da37f40f5f1f",
+              "images/looksmart-LSF1082-2.jpg": "56d3d6315b5c274958805f07cd361d9562614d9a6abc51a873aca41cdda17d0f"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1084",
+          "name": "Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-2nd-canadian-gp-2026-lewis-hamilton/lsf1084-de",
+          "product_number": "LSF1084",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1084-1.jpg",
+              "images/looksmart-LSF1084-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1084-1.jpg": "275594197313b5683d7d36ff56277337512482f56f6683fccf140d673551baf3",
+              "images/looksmart-LSF1084-2.jpg": "2057c2d804809b8587f0411c8bf2cc0dc72a035af2aaff51a8278f8518b5e398"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1085",
+          "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-canadian-gp-2026-charles-leclerc/lsf1085-de",
+          "product_number": "LSF1085",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LSF1085-1.jpg",
+              "images/looksmart-LSF1085-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LSF1085-1.jpg": "cb785b119fcbaf0ee563f392f7ade25f9b2bc1dd901d14182d7185dc9b368057",
+              "images/looksmart-LSF1085-2.jpg": "63f3aade313493fb8a959a7b22f236652a3c456b528ed8c6eb11c0e9f1f77c2f"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-12T01:55:53.549814+00:00",
       "entries": [
         {

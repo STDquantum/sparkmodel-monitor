@@ -19,7 +19,7 @@ from urllib.request import build_opener, HTTPCookieProcessor
 
 SPARK_API_URL = "https://rapi.sparkmodel.com/products"
 SPARK_SITE_URL = "https://www.sparkmodel.com"
-LOOKSMART_SEARCHES = ("SF-25",)
+LOOKSMART_SEARCHES = ("SF-25", "SF-26")
 MINICHAMPS_BASE_URL = "https://www.minichamps.de/"
 MINICHAMPS_URL = "https://www.minichamps.de/en/search"
 MINICHAMPS_WIDGET_URL = "https://www.minichamps.de/en/widgets/search"
@@ -131,7 +131,7 @@ BBR_SOURCES = tuple(BBR_BASE + 'car-models-ricerca.aspx?' + urlencode({'q': q}) 
 SOURCE_URLS = (
     *carmodel.SOURCES,
     *BBR_SOURCES,
-    spark_shop_url("SF-26"),
+    *(spark_shop_url(search) for search in LOOKSMART_SEARCHES),
     *(spark_shop_url(search) for search in SPARK_SHOP_2025_SEARCHES),
     *(f"{SPARK_SITE_URL}/collections?{urlencode({'q': search, 'pageSize': 48, 'year': 2025})}" for search in SPARK_2025_SEARCHES),
     *(spark_collection_url(search) for search in SPARK_2026_SEARCHES),
@@ -370,14 +370,15 @@ def fetch_spark_shop_2025(search):
 
 
 
-def fetch_spark_shop_ferrari_2026(search="SF-26"):
+def fetch_spark_shop_ferrari(search):
+    year = "20" + search[-2:]
     products = {}
     for page in range(1, 101):
         rows, next_url = parse_spark_shop_listing(request(
             spark_shop_url(search, page), source_request=True, referer=SPARK_SHOP_BASE_URL,
         ), page)
         for row in rows:
-            if str(row.get("year")) != "2026" or normalized_model_code(search) not in normalized_model_code(row.get("name", "")):
+            if str(row.get("year")) != year or normalized_model_code(search) not in normalized_model_code(row.get("name", "")):
                 continue
             row["url"] = urljoin(SPARK_SHOP_BASE_URL, row["url"])
             from catalog import parse_spark_shop_detail
@@ -392,9 +393,45 @@ def fetch_spark_shop_ferrari_2026(search="SF-26"):
             products[f"shop-ferrari-{number}"] = row
         if not next_url:
             if not products:
-                raise RuntimeError("Sparkmodelshop SF-26 returned no matching products")
+                raise RuntimeError(f"Sparkmodelshop {search} returned no matching products")
             return products
-    raise RuntimeError("Sparkmodelshop SF-26 pagination exceeded 100 pages")
+    raise RuntimeError(f"Sparkmodelshop {search} pagination exceeded 100 pages")
+
+def merge_ferrari(products, previous, failed_crawls):
+    """Keep a stable catalogue ID when a second source joins or leaves."""
+    def number(row):
+        return row.get("product_number", "").strip().upper()
+
+    def relevant(row):
+        return row.get("source") == "looksmart" or (
+            row.get("source") == "sparkmodelshop"
+            and row.get("manufacturer", "").lower() == "looksmart"
+        )
+
+    old = {number(row): (pid, row) for pid, row in previous.items() if relevant(row)}
+    grouped = {}
+    for pid, row in list(products.items()):
+        if relevant(row) and number(row):
+            grouped.setdefault(number(row), {})[row["source"]] = (pid, products.pop(pid))
+
+    for sku, (pid, row) in old.items():
+        search = "SF-" + str(row["year"])[-2:]
+        if ("sparkmodelshop", ("shopferrari", search)) in failed_crawls and row["source"] == "sparkmodelshop":
+            grouped.setdefault(sku, {}).setdefault("sparkmodelshop", (pid, row))
+        if ("looksmart", ("looksmart", search)) in failed_crawls:
+            ls = row if row["source"] == "looksmart" else row.get("looksmart")
+            if ls:
+                grouped.setdefault(sku, {}).setdefault("looksmart", (pid, ls))
+
+    for sku, sources in grouped.items():
+        pid, primary = sources.get("sparkmodelshop") or sources["looksmart"]
+        row = dict(primary, product_number=sku)
+        row.pop("looksmart", None)
+        if len(sources) == 2:
+            row["looksmart"] = sources["looksmart"][1]
+        products[old[sku][0] if sku in old else pid] = row
+    return products
+
 
 def deduplicate_spark_products(products):
     """Prefer official entries, including retained snapshots after failed crawls."""
@@ -609,7 +646,15 @@ def fetch_looksmart(search):
         rows, next_url = parse_looksmart_listing(request(url, source_request=True, referer=referer))
         for row in rows:
             product_id = row.pop("product_id")
-            products[f"looksmart-{product_id}"] = row
+            if normalized_model_code(search) in normalized_model_code(row["name"]):
+                if not row["product_number"]:
+                    from catalog import parse_looksmart_detail
+                    fields, _ = parse_looksmart_detail(request(row["url"]))
+                    row["product_number"] = fields.get("sku", "")
+                    if not row["product_number"]:
+                        raise ValueError(f"Missing Looksmart product code: {row['url']}")
+                row["year"] = "20" + search[-2:]
+                products[f"looksmart-{product_id}"] = row
         if not next_url:
             if not products:
                 raise RuntimeError(f"Looksmart {search} search returned no products")
@@ -871,8 +916,8 @@ def fetch_all(previous=None):
         fetch_and_merge(f"Spark 2025 · {search}", "sparkmodel", ("spark2025", search), fetch_spark_2025, search)
     for search in SPARK_2026_SEARCHES:
         fetch_and_merge(f"Spark 2026 · {search}", "sparkmodel", ("spark2026", search), fetch_spark_2026, search)
-    fetch_and_merge("Sparkmodelshop 2026 · SF-26", "sparkmodelshop", ("shopferrari2026", "SF-26"), fetch_spark_shop_ferrari_2026)
     for search in LOOKSMART_SEARCHES:
+        fetch_and_merge(f"Sparkmodelshop · {search}", "sparkmodelshop", ("shopferrari", search), fetch_spark_shop_ferrari, search)
         fetch_and_merge(f"Looksmart · {search}", "looksmart", ("looksmart", search), fetch_looksmart, search)
     if os.getenv("MINICHAMPS_ENABLED", "true").strip().lower() in {"1", "true", "yes", "on"}:
         for search in MINICHAMPS_SEARCHES:
@@ -914,10 +959,6 @@ def fetch_all(previous=None):
                 and str(item.get("year", "")) == "2026"
                 and normalized_model_code(search) in normalized_model_code(name)
             )
-        if crawl_type == "shopferrari2026":
-            return str(item.get("year")) == "2026" and item.get("source") == "sparkmodelshop" and item.get("manufacturer", "").lower() == "looksmart" and normalized_model_code(search) in normalized_model_code(name)
-        if crawl_type == "looksmart":
-            return item.get("source") == "looksmart" and normalized_model_code(search) in normalized_model_code(name)
         if crawl_type == "minichamps2026":
             return (
                 item.get("source") == "minichamps"
@@ -937,6 +978,7 @@ def fetch_all(previous=None):
         ):
             products.setdefault(product_id, item)
 
+    products = merge_ferrari(products, previous, failed_crawls)
     products = deduplicate_spark_products(products)
     print(f"[{datetime.now().astimezone():%H:%M:%S}] Fetch complete: {len(products)} unique products", flush=True)
     return products
@@ -967,6 +1009,13 @@ def compare(old, new):
             for field in fields
             if old[item_id].get(field, "") != new[item_id].get(field, "")
         }
+        if new[item_id].get("source") == "looksmart" or new[item_id].get("looksmart") or old[item_id].get("looksmart"):
+            for key in ("image_url", "url"):
+                pair = tuple(row.get("looksmart", {}).get(key, "") for row in (old[item_id], new[item_id]))
+                if pair[0] != pair[1]:
+                    changes["looksmart_" + key] = pair
+            if old[item_id]["url"] != new[item_id]["url"]:
+                changes["url"] = (old[item_id]["url"], new[item_id]["url"])
         if changes:
             changed.append(new[item_id] | {"product_id": item_id, "changes": changes})
     return added, changed, removed
@@ -1038,6 +1087,8 @@ def changed_line(item):
     labels = []
     if "image_url" in item["changes"]:
         labels.append("封面图片已更新")
+    if "looksmart_image_url" in item["changes"] or "looksmart_url" in item["changes"]:
+        labels.append("Looksmart 图库来源已更新")
     if "availability" in item["changes"]:
         old, new = item["changes"]["availability"]
         labels.append(f"Availability：{availability_label(old) or '—'} → {availability_label(new) or '—'}")
@@ -1050,7 +1101,7 @@ def build_message(total, added, changed, removed, initial=False):
     keyword = os.getenv("DINGTALK_KEYWORD") or "成绩"
     if initial:
         return f"### {keyword} Spark Model 监控已启动\n\n已记录 Formula 1 商品，共 **{total}** 件。"
-    cover_changes = sum("image_url" in item["changes"] for item in changed)
+    cover_changes = sum(bool({"image_url", "looksmart_image_url"} & item["changes"].keys()) for item in changed)
     availability_changes = sum("availability" in item["changes"] for item in changed)
     sections = [
         f"### {keyword} Spark Model 变化提醒",
@@ -1094,6 +1145,23 @@ def save_state(items, added=(), changed=(), removed=()):
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def pending_ferrari(items):
+    """Retry failed gallery builds even if the next listing snapshot is identical."""
+    from catalog import load_catalog
+    products = {p["id"]: p for p in load_catalog()}
+    for pid, row in items.items():
+        if row.get("source") != "looksmart" and not (
+            row.get("source") == "sparkmodelshop" and row.get("manufacturer", "").lower() == "looksmart"
+        ):
+            continue
+        product = products.get(pid, {})
+        ls, cached = row.get("looksmart", {}), product.get("looksmart", {})
+        if product.get("url") != row["url"] or any(
+            ls.get(key, "") != cached.get(key, "") for key in ("url", "image_url")
+        ):
+            yield pid
+
+
 def main(prefetched=None):
     print(f"[{datetime.now().astimezone():%H:%M:%S}] Starting product monitoring", flush=True)
     snapshot = load_snapshot()
@@ -1112,10 +1180,11 @@ def main(prefetched=None):
     print(f"Comparing snapshots: previous={len(previous)}, current={len(current)}", flush=True)
     added, changed, removed = compare(previous, current)
     print(f"Detected changes: added={len(added)}, changed={len(changed)}, removed={len(removed)}", flush=True)
+    pending = set(pending_ferrari(current))
     if not any((added, changed, removed)):
         saved_sources = snapshot.get("sources")
-        if saved_sources != list(SOURCE_URLS):
-            save_state(current)
+        if pending or saved_sources != list(SOURCE_URLS):
+            save_state(current, changed=pending)
             return True
         print(f"No change ({len(current)} products)")
         return False
@@ -1127,7 +1196,7 @@ def main(prefetched=None):
     save_state(
         current,
         added=(item["product_id"] for item in added),
-        changed=(item["product_id"] for item in changed),
+        changed={item["product_id"] for item in changed} | (pending & previous.keys()),
         removed=(item["product_id"] for item in removed),
     )
     print(f"Changed: +{len(added)} fields={len(changed)} -{len(removed)}")

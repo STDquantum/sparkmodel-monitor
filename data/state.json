@@ -20,6 +20,7 @@
     "https://www.bbrmodelstore.com/english/car-models-ricerca.aspx?q=sf26",
     "https://www.bbrmodelstore.com/english/car-models-ricerca.aspx?q=sf-26",
     "https://www.bbrmodelstore.com/english/car-models-ricerca.aspx?q=mercedes",
+    "https://www.sparkmodelshop.com/de/en/search?search=SF-25&p=1",
     "https://www.sparkmodelshop.com/de/en/search?search=SF-26&p=1",
     "https://www.sparkmodelshop.com/de/en/search?search=VCARB+02&p=1",
     "https://www.sparkmodelshop.com/de/en/search?search=RB21&p=1",
@@ -43,6 +44,7 @@
     "https://www.sparkmodel.com/collections?q=VCARB03&pageSize=48",
     "https://www.sparkmodel.com/collections?q=RB22&pageSize=48",
     "https://looksmartmodels.com/?s=SF-25&post_type=product&dgwt_wcas=1",
+    "https://looksmartmodels.com/?s=SF-26&post_type=product&dgwt_wcas=1",
     "https://www.minichamps.de/en/search?p=1&order=score&search=W17",
     "https://www.minichamps.de/en/search?p=1&order=score&search=VF-26",
     "https://www.minichamps.de/en/search?p=1&order=score&search=AMR26",
@@ -56,8 +58,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-12T01:55:43.111283+00:00",
-  "total": 1067,
+  "updated_at": "2026-12-15T02:56:55.511119+00:00",
+  "total": 1071,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -4741,59 +4743,114 @@
       "availability": "Yes"
     },
     "looksmart-19955": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place-118/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1075-DS1-8-500x333.jpg",
-      "name": "Ferrari SF-25 Monaco GP 2025 – Charles Leclerc – 2nd Place 1:18",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 Monaco GP 2025 - Charles Leclerc - 2nd Place",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place/ls18f1075-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/43/ac/b8/1791275254/b1fdd4917e7b4aaa974cf0864dd55821.webp?ts=1792037296",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS18F1075",
       "scale": "1/18",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1075-DS1-8-500x333.jpg",
+        "name": "Ferrari SF-25 Monaco GP 2025 – Charles Leclerc – 2nd Place 1:18",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1075",
+        "scale": "1/18",
+        "availability": "Yes"
+      }
     },
     "looksmart-19958": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-charles-leclerc-118/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1076-DS1-6-500x333.jpg",
-      "name": "Ferrari SF-25 Miami GP 2025 – Charles Leclerc 1:18",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/ls18f1076-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e9/18/93/1790585456/0b1daa82ca2144e7b6371c540c12d519.webp?ts=1794375350",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS18F1076",
       "scale": "1/18",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-charles-leclerc-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1076-DS1-6-500x333.jpg",
+        "name": "Ferrari SF-25 Miami GP 2025 – Charles Leclerc 1:18",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1076",
+        "scale": "1/18",
+        "availability": "Yes"
+      }
     },
     "looksmart-19960": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-charles-leclerc-143/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LSF1076-DS1-9-500x333.jpg",
-      "name": "Ferrari SF-25 Miami GP 2025 – Charles Leclerc 1:43",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/lsf1076-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/75/de/9f/1791364397/906e6725975248e5b2aeae9184c999ee.webp?ts=1792037211",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Pre-order",
       "product_number": "LSF1076",
       "scale": "1/43",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-charles-leclerc-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LSF1076-DS1-9-500x333.jpg",
+        "name": "Ferrari SF-25 Miami GP 2025 – Charles Leclerc 1:43",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1076",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "looksmart-19961": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-lewis-hamilton-118/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1077-DS1-13-500x333.jpg",
-      "name": "Ferrari SF-25 Miami GP 2025 – Lewis Hamilton 1:18",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/ls18f1077-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/76/8d/fd/1790585133/14ffb1a4c2394e5d8b469fcbac1e08c4.webp?ts=1794375420",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS18F1077",
       "scale": "1/18",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-lewis-hamilton-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LS18F1077-DS1-13-500x333.jpg",
+        "name": "Ferrari SF-25 Miami GP 2025 – Lewis Hamilton 1:18",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1077",
+        "scale": "1/18",
+        "availability": "Yes"
+      }
     },
     "looksmart-19963": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-lewis-hamilton-143/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LSF1077-DS1-8-500x333.jpg",
-      "name": "Ferrari SF-25 Miami GP 2025 – Lewis Hamilton 1:43",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/lsf1077-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/94/1e/09/1791364428/1ebb6f5bc7ce475e826b1c3d2557884d.webp?ts=1792037209",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Pre-order",
       "product_number": "LSF1077",
       "scale": "1/43",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-miami-gp-2025-lewis-hamilton-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/05/LSF1077-DS1-8-500x333.jpg",
+        "name": "Ferrari SF-25 Miami GP 2025 – Lewis Hamilton 1:43",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1077",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "looksmart-20024": {
       "url": "https://looksmartmodels.com/product/scuderia-ferrari-sf-25-winner-china-sprint-race-2025-scale-164/",
@@ -4807,91 +4864,223 @@
       "availability": "Yes"
     },
     "looksmart-20242": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-164/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS64026-9-500x333.jpg",
-      "name": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:64",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/ls64026-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/51/52/90/1790585527/1414f1f023da44ed84bcea7804c76914.webp?ts=1796867660",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS64026",
       "scale": "1/64",
-      "availability": "Future production"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS64026-9-500x333.jpg",
+        "name": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:64",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64026",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "looksmart-20244": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-143/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LSF1078-DS2-7-500x333.jpg",
-      "name": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:43",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/lsf1078-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e6/87/88/1789715835/bf84063ce8ea4bf6ac5e9ec437469bd8.webp?ts=1795569876",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LSF1078",
       "scale": "1/43",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LSF1078-DS2-7-500x333.jpg",
+        "name": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:43",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1078",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "looksmart-20245": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-118/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS18F1078-4-500x333.jpg",
-      "name": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:18",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/ls18f1078-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/b5/31/76/1791364378/8460c9f36c82411fa97e89e25e973031.webp?ts=1796350409",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS18F1078",
       "scale": "1/18",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-charles-leclerc-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS18F1078-4-500x333.jpg",
+        "name": "Ferrari SF-25 Italy GP 2025 – Charles Leclerc – Scale 1:18",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1078",
+        "scale": "1/18",
+        "availability": "Yes"
+      }
     },
     "looksmart-20246": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-118/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS18F1079-5-500x333.jpg",
-      "name": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:18",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/ls18f1079-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/42/4e/f5/1790585414/ef459aeed9ad4b16996cac8972db89c9.webp?ts=1796350411",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS18F1079",
       "scale": "1/18",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS18F1079-5-500x333.jpg",
+        "name": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:18",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1079",
+        "scale": "1/18",
+        "availability": "Yes"
+      }
     },
     "looksmart-20248": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-143/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LSF1079-DS2-14-500x333.jpg",
-      "name": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:43",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/lsf1079-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/04/f3/a5/1790147837/b4f10efd46d44741920147bad8911dca.webp?ts=1793097122",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LSF1079",
       "scale": "1/43",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LSF1079-DS2-14-500x333.jpg",
+        "name": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:43",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1079",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "looksmart-20249": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-164/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS64027-9-500x333.jpg",
-      "name": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:64",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/ls64027-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/aa/f9/1c/1790585516/9547efd1d52c42e5bc583e96b8afad2c.webp?ts=1794376350",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS64027",
       "scale": "1/64",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monza-gp-2025-lewis-hamilton-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/09/LS64027-9-500x333.jpg",
+        "name": "Ferrari SF-25 Italy GP 2025 – Lewis Hamilton – Scale 1:64",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64027",
+        "scale": "1/64",
+        "availability": "Yes"
+      }
     },
     "looksmart-20508": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-china-gp-sprint-race-winner-2025-lewis-hamilton-scale-112/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/12/LS1215-6-500x333.jpg",
-      "name": "Ferrari SF-25 China GP Sprint Race Winner 2025 Lewis Hamilton Scale 1:12",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.44 Winner Sprint Race China GP 2025 Lewis Hamilton",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-winner-sprint-race-china-gp-2025-lewis-hamilton/ls1215-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/a8/c4/7b/1791274710/3ad907ad8bc845f4b24361fea94c9219.webp?ts=1792037316",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Available",
       "product_number": "LS1215",
       "scale": "1/12",
-      "availability": "Yes"
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-china-gp-sprint-race-winner-2025-lewis-hamilton-scale-112/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/12/LS1215-6-500x333.jpg",
+        "name": "Ferrari SF-25 China GP Sprint Race Winner 2025 Lewis Hamilton Scale 1:12",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS1215",
+        "scale": "1/12",
+        "availability": "Yes"
+      }
     },
     "looksmart-20510": {
-      "url": "https://looksmartmodels.com/product/ferrari-sf-25-monaco-gp-2nd-place-2025-charles-leclerc-scale-112/",
-      "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/12/ferrari-sf-25-monaco-gp-2025-1-1200x800-1-500x333.jpg",
-      "name": "Ferrari SF-25 Monaco GP 2nd Place 2025 Charles Leclerc Scale 1:12",
-      "source": "looksmart",
+      "name": "Ferrari SF-25 No.16 2nd Monaco GP 2025 Charles Leclerc",
+      "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-2nd-monaco-gp-2025-charles-leclerc/ls1216-de",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/7f/7a/34/1791982620/70b8ec50394d421c9638255af186307b.webp?ts=1794375270",
+      "source": "sparkmodelshop",
+      "manufacturer": "Looksmart",
       "year": "2025",
-      "manufacturer": "Ferrari",
+      "availability": "Pre-order",
       "product_number": "LS1216",
       "scale": "1/12",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-monaco-gp-2nd-place-2025-charles-leclerc-scale-112/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/12/ferrari-sf-25-monaco-gp-2025-1-1200x800-1-500x333.jpg",
+        "name": "Ferrari SF-25 Monaco GP 2nd Place 2025 Charles Leclerc Scale 1:12",
+        "source": "looksmart",
+        "year": "2025",
+        "manufacturer": "Ferrari",
+        "product_number": "LS1216",
+        "scale": "1/12",
+        "availability": "Future production"
+      }
+    },
+    "looksmart-21488": {
+      "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place-scale-118/",
+      "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1095-500x333.jpg",
+      "name": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place – Scale 1:18",
+      "source": "looksmart",
+      "year": "2026",
+      "manufacturer": "Ferrari",
+      "product_number": "LS18F1094",
+      "scale": "1/18",
+      "availability": "Future production"
+    },
+    "looksmart-21490": {
+      "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-143-copy/",
+      "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1095-500x333.jpg",
+      "name": "Ferrari SF-26 United States GP 2026 – Charles Leclerc 2nd Place – Scale 1:43",
+      "source": "looksmart",
+      "year": "2026",
+      "manufacturer": "Ferrari",
+      "product_number": "LSF1095",
+      "scale": "1/43",
+      "availability": "Future production"
+    },
+    "looksmart-21491": {
+      "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-118/",
+      "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1096-500x333.jpg",
+      "name": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton – Scale 1:18",
+      "source": "looksmart",
+      "year": "2026",
+      "manufacturer": "Ferrari",
+      "product_number": "LS18F1095",
+      "scale": "1/18",
+      "availability": "Future production"
+    },
+    "looksmart-21493": {
+      "url": "https://looksmartmodels.com/product/ferrari-sf-26-united-states-gp-2026-lewis-hamilton-scale-143/",
+      "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/11/sf26-LSF1096-500x333.jpg",
+      "name": "Ferrari SF-26 United States GP 2026 – Lewis Hamilton – Scale 1:43",
+      "source": "looksmart",
+      "year": "2026",
+      "manufacturer": "Ferrari",
+      "product_number": "LSF1096",
+      "scale": "1/43",
       "availability": "Future production"
     },
     "minichamps-019a89193bb272329a64a830fd7f80a5": {
@@ -8339,7 +8528,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS1228",
-      "scale": "1/12"
+      "scale": "1/12",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner-scale-112/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LS64037-LSF1087-LS18F1086-LS1228-500x333.jpg",
+        "name": "Ferrari SF-26 Catalunya GP 2026 – Lewis Hamilton Winner Scale 1:12",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS1228",
+        "scale": "1/12",
+        "availability": "Future production Scale: 1:12"
+      }
     },
     "shop-ferrari-LS1230": {
       "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
@@ -8350,7 +8550,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS1230",
-      "scale": "1/12"
+      "scale": "1/12",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-british-gp-2026-charles-leclerc-winner-scale-112/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/Ferrari-SF-26-leclerc-500x333.jpg",
+        "name": "Ferrari SF-26 British GP 2026 – Charles Leclerc Winner Scale 1:12",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS1230",
+        "scale": "1/12",
+        "availability": "Future production Scale: 1:12"
+      }
     },
     "shop-ferrari-LS18F1080": {
       "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
@@ -8361,7 +8572,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1080",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-australian-gp-2026-charles-leclerc-3rd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LS18F1080-6-500x333.jpg",
+        "name": "Ferrari SF-26 Australian GP 2026 – Charles Leclerc 3rd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1080",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1081": {
       "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
@@ -8372,7 +8594,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1081",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-chinese-gp-2026-lewis-hamilton-3rd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LS18F1081-5-500x333.jpg",
+        "name": "Ferrari SF-26 Chinese GP 2026 – Lewis Hamilton 3rd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1081",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1082": {
       "name": "Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc",
@@ -8383,7 +8616,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1082",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-japanese-gp-2026-charles-leclerc-3rd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LS18F1082-6-500x333.jpg",
+        "name": "Ferrari SF-26 Japanese GP 2026 – Charles Leclerc 3rd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1082",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1083": {
       "name": "Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton",
@@ -8394,7 +8638,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1083",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-canadian-gp-2026-lewis-hamilton-2nd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/05/LS18F1083-500x333.jpg",
+        "name": "Ferrari SF-26 Canadian GP 2026 – Lewis Hamilton 2nd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1083",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1084": {
       "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
@@ -8405,7 +8660,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1084",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-canadian-gp-2026-charles-leclerc-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/05/LS18F1084-500x333.jpg",
+        "name": "Ferrari SF-26 Canadian GP 2026 – Charles Leclerc – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1084",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1085": {
       "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
@@ -8416,7 +8682,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1085",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-canadian-gp-2026-lewis-hamilton-2nd-place-scale-118-2/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LSF1086-500x333.jpg",
+        "name": "FERRARI SF-26 MONACO GP 2026 – LEWIS HAMILTON 2ND PLACE – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1085",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1086": {
       "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
@@ -8427,7 +8704,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1086",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LS64037-LSF1087-LS18F1086-LS1228-500x333.jpg",
+        "name": "Ferrari SF-26 Catalunya GP 2026 – Lewis Hamilton Winner – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1086",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1087": {
       "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
@@ -8438,7 +8726,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1087",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-british-gp-2026-charles-leclerc-winner-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/Ferrari-SF-26-leclerc-500x333.jpg",
+        "name": "Ferrari SF-26 British GP 2026 – Charles Leclerc Winner – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1087",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1088": {
       "name": "Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton",
@@ -8449,7 +8748,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1088",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-british-gp-2026-lewis-hamilton-3rd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/Ferrari-SF-26-hamilton-500x333.jpg",
+        "name": "Ferrari SF-26 British GP 2026 – Lewis Hamilton 3rd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1088",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1089": {
       "name": "Ferrari SF-26 No.16 2nd Belgian GP 2026 Charles Leclerc",
@@ -8460,7 +8770,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1089",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-belgium-gp-2026-charles-leclerc-2nd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/LSF1090-LS18F1089-500x333.jpg",
+        "name": "Ferrari SF-26 Belgium GP 2026 – Charles Leclerc 2nd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1089",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1090": {
       "name": "Ferrari SF-26 No.44 Belgian GP 2026 Lewis Hamilton",
@@ -8471,7 +8792,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1090",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-belgium-gp-2026-lewis-hamilton-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/LSF1091-LS18F1090-500x333.jpg",
+        "name": "Ferrari SF-26 Belgium GP 2026 – Lewis Hamilton – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1090",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1091": {
       "name": "Ferrari SF-26 No.44 Italian GP 2026 Lewis Hamilton",
@@ -8482,7 +8814,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1091",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-italian-gp-2026-lewis-hamilton-scale-118-copy/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/09/LSF1092-500x333.jpg",
+        "name": "Ferrari SF-26 Italian GP 2026 – Lewis Hamilton – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1091",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1092": {
       "name": "Ferrari SF-26 No.16 Italian GP 2026 Charles Leclerc",
@@ -8493,7 +8836,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1092",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-italian-gp-2026-charles-leclerc-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/09/LSF1093-500x333.jpg",
+        "name": "Ferrari SF-26 Italian GP 2026 – Charles Leclerc – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1092",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS18F1093": {
       "name": "Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc",
@@ -8504,7 +8858,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS18F1093",
-      "scale": "1/18"
+      "scale": "1/18",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-118/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/10/LSF1094-500x333.jpeg",
+        "name": "Ferrari SF-26 Singapore GP 2026 – Charles Leclerc 2nd Place – Scale 1:18",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS18F1093",
+        "scale": "1/18",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64031": {
       "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
@@ -8515,7 +8880,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64031",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-australian-gp-2026-charles-leclerc-3rd-place-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LS64031-8-500x333.jpg",
+        "name": "Ferrari SF-26 Australian GP 2026 – Charles Leclerc 3rd Place – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64031",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64032": {
       "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
@@ -8526,7 +8902,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64032",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-chinese-gp-2026-lewis-hamilton-3rd-place-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/ferrari-sf-26-LSF1081-500x333.png",
+        "name": "Ferrari SF-26 Chinese GP 2026 – Lewis Hamilton 3rd Place – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64032",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64033": {
       "name": "Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc",
@@ -8537,7 +8924,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64033",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-japanese-gp-2026-charles-leclerc-3rd-place-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LSF1082-500x333.jpg",
+        "name": "Ferrari SF-26 Japanese GP 2026 – Charles Leclerc 3rd Place – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64033",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64034": {
       "name": "Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton",
@@ -8548,7 +8946,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64034",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-canadian-gp-2026-lewis-hamilton-2nd-place-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/05/LS64034-LSF1084-LS18F1083-500x333.jpg",
+        "name": "Ferrari SF-26 Canadian GP 2026 – Lewis Hamilton 2nd Place – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64034",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64035": {
       "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
@@ -8559,7 +8968,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64035",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-japanese-gp-2026-charles-leclerc-3rd-place-scale-164-copy/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/05/LS64035-LSF1085-LS18F1084-500x333.jpg",
+        "name": "Ferrari SF-26 Canadian GP 2026 – Charles Leclerc – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64035",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64036": {
       "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
@@ -8570,7 +8990,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64036",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-monaco-gp-2026-lewis-hamilton-2nd-place-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LSF1086-500x333.jpg",
+        "name": "Ferrari SF-26 Monaco GP 2026 – Lewis Hamilton 2nd Place – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64036",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64037": {
       "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
@@ -8581,7 +9012,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64037",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-monaco-gp-2026-lewis-hamilton-2nd-place-scale-164-copy/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LS64037-LSF1087-LS18F1086-LS1228-500x333.jpg",
+        "name": "FERRARI SF-26 CATALUNYA GP 2026 – LEWIS HAMILTON WINNER – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64037",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64041": {
       "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
@@ -8592,7 +9034,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64041",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-british-gp-2026-charles-leclerc-winner-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/Ferrari-SF-26-leclerc-500x333.jpg",
+        "name": "Ferrari SF-26 British GP 2026 – Charles Leclerc Winner – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64041",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64044": {
       "name": "Ferrari SF-26 Italian GP 2026 Lewis Hamilton",
@@ -8603,7 +9056,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64044",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-italian-gp-2026-lewis-hamilton-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/09/LS64044-500x333.jpg",
+        "name": "Ferrari SF-26 Italian GP 2026 – Lewis Hamilton – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64044",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64045": {
       "name": "Ferrari SF-26 Italian GP 2026 -Charles Leclerc",
@@ -8614,7 +9078,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64045",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-italian-gp-2026-charles-leclerc-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/09/LS64045-500x333.jpg",
+        "name": "Ferrari SF-26 Italian GP 2026 – Charles Leclerc – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64045",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LS64046": {
       "name": "Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc",
@@ -8625,7 +9100,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LS64046",
-      "scale": "1/64"
+      "scale": "1/64",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-164/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/10/LSF1094-500x333.jpeg",
+        "name": "Ferrari SF-26 Singapore GP 2026 – Charles Leclerc 2nd Place – Scale 1:64",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LS64046",
+        "scale": "1/64",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1080": {
       "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
@@ -8636,7 +9122,18 @@
       "year": "2026",
       "availability": "Available",
       "product_number": "LSF1080",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-italy-gp-2025-charles-leclerc-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LSF1080-DS1-7-1200x800-1-500x333.jpg",
+        "name": "Ferrari SF-26 Australian GP 2026 – Charles Leclerc 3rd Place – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1080",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "shop-ferrari-LSF1081": {
       "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
@@ -8647,7 +9144,18 @@
       "year": "2026",
       "availability": "Available",
       "product_number": "LSF1081",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-chinese-gp-2026-lewis-hamilton-3rd-place-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/ferrari-sf-26-1-500x333.jpg",
+        "name": "Ferrari SF-26 Chinese GP 2026 – Lewis Hamilton 3rd Place – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1081",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "shop-ferrari-LSF1082": {
       "name": "Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc",
@@ -8658,7 +9166,18 @@
       "year": "2026",
       "availability": "Available",
       "product_number": "LSF1082",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-italy-gp-2025-charles-leclerc-scale-143-copy/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LSF1082-DS1-7-500x333.jpg",
+        "name": "FERRARI SF-26 JAPANESE GP 2026 – CHARLES LECLERC 3RD PLACE – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1082",
+        "scale": "1/43",
+        "availability": "Yes"
+      }
     },
     "shop-ferrari-LSF1083": {
       "name": "Ferrari SF-26 No.44 Japanese GP 2026 Lewis Hamilton",
@@ -8669,7 +9188,18 @@
       "year": "2026",
       "availability": "Available",
       "product_number": "LSF1083",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-japanese-gp-2026-lewis-hamilton-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LSF1083-500x333.jpg",
+        "name": "FERRARI SF-26 JAPANESE GP 2026 – LEWIS HAMILTON – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1083",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1084": {
       "name": "Ferrari SF-26 No.44 2nd Canadian GP 2026 Lewis Hamilton",
@@ -8680,7 +9210,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1084",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-japanese-gp-2026-lewis-hamilton-scale-143-2/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/05/ferrari-sf-26_01-500x333.jpg",
+        "name": "Ferrari SF-26 Canadian GP 2026 – Lewis Hamilton 2nd Place – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1084",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1085": {
       "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
@@ -8691,7 +9232,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1085",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-25-italy-gp-2025-charles-leclerc-scale-143-copy-2/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/05/ferrari-sf-26_01-1-500x333.jpg",
+        "name": "Ferrari SF-26 Canadian GP 2026 – Charles Leclerc – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1085",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1086": {
       "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
@@ -8702,7 +9254,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1086",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-canadian-gp-2026-lewis-hamilton-2nd-place-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LSF1086-500x333.jpg",
+        "name": "FERRARI SF-26 MONACO GP 2026 – LEWIS HAMILTON 2ND PLACE – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1086",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1087": {
       "name": "Ferrari SF-26 Catalunya GP 2026 - Lewis Hamilton Winner",
@@ -8713,7 +9276,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1087",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-catalunya-gp-2026-lewis-hamilton-winner-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LS64037-LSF1087-LS18F1086-LS1228-1-500x333.jpg",
+        "name": "Ferrari SF-26 Catalunya GP 2026 – Lewis Hamilton Winner – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1087",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1088": {
       "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
@@ -8724,7 +9298,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1088",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-british-gp-2026-charles-leclerc-winner-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/Ferrari-SF-26-leclerc-500x333.jpg",
+        "name": "Ferrari SF-26 British GP 2026 – Charles Leclerc Winner – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1088",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1089": {
       "name": "Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton",
@@ -8735,7 +9320,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1089",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-british-gp-2026-lewis-hamilton-3rd-place-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/Ferrari-SF-26-hamilton-500x333.jpg",
+        "name": "Ferrari SF-26 British GP 2026 – Lewis Hamilton 3rd Place – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1089",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1090": {
       "name": "Ferrari SF-26 No.16 2nd Belgian GP 2026 Charles Leclerc",
@@ -8746,7 +9342,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1090",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-belgium-gp-2026-charles-leclerc-2nd-place-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/LSF1090-LS18F1089-500x333.jpg",
+        "name": "Ferrari SF-26 Belgium GP 2026 – Charles Leclerc 2nd Place – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1090",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1091": {
       "name": "Ferrari SF-26 No.44 Belgian GP 2026 Lewis Hamilton",
@@ -8757,7 +9364,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1091",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-belgium-gp-2026-lewis-hamilton-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/07/LSF1091-LS18F1090-500x333.jpg",
+        "name": "Ferrari SF-26 Belgium GP 2026 – Lewis Hamilton – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1091",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1092": {
       "name": "Ferrari SF-26 No.44 Italian GP 2026 Lewis Hamilton",
@@ -8768,7 +9386,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1092",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-italian-gp-2026-lewis-hamilton-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/09/LSF1092-500x333.jpg",
+        "name": "Ferrari SF-26 Italian GP 2026 – Lewis Hamilton – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1092",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1093": {
       "name": "Ferrari SF-26 No.16 Italian GP 2026 Charles Leclerc",
@@ -8779,7 +9408,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1093",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-italian-gp-2026-charles-leclerc-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/09/LSF1093-500x333.jpg",
+        "name": "Ferrari SF-26 Italian GP 2026 – Charles Leclerc – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1093",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "shop-ferrari-LSF1094": {
       "name": "Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc",
@@ -8790,7 +9430,18 @@
       "year": "2026",
       "availability": "Pre-order",
       "product_number": "LSF1094",
-      "scale": "1/43"
+      "scale": "1/43",
+      "looksmart": {
+        "url": "https://looksmartmodels.com/product/ferrari-sf-26-singapore-gp-2026-charles-leclerc-2nd-place-scale-143/",
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/10/LSF1094-500x333.jpeg",
+        "name": "Ferrari SF-26 Singapore GP 2026 – Charles Leclerc 2nd Place – Scale 1:43",
+        "source": "looksmart",
+        "year": "2026",
+        "manufacturer": "Ferrari",
+        "product_number": "LSF1094",
+        "scale": "1/43",
+        "availability": "Future production"
+      }
     },
     "spark-12S054": {
       "source": "sparkmodel",
@@ -12431,10 +13082,67 @@
   },
   "changes": {
     "added": [
-      "bbr-bbrmin43222"
+      "looksmart-21488",
+      "looksmart-21490",
+      "looksmart-21491",
+      "looksmart-21493"
     ],
     "changed": [
-      "minichamps-minichamps-1660066"
+      "looksmart-19955",
+      "looksmart-19958",
+      "looksmart-19960",
+      "looksmart-19961",
+      "looksmart-19963",
+      "looksmart-20242",
+      "looksmart-20244",
+      "looksmart-20245",
+      "looksmart-20246",
+      "looksmart-20248",
+      "looksmart-20249",
+      "looksmart-20508",
+      "looksmart-20510",
+      "shop-ferrari-LS1228",
+      "shop-ferrari-LS1230",
+      "shop-ferrari-LS18F1080",
+      "shop-ferrari-LS18F1081",
+      "shop-ferrari-LS18F1082",
+      "shop-ferrari-LS18F1083",
+      "shop-ferrari-LS18F1084",
+      "shop-ferrari-LS18F1085",
+      "shop-ferrari-LS18F1086",
+      "shop-ferrari-LS18F1087",
+      "shop-ferrari-LS18F1088",
+      "shop-ferrari-LS18F1089",
+      "shop-ferrari-LS18F1090",
+      "shop-ferrari-LS18F1091",
+      "shop-ferrari-LS18F1092",
+      "shop-ferrari-LS18F1093",
+      "shop-ferrari-LS64031",
+      "shop-ferrari-LS64032",
+      "shop-ferrari-LS64033",
+      "shop-ferrari-LS64034",
+      "shop-ferrari-LS64035",
+      "shop-ferrari-LS64036",
+      "shop-ferrari-LS64037",
+      "shop-ferrari-LS64041",
+      "shop-ferrari-LS64044",
+      "shop-ferrari-LS64045",
+      "shop-ferrari-LS64046",
+      "shop-ferrari-LSF1080",
+      "shop-ferrari-LSF1081",
+      "shop-ferrari-LSF1082",
+      "shop-ferrari-LSF1083",
+      "shop-ferrari-LSF1084",
+      "shop-ferrari-LSF1085",
+      "shop-ferrari-LSF1086",
+      "shop-ferrari-LSF1087",
+      "shop-ferrari-LSF1088",
+      "shop-ferrari-LSF1089",
+      "shop-ferrari-LSF1090",
+      "shop-ferrari-LSF1091",
+      "shop-ferrari-LSF1092",
+      "shop-ferrari-LSF1093",
+      "shop-ferrari-LSF1094"
     ],
     "removed": []
   }

@@ -109,7 +109,8 @@ def compare_images(old, new, old_hashes, new_hashes):
     changed = unmatched_new[:replaced_count]
     added = unmatched_new[replaced_count:]
     # Put genuinely new or replaced pictures first; preserve the relative order of the rest.
-    priority = set(unmatched_new)
+    # Dual-source Ferrari galleries always keep the shop photos first.
+    priority = set() if new.get("looksmart") else set(unmatched_new)
     order = sorted(range(len(new_hashes)), key=lambda index: (index not in priority, index))
     moved = [{"from": before + 1, "to": order.index(after) + 1} for before, after in matched if before != order.index(after)]
     new["images"] = [new["images"][index] for index in order]
