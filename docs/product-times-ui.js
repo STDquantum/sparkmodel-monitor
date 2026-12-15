@@ -16,8 +16,6 @@ const ProductTimes=(()=>{
       card.querySelectorAll('[data-time-field]').forEach(row=>{row.querySelector('td').textContent=get(product)[row.dataset.timeField]||'无'});
     });
   }
-  const compare=(a,b,field,direction)=>{const x=get(a)[field]||'',y=get(b)[field]||'';return !x!==!y?(x?-1:1):x.localeCompare(y)*direction};
-  const sort=(list,by,order)=>{const direction=order==='desc'?-1:1;return [...list].sort((a,b)=>compare(a,b,by,direction)||(by==='shipped'?compare(a,b,'published',direction):0)||key(a).localeCompare(key(b),'zh-CN'))};
   const ready=Promise.resolve();
   const serialize=value=>'window.PRODUCT_TIMES='+JSON.stringify(value,null,2)+';\n';
   function parse(source){const match=source.replace(/^\uFEFF/,'').match(/^\s*window\.PRODUCT_TIMES\s*=\s*([\s\S]*?)\s*;?\s*$/);if(!match)throw Error('请选择 product-times.js 时间数据文件');const value=JSON.parse(match[1]);if(!value||Array.isArray(value)||typeof value!=='object')throw Error('时间数据格式错误');return value}
@@ -75,5 +73,5 @@ const ProductTimes=(()=>{
     });
     dialog.addEventListener('cancel',event=>{if(pendingSaves){event.preventDefault();closeEditor()}});
   });
-  return {get,rows,sort,ready,editButton:p=>editing?`<button type="button" data-edit-time="${escape(key(p))}" ${key(p)?'':'disabled'} style="margin-top:1rem;padding:.6rem;border-radius:.5rem;cursor:pointer">添加 / 修改时间</button>`:''};
+  return {get,rows,ready,editButton:p=>editing?`<button type="button" data-edit-time="${escape(key(p))}" ${key(p)?'':'disabled'} style="margin-top:1rem;padding:.6rem;border-radius:.5rem;cursor:pointer">添加 / 修改时间</button>`:''};
 })();

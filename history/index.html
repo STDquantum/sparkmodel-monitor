@@ -106,8 +106,9 @@ h2{margin:0 0 6px;font-size:23px}.event{background:white;border:1px solid #dee5e
         <div class="sort-row">
           <select id="sort" aria-label="排序方式">
             <option value="updated" selected>按更新时间排序</option>
-            <option value="gp">大奖赛排序</option>
+            <option value="gp">大奖赛排序</option><option value="similar">同款车型排序</option>
             <option value="team">车队排序</option>
+            <option value="brand">按厂商排序</option>
             <option value="name">商品名称排序</option>
             <option value="product-number">货号排序</option>
             <option value="scale">比例排序</option>
@@ -236,23 +237,32 @@ function restoreFilters(state){
 const scale=s=>String(s??'').replace(/^1\/0([258])$/, '1/$1');
 const esc=s=>scale(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const image=(rev,path)=>'/image?rev='+encodeURIComponent(rev)+'&path='+encodeURIComponent(path);
-const gpAliases=[['Preseason',/\bpre[- ]?season\b|\btesting\b|\bshakedown\b/i],['United States GP',/\bAUSTIN\s+GP\b/i],['Australian GP',/\b(?:Australia|Australian|AU|AUS)\s+GP\b/i],['Chinese GP',/\b(?:China|Chinese|CN)(?:\s+GP)?\s+(?:Sprint\s+Race|Sprint)\b|\b(?:China|Chinese|CN)\s+GP\b/i],['Japanese GP',/\b(?:Japan|Japanese)\s+GP\b/i],['Bahrain GP',/\bBahrain\s+GP\b/i],['Saudi Arabian GP',/\bSaudi(?: Arabian)?\s+GP\b/i],['Miami GP',/\bMiami\s+GP\b/i],['Emilia-Romagna GP',/\bEmilia[- ]Romagna\s+GP\b/i],['Monaco GP',/\bMonaco\s+GP\b/i],['Spanish GP',/\b(?:Spain|Spanish|Madrid)\s+GP\b/i],['Canadian GP',/\b(?:Canada|Canadian|CAN)\s+GP\b/i],['Austrian GP',/\b(?:Austria|Austrian)\s+GP\b/i],['British GP',/\b(?:Great Britain|British)\s+GP\b|\bSilverstone(?:\s+GP)?\b/i],['Belgian GP',/\b(?:Belgium|Belgian)\s+GP\b/i],['Hungarian GP',/\b(?:Hungary|Hungarian)\s+GP\b/i],['Dutch GP',/\b(?:Netherlands|Dutch)\s+GP\b|\bZandvoort(?:\s+GP)?\b/i],['Italian GP',/\b(?:Italy|Italian|Monza)\s+GP\b/i],['Azerbaijan GP',/\bAzerbaijan\s+GP\b/i],['Singapore GP',/\bSingapore\s+GP\b/i],['United States GP',/\b(?:United States|USA|US)\s+GP\b/i],['Mexico City GP',/\b(?:Mexico City|Mexico|Mexican)\s+GP\b/i],['São Paulo GP',/\b(?:São Paulo|Sao Paulo|Brazil|Brazilian)\s+GP\b/i],['Las Vegas GP',/\bLas Vegas\s+GP\b/i],['Qatar GP',/\bQatar\s+GP\b/i],['Abu Dhabi GP',/\bAbu Dhabi\s+GP\b/i],['Catalunya GP',/\b(?:Barcelona-)?Catalunya\s+GP\b/i]];
-const gpSchedules={'2025':['Preseason','Australian GP','Chinese GP','Japanese GP','Bahrain GP','Saudi Arabian GP','Miami GP','Emilia-Romagna GP','Monaco GP','Spanish GP','Canadian GP','Austrian GP','British GP','Belgian GP','Hungarian GP','Dutch GP','Italian GP','Azerbaijan GP','Singapore GP','United States GP','Mexico City GP','São Paulo GP','Las Vegas GP','Qatar GP','Abu Dhabi GP'],'2026':['Preseason','Australian GP','Chinese GP','Japanese GP','Miami GP','Canadian GP','Monaco GP','Catalunya GP','Austrian GP','British GP','Belgian GP','Hungarian GP','Dutch GP','Italian GP','Spanish GP','Azerbaijan GP','Bahrain GP','Singapore GP','United States GP','Mexico City GP','São Paulo GP','Las Vegas GP','Qatar GP','Abu Dhabi GP']};
+const gpSchedules=Object.fromEntries(Object.entries(F1Calendar.gpSchedules).map(([year,races])=>[year,races.map(([name])=>name)]));
 function entryYear(entry){return String((entry.name||'').match(/\b20\d{2}\b/)?.[0]||entry.year||'')}
 function entryTeam(entry){return F1Teams.teamOf(entry.name,entryYear(entry))}
-function entryGp(entry){const name=entry.name||'';if(entryYear(entry)==='2026'&&(String(entry.id||'').startsWith('minichamps-')||/Racing Bulls/i.test(name))&&/\b(?:Spain|Spanish)\s+GP\b/i.test(name))return 'Catalunya GP';return gpAliases.find(([,rule])=>rule.test(name))?.[0]||'OTHERS'}
+function entryGp(entry){return F1Calendar.gpOf(entry,entryYear(entry))}
 function entryBrand(entry){if(entry.brand)return entry.brand;const id=String(entry.id||'').toLowerCase(),url=String(entry.url||'').toLowerCase();if(id.startsWith('minichamps-')||url.includes('minichamps.de'))return 'Minichamps';if(id.startsWith('looksmart-')||url.includes('looksmartmodels.com'))return 'Looksmart';if(id.startsWith('spark-')||url.includes('sparkmodel'))return 'Spark';return '其他'}
-function compareUpdatedAt(a,b,descending){
-  const first=Date.parse(a.updated_at), second=Date.parse(b.updated_at);
-  if(!Number.isFinite(first))return Number.isFinite(second)?1:0;
-  if(!Number.isFinite(second))return -1;
-  return descending?second-first:first-second;
+function historySortValues(entry){
+  const year=entryYear(entry),round=(gpSchedules[year]||[]).indexOf(entryGp(entry));
+  return {
+    year,round:round<0?null:round,team:entryTeam(entry),brand:entryBrand(entry),
+    scale:entry.scale,number:entry.product_number,name:entry.name,
+    type:({added:0,changed:1,removed:2})[entry.type],updated:Date.parse(entry.updated_at)
+  };
 }
-function compareEntry(a,b,by){if(by==='gp'){const yearCompare=entryYear(a.entry).localeCompare(entryYear(b.entry));if(yearCompare)return yearCompare;const order=gpSchedules[entryYear(a.entry)]||[],aGp=entryGp(a.entry),bGp=entryGp(b.entry),aIndex=order.indexOf(aGp),bIndex=order.indexOf(bGp);return (aIndex<0?order.length:aIndex)-(bIndex<0?order.length:bIndex)||aGp.localeCompare(bGp,'zh-CN')}if(by==='team')return entryTeam(a.entry).localeCompare(entryTeam(b.entry),'zh-CN');if(by==='name')return (a.entry.name||'').localeCompare(b.entry.name||'','zh-CN');if(by==='product-number')return (a.entry.product_number||'').localeCompare(b.entry.product_number||'','zh-CN',{numeric:true});if(by==='scale')return Number(a.entry.scale?.split('/')[1]||0)-Number(b.entry.scale?.split('/')[1]||0);if(by==='type')return ({added:0,changed:1,removed:2}[a.entry.type]??3)-({added:0,changed:1,removed:2}[b.entry.type]??3);return a.index-b.index}
 
 function setupFilters(){const values=(id,arr)=>$(id).insertAdjacentHTML('beforeend',arr.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join(''));const unique=arr=>[...new Set(arr.filter(Boolean))];values('year-filter',unique(items.map(entryYear)).sort((a,b)=>Number(b)-Number(a)));values('brand-filter',unique(items.map(entryBrand)).sort((a,b)=>a.localeCompare(b,'zh-CN')));values('scale-filter',unique(items.map(x=>x.scale)).sort((a,b)=>Number(b.split('/')[1]||0)-Number(a.split('/')[1]||0)))}
 function rebuildGp(){const year=$('year-filter').value, el=$('gp-filter');if(!year){el.innerHTML='<option value="">先选择年份</option>';el.disabled=true;return}const available=new Set(items.filter(x=>entryYear(x)===year).map(entryGp)),schedule=gpSchedules[year]||[],ordered=[...schedule.filter(x=>available.has(x)),...[...available].filter(x=>x!=='OTHERS'&&!schedule.includes(x)).sort((a,b)=>a.localeCompare(b,'zh-CN')),...(available.has('OTHERS')?['OTHERS']:[])];el.innerHTML='<option value="">全部大奖赛</option>'+ordered.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join('');el.disabled=false}
-function refresh(initialCount=100){const q=$('search').value.trim().toLocaleLowerCase('zh-CN'), year=$('year-filter').value,team=$('team-filter').value,brand=$('brand-filter').value,gp=$('gp-filter').value,type=$('type-filter').value,scale=$('scale-filter').value,sort=$('sort').value,desc=$('sort-order').dataset.order==='desc';filtered=items.map((entry,index)=>({entry,index})).filter(({entry:x})=>(!q||(x.key+' '+x.search_text).toLocaleLowerCase('zh-CN').includes(q))&&(!year||entryYear(x)===year)&&(!team||entryTeam(x)===team)&&(!brand||entryBrand(x)===brand)&&(!gp||entryGp(x)===gp)&&(!type||x.type===type)&&(!scale||x.scale===scale)).sort((a,b)=>{if(sort==='updated')return compareUpdatedAt(a.entry,b.entry,desc)||a.index-b.index;const result=compareEntry(a,b,sort);return (desc?-result:result)||a.index-b.index}).map(x=>x.entry);shown=0;$('list').innerHTML='';$('count').textContent=`${filtered.length} 件商品`+(type?' · 按最新记录类型':'');more(initialCount)}
+function searchTerms(query){
+  return query.toLocaleLowerCase('zh-CN').split(/\s+/).filter(Boolean);
+}
+function matchesSearch(entry,terms){
+  if(!terms.length)return true;
+  const text=(entry.key+' '+entry.search_text).toLocaleLowerCase('zh-CN');
+  return terms.every(term=>terms.length>1&&/^20\d{2}$/.test(term)
+    ?entryYear(entry)===term:text.includes(term));
+}
+function refresh(initialCount=100){const terms=searchTerms($('search').value), year=$('year-filter').value,team=$('team-filter').value,brand=$('brand-filter').value,gp=$('gp-filter').value,type=$('type-filter').value,scale=$('scale-filter').value,sort=$('sort').value,desc=$('sort-order').dataset.order==='desc';filtered=F1Sort.sort(items.filter(x=>matchesSearch(x,terms)&&(!year||entryYear(x)===year)&&(!team||entryTeam(x)===team)&&(!brand||entryBrand(x)===brand)&&(!gp||entryGp(x)===gp)&&(!type||x.type===type)&&(!scale||x.scale===scale)),sort,desc,historySortValues);shown=0;$('list').innerHTML='';$('count').textContent=`${filtered.length} 件商品`+(type?' · 按最新记录类型':'');more(initialCount)}
 function more(count=100){
   const part=filtered.slice(shown,shown+count);
   $('list').insertAdjacentHTML('beforeend',part.map(entry=>{
@@ -295,7 +305,14 @@ $('clear-filters').onclick=()=>{
   setSortOrder('desc');
   applyFilters();
 };
-function fields(p){let out={};for(const [k,v] of Object.entries(p)){if(k==='images'||k==='properties')continue;out[k]=v}for(const [k,v] of Object.entries(p.properties||{}))out['properties.'+k]=v;return out}
+function fields(p){
+  const prefixes=(p.images||[]).map(path=>path.split(/[\\/]/).pop().replace(/\.[^.]+$/,'').replace(/-\d+$/,''));
+  const out={};
+  for(const [k,v] of Object.entries(p)){if(k==='images'||k==='properties')continue;out[k]=v}
+  for(const [k,v] of Object.entries(p.properties||{}))out['properties.'+k]=v;
+  out['本地文件名前缀']=[...new Set(prefixes)].join('、');
+  return out;
+}
 function val(v){return typeof v==='object'?JSON.stringify(v):String(v??'')}
 function fieldValue(key,value){
   const text=esc(val(value));
@@ -321,6 +338,12 @@ function picture(commit,path,status='',previousSource=''){
 function removedPictures(commit,paths){
   if(!paths.length)return '';
   return `<div class="muted">已移除的图片</div><div class="pictures">${paths.map(path=>picture(commit,path,'removed')).join('')}</div>`;
+}
+
+function formatCommitTime(value){
+  const time=Date.parse(value);
+  if(!Number.isFinite(time))return '时间未知';
+  return new Date(time+8*3600000).toISOString().slice(0,19).replace('T',' ');
 }
 
 async function select(key,restoring=false){
@@ -351,7 +374,7 @@ async function select(key,restoring=false){
   timeline.forEach(({event,previousEvent})=>{
     const appeared=!previousEvent?.products.length;
     const imageChanges=event.image_changes||[];
-    html+=`<section class="event"><h3><span class="tag">${esc(event.reason)}</span>${esc(event.date?event.date.replace('T',' '):'当前工作区')} <span class="muted">${esc(event.commit==='WORKTREE'?'未提交':event.commit.slice(0,8))}</span></h3>`;
+    html+=`<section class="event"><h3><span class="tag">${esc(event.reason)}</span>${esc(event.date?formatCommitTime(event.date):'当前工作区')} <span class="muted">${esc(event.commit==='WORKTREE'?'未提交':event.commit.slice(0,8))}</span></h3>`;
     if(!event.products.length){
       html+='<p class="muted">此版本的目录中没有该货号。</p>';
       html+=removedPictures(previousEvent?.commit,imageChanges.flatMap(change=>change.removed));
