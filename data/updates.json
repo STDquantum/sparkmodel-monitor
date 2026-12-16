@@ -1,6 +1,762 @@
 {
   "updates": [
     {
+      "date": "2026-12-16T14:26:59.776592+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "looksmart-19955",
+          "name": "Ferrari SF-25 Monaco GP 2025 - Charles Leclerc - 2nd Place",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-monaco-gp-2025-charles-leclerc-2nd-place/ls18f1075-de",
+          "product_number": "LS18F1075",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Model",
+              "before": "",
+              "after": "SF-25"
+            },
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/43/ac/b8/1791275254/b1fdd4917e7b4aaa974cf0864dd55821.webp?ts=1792037296",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/43/ac/b8/1791275254/b1fdd4917e7b4aaa974cf0864dd55821.webp?ts=1797411175"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-19960",
+          "name": "Ferrari SF-25 Miami GP 2025 - Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-charles-leclerc/lsf1076-de",
+          "product_number": "LSF1076",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Model",
+              "before": "",
+              "after": "SF-25"
+            },
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/75/de/9f/1791364397/906e6725975248e5b2aeae9184c999ee.webp?ts=1792037211",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/75/de/9f/1791364397/906e6725975248e5b2aeae9184c999ee.webp?ts=1797411177"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-19963",
+          "name": "Ferrari SF-25 Miami GP 2025 - Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-miami-gp-2025-lewis-hamilton/lsf1077-de",
+          "product_number": "LSF1077",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Model",
+              "before": "",
+              "after": "SF-25"
+            },
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/94/1e/09/1791364428/1ebb6f5bc7ce475e826b1c3d2557884d.webp?ts=1792037209",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/94/1e/09/1791364428/1ebb6f5bc7ce475e826b1c3d2557884d.webp?ts=1797411182"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-21488",
+          "name": "Ferrari SF-26 United States GP 2026 - Charles Leclerc 2nd Place",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place/ls18f1094-de",
+          "product_number": "LS18F1094",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/a3/6d/01/1797297127/d8fdaca3279140fc8c50cd3c54a02366.webp?ts=1797297153",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/a3/6d/01/1797297127/d8fdaca3279140fc8c50cd3c54a02366.webp?ts=1797410999"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-21490",
+          "name": "Ferrari SF-26 United States GP 2026 - Charles Leclerc 2nd Place",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-charles-leclerc-2nd-place/lsf1095-de",
+          "product_number": "LSF1095",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/ff/cf/c8/1797297143/c8038f0d5cfa4e9a908ba4d7929cff4e.webp?ts=1797297154",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/ff/cf/c8/1797297143/c8038f0d5cfa4e9a908ba4d7929cff4e.webp?ts=1797411007"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-21491",
+          "name": "Ferrari SF-26 United States GP 2026 - Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-lewis-hamilton/ls18f1095-de",
+          "product_number": "LS18F1095",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/60/37/0f/1797297138/13b7ad42a2584b74ac589b2214cbc42c.webp?ts=1797297154",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/60/37/0f/1797297138/13b7ad42a2584b74ac589b2214cbc42c.webp?ts=1797410999"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-21493",
+          "name": "Ferrari SF-26 United States GP 2026 - Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-united-states-gp-2026-lewis-hamilton/lsf1096-de",
+          "product_number": "LSF1096",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/44/3f/1b/1797297147/5cc9259f46c94637b7e202e5415994f8.webp?ts=1797297155",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/44/3f/1b/1797297147/5cc9259f46c94637b7e202e5415994f8.webp?ts=1797411008"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919bb187118a1ebe4ef6fffae08",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - LANDO NORRIS - CHINA GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919bb187118a1ebe4ef6fffae08?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530256504",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/0b/78/49/1796931160/00_530256504_01a26171.jpg?ts=1796931160",
+              "after": "https://www.minichamps.de/media/9e/7d/3e/1797408282/00_530256504.jpg?ts=1797408282"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-2.jpg",
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-3.jpg"
+            ],
+            "changed": [
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-2.jpg": "b8082b3407f61b1572f300e5b1f074e779bae27551e5a12d83eedb902fe4e4e4",
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-3.jpg": "b09c7d0e3f0aa4b97aa7641a3e7b96dd56bc38844772d8b86f3e1d323cf2b3f2",
+              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg": "a7edbc20abda9846e3e426c4fac488ce3819ff5be5614e076f47fc92de49c790"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1660027",
+          "name": "AUDI REVOLUT F1 TEAM R26 - GABRIEL BORTOLETO - SPAIN GP 2026",
+          "url": "https://www.minichamps.de/en/AUDI-REVOLUT-F1-TEAM-R26-GABRIEL-BORTOLETO-SPAIN-GP-2026/117260705",
+          "product_number": "117260705",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/ca/6c/e2/1797418891/00_117260705.jpg?ts=1797418891"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-minichamps-1660027-1.jpg",
+              "images/minichamps-minichamps-1660027-2.jpg",
+              "images/minichamps-minichamps-1660027-3.jpg",
+              "images/minichamps-minichamps-1660027-4.jpg",
+              "images/minichamps-minichamps-1660027-5.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-minichamps-1660027-1.jpg": "b0ebd0f6c947d7247bae240435a2bca91c89cb5a0798a698bf84a0e16cfba54d",
+              "images/minichamps-minichamps-1660027-2.jpg": "52625466a2fa11e62196d0d5f8a003497da6b852afcf2d551a637db6ded83397",
+              "images/minichamps-minichamps-1660027-3.jpg": "e591ba9ab48496ca4370437e12916b891080e4f2fdf7d4431ba91aba770a156c",
+              "images/minichamps-minichamps-1660027-4.jpg": "44fb6cbc36916305790a00368b1c5cdbe3767800012c6c364a890ba0799cd32f",
+              "images/minichamps-minichamps-1660027-5.jpg": "6d5725ae6e2a5ba9ad65ac2eec3c2bf8b01492d64504e2d7ff32d07cb49c6c31"
+            }
+          },
+          "image_counts": {
+            "added": 5,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1668693",
+          "name": "CADILLAC FORMULA 1 TEAM MAC-26 - SERGIO PEREZ - PRE-SEASON TEST BAHRAIN 2026",
+          "url": "https://www.minichamps.de/en/CADILLAC-FORMULA-1-TEAM-MAC-26-SERGIO-PEREZ-PRE-SEASON-TEST-BAHRAIN-2026/117269911",
+          "product_number": "117269911",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/ae/2a/1b/1797416784/00_117269911.jpg?ts=1797416784"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-minichamps-1668693-1.jpg",
+              "images/minichamps-minichamps-1668693-2.jpg",
+              "images/minichamps-minichamps-1668693-3.jpg",
+              "images/minichamps-minichamps-1668693-4.jpg",
+              "images/minichamps-minichamps-1668693-5.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-minichamps-1668693-1.jpg": "21349374f2711e43f2a23caf27f0f0c4ad59b42d7c65d2941b5afebb81ce3bad",
+              "images/minichamps-minichamps-1668693-2.jpg": "560f5fdbafb0b71a7899801189f4b3f2a478abb87bc94205012cb675f65ef08f",
+              "images/minichamps-minichamps-1668693-3.jpg": "4c21f49898305fb7660fcbb22cdefeda6b9e482b6f4ea6f573888aff02755e81",
+              "images/minichamps-minichamps-1668693-4.jpg": "8d25a9af427db921ca1beb993787ec14a0f362a7f60c86b2e8d787dcf3405798",
+              "images/minichamps-minichamps-1668693-5.jpg": "a811ab28cc540329af2be83b18b6322c1679a42662df3a4ce0470e9eb7034c48"
+            }
+          },
+          "image_counts": {
+            "added": 5,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1093",
+          "name": "Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-2nd-singapore-gp-2026-charles-leclerc/ls18f1093-de",
+          "product_number": "LS18F1093",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/af/31/80/1792206849/e2138248d6004c1086d0ea5ac0f60f64.webp?ts=1794377409",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/af/31/80/1792206849/e2138248d6004c1086d0ea5ac0f60f64.webp?ts=1797410998"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "shop-ferrari-LS18F1097",
+          "name": "Ferrari SF-26 Mexican GP 2026 - Lewis Hamilton 2nd Place",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-mexican-gp-2026-lewis-hamilton-2nd-place/ls18f1097-de",
+          "product_number": "LS18F1097",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1097-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1097-1.webp": "0545dc0ed836e76208e0192e4ea3e27d3134395d3d44ffd2fa3049394659add0"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS64046",
+          "name": "Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-2nd-singapore-gp-2026-charles-leclerc/ls64046-de",
+          "product_number": "LS64046",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/4c/ac/8f/1792206858/8369e7f492034212b5ff839c02ea4486.webp?ts=1794377444",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/4c/ac/8f/1792206858/8369e7f492034212b5ff839c02ea4486.webp?ts=1797411003"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1094",
+          "name": "Ferrari SF-26 No.16 2nd Singapore GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-2nd-singapore-gp-2026-charles-leclerc/lsf1094-de",
+          "product_number": "LSF1094",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/c0/c4/12/1792206854/634bcbd89b9049f09abfb06edaf06aba.webp?ts=1794377466",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/c0/c4/12/1792206854/634bcbd89b9049f09abfb06edaf06aba.webp?ts=1797411005"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "shop-ferrari-LSF1097",
+          "name": "Ferrari SF-26 Mexican GP 2026 - Lewis Hamilton 2nd Place",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-mexican-gp-2026-lewis-hamilton-2nd-place/lsf1097-de",
+          "product_number": "LSF1097",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1097-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1097-1.webp": "0545dc0ed836e76208e0192e4ea3e27d3134395d3d44ffd2fa3049394659add0"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S080",
+          "name": "McLaren MCL39 No.4 McLaren Formula 1 Team\nWinner British GP 2025 \nLando Norris",
+          "url": "https://www.sparkmodel.com/products/d7edb004-d77e-4b4d-8723-89ea6377fdca",
+          "product_number": "64S080",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Coming soon"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S086",
+          "name": "Racing Bulls VCARB 02 No.30 Visa Cash App Racing Bulls Formula One Team\nUS GP 2025\nLiam Lawson",
+          "url": "https://www.sparkmodel.com/products/96b3b9b5-9138-45f6-90ac-020cf7f6e93c",
+          "product_number": "64S086",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Coming soon"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S098",
+          "name": "Oracle Red Bull Racing RB21 No.1 & No.22 Abu Dhabi GP 2025\nMax Verstappen & Yuki Tsunoda\nありがとう、ユウキ Thank You, Yuki",
+          "url": "https://www.sparkmodel.com/products/fa0f545f-0765-4bce-97ad-55926636eb6d",
+          "product_number": "64S098",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Coming soon"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9364",
+          "name": "Mercedes-AMG PETRONAS F1 Team W17 No.63 4th Japanese GP 2026 \nGeorge Russell\n(With figurine)",
+          "url": "https://www.sparkmodel.com/products/9ce375c7-33c3-496a-a6c3-4ec3f9b62e1e",
+          "product_number": "S9364",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9374",
+          "name": "Cadillac Formula 1 Team MAC-26 No.11 Australian GP 2026 \nSergio Perez\nWith pit board",
+          "url": "https://www.sparkmodel.com/products/64b10d69-0aec-4d91-864b-15a56a8d709b",
+          "product_number": "S9374",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Coming soon"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9374-1.webp",
+              "images/spark-S9374-2.webp",
+              "images/spark-S9374-3.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 4
+              },
+              {
+                "from": 2,
+                "to": 5
+              },
+              {
+                "from": 3,
+                "to": 6
+              },
+              {
+                "from": 4,
+                "to": 7
+              },
+              {
+                "from": 5,
+                "to": 8
+              },
+              {
+                "from": 6,
+                "to": 9
+              },
+              {
+                "from": 7,
+                "to": 10
+              },
+              {
+                "from": 8,
+                "to": 11
+              },
+              {
+                "from": 9,
+                "to": 12
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9374-1.webp": "157778845c92f3a12c548834a543cb4e1dba2dd585adabed9ebdd7c689f0b892",
+              "images/spark-S9374-2.webp": "e2f617ca5304d37ddc6b8631cadce3e10edd3dcc8fda49dd9c47a95370d827bf",
+              "images/spark-S9374-3.webp": "34f110bf95c3f15bfe526eaa21cff4bcebbd0f71464fb960330c2992dbd03b49"
+            }
+          },
+          "image_counts": {
+            "added": 3,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9375",
+          "name": "Cadillac Formula 1 Team MAC-26 No.77 Australian GP 2026 \nValtteri Bottas\nWith pit board",
+          "url": "https://www.sparkmodel.com/products/a7da3da9-91c8-49d4-8197-afe5531910c5",
+          "product_number": "S9375",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Coming soon"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9375-2.webp",
+              "images/spark-S9375-3.webp",
+              "images/spark-S9375-4.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 4
+              },
+              {
+                "from": 2,
+                "to": 5
+              },
+              {
+                "from": 3,
+                "to": 6
+              },
+              {
+                "from": 4,
+                "to": 7
+              },
+              {
+                "from": 5,
+                "to": 8
+              },
+              {
+                "from": 6,
+                "to": 9
+              },
+              {
+                "from": 7,
+                "to": 10
+              },
+              {
+                "from": 8,
+                "to": 11
+              },
+              {
+                "from": 9,
+                "to": 12
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9375-2.webp": "2f763ebc8f9b48333b11d7000808cdc8e1dedb21bca14106387a953eb91ab556",
+              "images/spark-S9375-3.webp": "71670b8c50bd6878fa681f241660672b70093fa1395ac37143775daec2d75a77",
+              "images/spark-S9375-4.webp": "8fc37e515fb9017bdca3effeb48598e6ba6bcc99533b8c4be762acd238f70a86"
+            }
+          },
+          "image_counts": {
+            "added": 3,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9630",
+          "name": "Mercedes-AMG PETRONAS F1 Team F1 W16 E Performance No.63 Winner Singapore GP 2025 \nGeorge Russell",
+          "url": "https://www.sparkmodel.com/products/208cb255-1183-40e9-8370-7368a5a746ab",
+          "product_number": "S9630",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "In development",
+              "after": "Coming soon"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9630-2.webp",
+              "images/spark-S9630-3.webp",
+              "images/spark-S9630-4.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 4
+              },
+              {
+                "from": 2,
+                "to": 5
+              },
+              {
+                "from": 3,
+                "to": 6
+              },
+              {
+                "from": 4,
+                "to": 7
+              },
+              {
+                "from": 5,
+                "to": 8
+              },
+              {
+                "from": 6,
+                "to": 9
+              },
+              {
+                "from": 7,
+                "to": 10
+              },
+              {
+                "from": 8,
+                "to": 11
+              },
+              {
+                "from": 9,
+                "to": 12
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9630-2.webp": "839596a4e85a7a95acc1bee67e384717863f946ccb870b509abe971b344bf1e4",
+              "images/spark-S9630-3.webp": "afbb35fe9f3234ef0e02273a2fc000fa9b36c4840e213905e56099012540e716",
+              "images/spark-S9630-4.webp": "e6b1f22a3e06cecefd886125e0be1e3c5430384ff632bb6594e1b8ab82e0b2ea"
+            }
+          },
+          "image_counts": {
+            "added": 3,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-16T03:12:55.524801+00:00",
       "entries": [
         {
@@ -2805,14 +3561,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 2,
-            "hashes": {
-              "images/minichamps-019a8919bb187118a1ebe4ef6fffae08-1.jpg": "b9eab02c1a757503169fd609944b58b869d1dce7ca0563c3c177529d4d9d7b1c"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -7999,32 +8751,11 @@
             }
           ],
           "images": {
-            "added": [
-              "images/spark-S9374-4.webp",
-              "images/spark-S9374-5.webp",
-              "images/spark-S9374-6.webp",
-              "images/spark-S9374-7.webp",
-              "images/spark-S9374-8.webp",
-              "images/spark-S9374-9.webp"
-            ],
-            "changed": [
-              "images/spark-S9374-1.webp",
-              "images/spark-S9374-2.webp",
-              "images/spark-S9374-3.webp"
-            ],
+            "added": [],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9374-4.webp": "20022666f15b1b879354b6e981add7b88af2dc5fcccf2a2b49a074a4f08a4060",
-              "images/spark-S9374-5.webp": "3cbacc370d041c8c485e1d735f3da90203b3303cc8f4831339673fbe6f1f7525",
-              "images/spark-S9374-6.webp": "a9ea5255835479b3131f3cb9b5a4a9e0269add7e6237a6ab0e2cd05a256c28c6",
-              "images/spark-S9374-7.webp": "68b323744d80f3fa63a5b378a3bb12d03bd0312f7c513d6333c100cf8d8ac24c",
-              "images/spark-S9374-8.webp": "7c978ee599420d13c48641ff27054d30df03bde3969a1a78e417653ce8faede0",
-              "images/spark-S9374-9.webp": "d2fa222c71266a99027932495b6e793a87f005a797230cec7b6a2db17c027dce",
-              "images/spark-S9374-1.webp": "bb86b61465350c4c5f7c1e87c970fbc887461ac7d5a929637a507fd88b94ea64",
-              "images/spark-S9374-2.webp": "11b0f7abfb3050e0974bee53c04a67473a023568f5c0b3ccec039d2e1bc340ad",
-              "images/spark-S9374-3.webp": "7a5cab668e4213299387968bdb67bf1ccbbd40df207d6f3517c645984f5fa924"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 6,
@@ -8046,31 +8777,14 @@
             }
           ],
           "images": {
-            "added": [
-              "images/spark-S9375-4.webp",
-              "images/spark-S9375-5.webp",
-              "images/spark-S9375-6.webp",
-              "images/spark-S9375-7.webp",
-              "images/spark-S9375-8.webp",
-              "images/spark-S9375-9.webp"
-            ],
+            "added": [],
             "changed": [
-              "images/spark-S9375-1.webp",
-              "images/spark-S9375-2.webp",
-              "images/spark-S9375-3.webp"
+              "images/spark-S9375-1.webp"
             ],
             "moved": [],
             "removed_count": 0,
             "hashes": {
-              "images/spark-S9375-4.webp": "c491dd24064dca6908cd105e23483a7cbb0c504207ac39cd1c230f8bc9fd530c",
-              "images/spark-S9375-5.webp": "2d5322aad1491d072bfb13681e9fe5b34a0d01678a743c1b4e52672fd471bac1",
-              "images/spark-S9375-6.webp": "a6f0ce9c79b0e2410390421bc6adb53ad13be604a74c0e007522d87ec6d17d85",
-              "images/spark-S9375-7.webp": "a0b4f2393577b9015c58302d1093ecc50d4c2e71fdf73073b22d7955a1e41d30",
-              "images/spark-S9375-8.webp": "cd37c1ede9fe9a674da8d82235301f6ccb302b101843aca3c852401195d6aa77",
-              "images/spark-S9375-9.webp": "8e19c77904611542a55a9ee80d6e93805ac539aab6cdc4cd5c854e7497e8c975",
-              "images/spark-S9375-1.webp": "dca64fc550da47656fb0dac167522676b8bfcfc670555f28d5f1fcea2ea6b0c0",
-              "images/spark-S9375-2.webp": "f6b2beb15feae008b0227e3f68986ef462a2e67409136da1476521a28c5f4820",
-              "images/spark-S9375-3.webp": "bfe0baa0f0ffae156e17c45c33781a3a09f10daaf296b04439a6f4be456be78a"
+              "images/spark-S9375-1.webp": "dca64fc550da47656fb0dac167522676b8bfcfc670555f28d5f1fcea2ea6b0c0"
             }
           },
           "image_counts": {
@@ -13572,31 +14286,14 @@
             }
           ],
           "images": {
-            "added": [
-              "images/spark-S9630-4.webp",
-              "images/spark-S9630-5.webp",
-              "images/spark-S9630-6.webp",
-              "images/spark-S9630-7.webp",
-              "images/spark-S9630-8.webp",
-              "images/spark-S9630-9.webp"
-            ],
+            "added": [],
             "changed": [
-              "images/spark-S9630-1.webp",
-              "images/spark-S9630-2.webp",
-              "images/spark-S9630-3.webp"
+              "images/spark-S9630-1.webp"
             ],
             "moved": [],
             "removed_count": 0,
             "hashes": {
-              "images/spark-S9630-4.webp": "1cd793c9aea6ec341b8032c39d161c420d6494730734eaa64ca2ec3b0aa1cabb",
-              "images/spark-S9630-5.webp": "f575dec2c9eda5ee767fc906c9900a6a9227c207c48badf365d4d10a6a90744f",
-              "images/spark-S9630-6.webp": "18284e4ac9b41e3884592b370ce143986c09dda3d05da8fe2fa3a46728206e74",
-              "images/spark-S9630-7.webp": "58c891902d875b75fff71b556e06e541499caa68bc62d8abcbf8c77822c79235",
-              "images/spark-S9630-8.webp": "060e63e3a3cbbdfc1afd599c0bccd977cfdc574593fd68bf60b14440964dfa55",
-              "images/spark-S9630-9.webp": "90529109b6329a30acde8f91ed730cf03b5f64f1d9f253def24bab31eccfc2a7",
-              "images/spark-S9630-1.webp": "ea5181e1dca64df18c5aed2aa28942fa2fdcb77b529e704060ce7887d43c7cdb",
-              "images/spark-S9630-2.webp": "8223adef209c3436c0a83de5516039137d03cd3a640508730c78a2ddaa886784",
-              "images/spark-S9630-3.webp": "d8596d163f1a807c73bf720a030893b81c9407e04b0a124bd437487305684d3a"
+              "images/spark-S9630-1.webp": "ea5181e1dca64df18c5aed2aa28942fa2fdcb77b529e704060ce7887d43c7cdb"
             }
           },
           "image_counts": {
