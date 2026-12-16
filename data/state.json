@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-16T14:26:47.250247+00:00",
+  "updated_at": "2026-12-16T16:38:15.627168+00:00",
   "total": 1073,
   "items": {
     "bbr-bbr1229c16": {
@@ -2050,9 +2050,9 @@
       "year": "2025",
       "model": "W16",
       "image_url": "https://bucket.carmodel.com/images/310-228/194275_1-1.webp",
-      "availability": "Available",
+      "availability": "Catalogue",
       "release": "",
-      "price": "23.70"
+      "price": "24.95"
     },
     "burago-194276": {
       "product_id": "burago-194276",
@@ -2664,9 +2664,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "MAC-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203611.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203611-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203612": {
@@ -2679,9 +2679,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "MAC-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203612.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203612_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203613": {
@@ -2754,9 +2754,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "A526",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203617.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203617-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203618": {
@@ -2769,9 +2769,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "A526",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203618.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203618_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203619": {
@@ -2784,9 +2784,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "RB22",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203619.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203619_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203620": {
@@ -2799,9 +2799,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "RB22",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203620.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203620_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203621": {
@@ -2814,9 +2814,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "W17",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203621.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203621_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203622": {
@@ -2829,9 +2829,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "W17",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203622-1.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203622_1-2.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203623": {
@@ -2844,9 +2844,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "MCL40",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203623.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203623-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203624": {
@@ -2859,9 +2859,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "MCL40",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203624.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203624_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203625": {
@@ -2874,9 +2874,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "SF-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203625.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203625_1-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203626": {
@@ -2889,9 +2889,9 @@
       "scale": "1/64",
       "year": "2026",
       "model": "SF-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203626.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203626_1-2.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203627": {
@@ -2904,9 +2904,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "FW48",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203627.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203627-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203628": {
@@ -2919,9 +2919,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "FW48",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203628.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203628-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203630": {
@@ -2934,9 +2934,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "FW48",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203630.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203630-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203631": {
@@ -2949,9 +2949,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "FW48",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203631.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203631-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203632": {
@@ -3024,9 +3024,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MAC-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203637.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203637-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203638": {
@@ -3039,9 +3039,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MAC-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203638.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203638-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203640": {
@@ -3054,9 +3054,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MAC-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203640.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203640-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203641": {
@@ -3069,9 +3069,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MAC-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203641.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203641-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203642": {
@@ -3084,9 +3084,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "VCARB-03",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203642.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203642-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203643": {
@@ -3099,9 +3099,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "VCARB-03",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203643.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203643-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203645": {
@@ -3114,9 +3114,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "VCARB-03",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203645.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203645-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203646": {
@@ -3129,9 +3129,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "VCARB-03",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203646.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203646-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203647": {
@@ -3144,9 +3144,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "AMR26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203647.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203647-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203648": {
@@ -3159,9 +3159,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "AMR26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203648.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203648-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203650": {
@@ -3174,9 +3174,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "AMR26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203650.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203650-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203651": {
@@ -3189,9 +3189,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "AMR26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203651.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203651-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203652": {
@@ -3204,9 +3204,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MCL40",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203652.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203652-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203653": {
@@ -3219,9 +3219,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MCL40",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203653.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203653-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203655": {
@@ -3234,9 +3234,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MCL40",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203655.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203655-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203656": {
@@ -3249,9 +3249,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "MCL40",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203656.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203656-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203657": {
@@ -3264,9 +3264,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "W17",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203657.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203657-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203658": {
@@ -3279,9 +3279,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "W17",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203658-1.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203658-2.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203660": {
@@ -3294,9 +3294,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "W17",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203660.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203660-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203661": {
@@ -3309,9 +3309,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "W17",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203661-1.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203661-2.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203662": {
@@ -3324,9 +3324,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "RB22",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203662.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203662-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203663": {
@@ -3339,9 +3339,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "RB22",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203663.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203663-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203665": {
@@ -3354,9 +3354,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "RB22",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203665.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203665-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203666": {
@@ -3369,9 +3369,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "RB22",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203666.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203666-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203667": {
@@ -3384,9 +3384,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "A526",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203667.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203667-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203668": {
@@ -3399,9 +3399,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "A526",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203668.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203668-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203670": {
@@ -3414,9 +3414,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "A526",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203670.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203670-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203671": {
@@ -3429,9 +3429,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "A526",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203671.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203671-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203672": {
@@ -3444,9 +3444,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "SF-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203672.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203672-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203673": {
@@ -3459,9 +3459,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "SF-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203673.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203673-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "9.85"
     },
     "burago-203675": {
@@ -3474,9 +3474,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "SF-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203675.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203675-1.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203676": {
@@ -3489,9 +3489,9 @@
       "scale": "1/43",
       "year": "2026",
       "model": "SF-26",
-      "image_url": "https://bucket.carmodel.com/images/310-228/203676.webp",
+      "image_url": "https://bucket.carmodel.com/images/310-228/203676-3.webp",
       "availability": "Coming soon",
-      "release": "Available within quarter 4/2026",
+      "release": "",
       "price": "20.65"
     },
     "burago-203677": {
@@ -4279,8 +4279,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "FERRARI CHARLES LECLERC - F1 SF-26 TEAM SCUDERIA FERRARI HP SF26 N 16 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-26864-kit/1-24/ferrari/charles-leclerc-f1-sf-26-team-scuderia-ferrari-hp-sf26-n-16-season-2026/206648",
-      "product_number": "18-26864-KIT",
+      "url": "https://www.carmodel.com/burago/18-26862-kit/1-24/ferrari/charles-leclerc-f1-sf-26-team-scuderia-ferrari-hp-sf26-n-16-season-2026/206648",
+      "product_number": "18-26862-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "SF-26",
@@ -4294,8 +4294,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "FERRARI LEWIS HAMILTON - F1 SF-26 TEAM SCUDERIA FERRARI HP SF26 N 44 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-26865-kit/1-24/ferrari/lewis-hamilton-f1-sf-26-team-scuderia-ferrari-hp-sf26-n-44-season-2026/206649",
-      "product_number": "18-26865-KIT",
+      "url": "https://www.carmodel.com/burago/18-26863-kit/1-24/ferrari/lewis-hamilton-f1-sf-26-team-scuderia-ferrari-hp-sf26-n-44-season-2026/206649",
+      "product_number": "18-26863-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "SF-26",
@@ -4309,8 +4309,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "RED BULL ISACK HADJAR - F1 RB22 TEAM ORACLE RED BULL RACING N 6 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28544-kit/1-24/red-bull/isack-hadjar-f1-rb22-team-oracle-red-bull-racing-n-6-season-2026/206650",
-      "product_number": "18-28544-KIT",
+      "url": "https://www.carmodel.com/burago/18-28542-kit/1-24/red-bull/isack-hadjar-f1-rb22-team-oracle-red-bull-racing-n-6-season-2026/206650",
+      "product_number": "18-28542-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "RB22",
@@ -4324,8 +4324,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "RED BULL MAX VERSTAPPEN - F1 RB22 TEAM ORACLE RED BULL RACING N 3 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28543-kit/1-24/red-bull/max-verstappen-f1-rb22-team-oracle-red-bull-racing-n-3-season-2026/206651",
-      "product_number": "18-28543-KIT",
+      "url": "https://www.carmodel.com/burago/18-28541-kit/1-24/red-bull/max-verstappen-f1-rb22-team-oracle-red-bull-racing-n-3-season-2026/206651",
+      "product_number": "18-28541-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "RB22",
@@ -4339,8 +4339,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "MERCEDES GP GEORGE RUSSELL - F1 W17E PERFORMANCE TEAM AMG PETRONAS N 63 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28539-kit/1-24/mercedes-gp/george-russell-f1-w17e-performance-team-amg-petronas-n-63-season-2026/206652",
-      "product_number": "18-28539-KIT",
+      "url": "https://www.carmodel.com/burago/18-28537-kit/1-24/mercedes-gp/george-russell-f1-w17e-performance-team-amg-petronas-n-63-season-2026/206652",
+      "product_number": "18-28537-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "W17",
@@ -4369,8 +4369,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "McLAREN LANDO NORRIS - F1 MCL40 TEAM McLAREN MASTERCARD N 1 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28535-kit/1-24/mclaren/lando-norris-f1-mcl40-team-mclaren-mastercard-n-1-season-2026/206654",
-      "product_number": "18-28535-KIT",
+      "url": "https://www.carmodel.com/burago/18-28533-kit/1-24/mclaren/lando-norris-f1-mcl40-team-mclaren-mastercard-n-1-season-2026/206654",
+      "product_number": "18-28533-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "MCL40",
@@ -4384,8 +4384,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "McLAREN OSCAR PIASTRI - F1 MCL40 TEAM McLAREN MASTERCARD N 81 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28536-kit/1-24/mclaren/oscar-piastri-f1-mcl40-team-mclaren-mastercard-n-81-season-2026/206655",
-      "product_number": "18-28536-KIT",
+      "url": "https://www.carmodel.com/burago/18-28534-kit/1-24/mclaren/oscar-piastri-f1-mcl40-team-mclaren-mastercard-n-81-season-2026/206655",
+      "product_number": "18-28534-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "MCL40",
@@ -4399,8 +4399,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "CADILLAC VALTTERI BOTTAS - F1 MAC-26 TEAM CADILLAC N 77 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28532-kit/1-24/cadillac/valtteri-bottas-f1-mac-26-team-cadillac-n-77-season-2026/206656",
-      "product_number": "18-28532-KIT",
+      "url": "https://www.carmodel.com/burago/18-28530-kit/1-24/cadillac/valtteri-bottas-f1-mac-26-team-cadillac-n-77-season-2026/206656",
+      "product_number": "18-28530-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "MAC-26",
@@ -4414,8 +4414,8 @@
       "source": "carmodel",
       "manufacturer": "Burago",
       "name": "CADILLAC SERGIO PEREZ - F1 MAC-26 TEAM CADILLAC N 11 SEASON 2026",
-      "url": "https://www.carmodel.com/burago/18-28531-kit/1-24/cadillac/sergio-perez-f1-mac-26-team-cadillac-n-11-season-2026/206657",
-      "product_number": "18-28531-KIT",
+      "url": "https://www.carmodel.com/burago/18-28529-kit/1-24/cadillac/sergio-perez-f1-mac-26-team-cadillac-n-11-season-2026/206657",
+      "product_number": "18-28529-KIT",
       "scale": "1/24",
       "year": "2026",
       "model": "MAC-26",
@@ -13162,31 +13162,57 @@
     }
   },
   "changes": {
-    "added": [
-      "shop-ferrari-LS18F1097",
-      "shop-ferrari-LSF1097"
-    ],
+    "added": [],
     "changed": [
-      "looksmart-19955",
-      "looksmart-19960",
-      "looksmart-19963",
-      "looksmart-21488",
-      "looksmart-21490",
-      "looksmart-21491",
-      "looksmart-21493",
-      "minichamps-019a8919bb187118a1ebe4ef6fffae08",
-      "minichamps-minichamps-1660027",
-      "minichamps-minichamps-1668693",
-      "shop-ferrari-LS18F1093",
-      "shop-ferrari-LS64046",
-      "shop-ferrari-LSF1094",
-      "spark-64S080",
-      "spark-64S086",
-      "spark-64S098",
-      "spark-S9364",
-      "spark-S9374",
-      "spark-S9375",
-      "spark-S9630"
+      "burago-194275",
+      "burago-203611",
+      "burago-203612",
+      "burago-203617",
+      "burago-203618",
+      "burago-203619",
+      "burago-203620",
+      "burago-203621",
+      "burago-203622",
+      "burago-203623",
+      "burago-203624",
+      "burago-203625",
+      "burago-203626",
+      "burago-203627",
+      "burago-203628",
+      "burago-203630",
+      "burago-203631",
+      "burago-203637",
+      "burago-203638",
+      "burago-203640",
+      "burago-203641",
+      "burago-203642",
+      "burago-203643",
+      "burago-203645",
+      "burago-203646",
+      "burago-203647",
+      "burago-203648",
+      "burago-203650",
+      "burago-203651",
+      "burago-203652",
+      "burago-203653",
+      "burago-203655",
+      "burago-203656",
+      "burago-203657",
+      "burago-203658",
+      "burago-203660",
+      "burago-203661",
+      "burago-203662",
+      "burago-203663",
+      "burago-203665",
+      "burago-203666",
+      "burago-203667",
+      "burago-203668",
+      "burago-203670",
+      "burago-203671",
+      "burago-203672",
+      "burago-203673",
+      "burago-203675",
+      "burago-203676"
     ],
     "removed": []
   }

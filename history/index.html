@@ -130,7 +130,8 @@ h2{margin:0 0 6px;font-size:23px}.event{background:white;border:1px solid #dee5e
         <select id="type-filter" aria-label="更新类型" title="按商品最新一条历史记录筛选">
           <option value="">全部更新类型</option>
           <option value="added">新增商品</option>
-          <option value="changed">商品更新</option>
+          <option value="images">图片更新</option>
+          <option value="changed">字段更新</option>
           <option value="removed">商品下架</option>
         </select>
         <select id="scale-filter" aria-label="比例"><option value="">全部比例</option></select>
@@ -293,7 +294,7 @@ function matchesSearch(entry,terms){
   return terms.every(term=>terms.length>1&&/^20\d{2}$/.test(term)
     ?entryYear(entry)===term:text.includes(term));
 }
-function refresh(initialCount=100){const terms=searchTerms($('search').value), year=$('year-filter').value,team=$('team-filter').value,brand=$('brand-filter').value,gp=$('gp-filter').value,type=$('type-filter').value,scale=$('scale-filter').value,sort=$('sort').value,desc=$('sort-order').dataset.order==='desc';filtered=F1Sort.sort(items.filter(x=>matchesSearch(x,terms)&&(!year||entryYear(x)===year)&&(!team||entryTeam(x)===team)&&(!brand||entryBrand(x)===brand)&&(!gp||entryGp(x)===gp)&&(!type||x.type===type)&&(!scale||x.scale===scale)),sort,desc,historySortValues);shown=0;$('list').innerHTML='';$('count').textContent=`${filtered.length} 件商品`+(type?' · 按最新记录类型':'');more(initialCount)}
+function refresh(initialCount=100){const terms=searchTerms($('search').value), year=$('year-filter').value,team=$('team-filter').value,brand=$('brand-filter').value,gp=$('gp-filter').value,type=$('type-filter').value,scale=$('scale-filter').value,sort=$('sort').value,desc=$('sort-order').dataset.order==='desc';filtered=F1Sort.sort(items.filter(x=>matchesSearch(x,terms)&&(!year||entryYear(x)===year)&&(!team||entryTeam(x)===team)&&(!brand||entryBrand(x)===brand)&&(!gp||entryGp(x)===gp)&&(type==='images'?x.image_updated:!type||x.type===type)&&(!scale||x.scale===scale)),sort,desc,historySortValues);shown=0;$('list').innerHTML='';$('count').textContent=`${filtered.length} 件商品`+(type?' · 按最新记录类型':'');more(initialCount)}
 function more(count=100){
   const part=filtered.slice(shown,shown+count);
   $('list').insertAdjacentHTML('beforeend',part.map(entry=>{

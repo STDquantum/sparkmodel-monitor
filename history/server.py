@@ -59,11 +59,11 @@ def image_blob_ids(event):
     return hashes
 
 
-def history_with_image_changes(events):
+def history_with_image_changes(events, lookup=image_blob_ids):
     previous_products, previous_hashes = [], {}
     for event in events:
         products = event['products']
-        hashes = image_blob_ids(event)
+        hashes = lookup(event)
         changes = []
         pairs = products if products else previous_products
         for index, product in enumerate(pairs):
@@ -84,6 +84,41 @@ def history_with_image_changes(events):
                             'removed': [old_paths[i] for i in removed[replaced:]]})
         yield {**event, 'image_changes': changes}
         previous_products, previous_hashes = products, hashes
+
+def latest_type(events):
+    if not events[-1]['products']:
+        return 'removed'
+    return 'changed' if len(events) > 1 and events[-2]['products'] else 'added'
+
+
+def index_image_updates(histories):
+    pairs = {k: events[-2:] for k, events in histories.items() if latest_type(events) == 'changed'
+             and ('image_updated' not in events[-1] or events[-1]['commit'] == 'WORKTREE')}
+    if not pairs:
+        return False
+    # Resolve all committed images in one Git process, including same-path replacements.
+    refs = sorted({(event['commit'], path) for pair in pairs.values() for event in pair
+                   if event['commit'] != 'WORKTREE' for product in event['products']
+                   for path in product.get('images', []) if valid_image_path(path)
+                   and '\n' not in path and '\r' not in path})
+    requests = ''.join(f'{commit}:docs/{path}\n' for commit, path in refs)
+    rows = subprocess.check_output(['git', 'cat-file', '--batch-check'], cwd=ROOT,
+                                   input=requests.encode('utf-8')).splitlines()
+    hashes = defaultdict(dict)
+    for (commit, path), row in zip(refs, rows):
+        parts = row.split()
+        if len(parts) == 3 and parts[1] == b'blob':
+            hashes[commit][path] = parts[0]
+
+    def lookup(event):
+        return image_blob_ids(event) if event['commit'] == 'WORKTREE' else hashes[event['commit']]
+
+    for pair in pairs.values():
+        _, last = history_with_image_changes(pair, lookup)
+        pair[-1]['image_updated'] = any(c['replaced'] or c['added'] or c['removed']
+                                        for c in last['image_changes'])
+    return True
+
 
 def number(p):
     return str((p.get('properties') or {}).get('Product number') or '').strip()
@@ -140,6 +175,8 @@ def build(head):
         try:
             cached = json.loads(CACHE.read_text(encoding='utf-8'))
             if cached.get('format') == 6 and cached.get('head') == head and cached.get('stamp') == stamp:
+                if index_image_updates(cached['histories']):
+                    save_cache(cached)
                 return cached
         except (ValueError, OSError):
             pass
@@ -185,8 +222,13 @@ def build(head):
         if old != new:
             histories[k].append({'commit': 'WORKTREE', 'date': '', 'products': new or [], 'reason': '本地变更' if new else '本地移除'})
     data = {'format': 6, 'commits': lines, 'last_snapshot': prior_commit, 'head': head, 'stamp': stamp, 'snapshots': len(lines), 'histories': histories}
-    CACHE.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    index_image_updates(histories)
+    save_cache(data)
     return data
+
+
+def save_cache(data):
+    CACHE.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 
 DATA = None
 DATA_LOCK = threading.Lock()
@@ -213,7 +255,7 @@ class Handler(BaseHTTPRequestHandler):
                 last = events[-1]; latest = next((e for e in reversed(events) if e['products']), last)
                 p = latest['products'][0] if latest['products'] else {}
                 properties = p.get('properties') or {}
-                items.append({'key': k, 'id': p.get('id', ''), 'name': p.get('name', ''), 'url': p.get('url', ''), 'brand': p.get('brand', ''), 'year': properties.get('Year', ''), 'scale': properties.get('Scale', ''), 'product_number': k, 'type': 'removed' if not last['products'] else 'added' if last['reason'] == '出现' else 'changed', 'search_text': json.dumps([e['products'] for e in events], ensure_ascii=False), 'count': len(events), 'removed': not bool(last['products']), 'date': latest['date'], 'updated_at': last['date'], 'image': (p.get('images') or [''])[0], 'commit': latest['commit'], 'duplicates': len(latest['products'])})
+                items.append({'key': k, 'id': p.get('id', ''), 'name': p.get('name', ''), 'url': p.get('url', ''), 'brand': p.get('brand', ''), 'year': properties.get('Year', ''), 'scale': properties.get('Scale', ''), 'product_number': k, 'type': latest_type(events), 'image_updated': last.get('image_updated', False), 'search_text': json.dumps([e['products'] for e in events], ensure_ascii=False), 'count': len(events), 'removed': not bool(last['products']), 'date': latest['date'], 'updated_at': last['date'], 'image': (p.get('images') or [''])[0], 'commit': latest['commit'], 'duplicates': len(latest['products'])})
             self.send(json.dumps({'items': items, 'snapshots': data['snapshots'], 'head': data['head']}, ensure_ascii=False).encode())
         elif u.path == '/api/history':
             k = parse_qs(u.query).get('key', [''])[0]
