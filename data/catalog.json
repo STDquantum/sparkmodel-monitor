@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:43:49.829801+00:00",
+  "generated_at": "2026-12-16T22:19:44.363697+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -23431,7 +23431,9 @@
       "images": [
         "images/shop-ferrari-LS64032-1.webp",
         "images/shop-ferrari-LS64032-2.webp",
-        "images/shop-ferrari-LS64032-3.webp"
+        "images/shop-ferrari-LS64032-3.webp",
+        "images/looksmart-LS64032-1.jpg",
+        "images/looksmart-LS64032-2.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -23451,8 +23453,11 @@
       "availability": "Pre-order",
       "looksmart": {
         "url": "https://looksmartmodels.com/product/ferrari-sf-26-chinese-gp-2026-lewis-hamilton-3rd-place-scale-164/",
-        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/ferrari-sf-26-LSF1081-500x333.png",
-        "images": []
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/ferrari-sf26_01-500x333.jpg",
+        "images": [
+          "images/looksmart-LS64032-1.jpg",
+          "images/looksmart-LS64032-2.jpg"
+        ]
       }
     },
     {
@@ -23462,7 +23467,9 @@
       "images": [
         "images/shop-ferrari-LS64033-1.webp",
         "images/shop-ferrari-LS64033-2.webp",
-        "images/shop-ferrari-LS64033-3.webp"
+        "images/shop-ferrari-LS64033-3.webp",
+        "images/looksmart-LS64033-1.jpg",
+        "images/looksmart-LS64033-2.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -23482,8 +23489,11 @@
       "availability": "Pre-order",
       "looksmart": {
         "url": "https://looksmartmodels.com/product/ferrari-sf-26-japanese-gp-2026-charles-leclerc-3rd-place-scale-164/",
-        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LSF1082-500x333.jpg",
-        "images": []
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/ferrari-sf26_01-1-500x333.jpg",
+        "images": [
+          "images/looksmart-LS64033-1.jpg",
+          "images/looksmart-LS64033-2.jpg"
+        ]
       }
     },
     {

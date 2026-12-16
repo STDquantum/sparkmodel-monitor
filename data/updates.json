@@ -1,6 +1,63 @@
 {
   "updates": [
     {
+      "date": "2026-12-16T22:19:44.363697+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS64032",
+          "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.44-3rd-chinese-gp-2026-lewis-hamilton/ls64032-de",
+          "product_number": "LS64032",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS64032-1.jpg",
+              "images/looksmart-LS64032-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS64032-1.jpg": "7fecf21f95412d2c09566e8fc535ee13a2c848eaf1c5e50f455d9fe9e9a3625d",
+              "images/looksmart-LS64032-2.jpg": "53322c88583af6215d15b0091580891cf5fff2466a1fede5a0c7da32a22e72b6"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS64033",
+          "name": "Ferrari SF-26 No.16 3rd Japanese GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-3rd-japanese-gp-2026-charles-leclerc/ls64033-de",
+          "product_number": "LS64033",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS64033-1.jpg",
+              "images/looksmart-LS64033-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS64033-1.jpg": "44c975d18c6ab6def159e5cca4446ba4cccf1aa5e4a81862944dc950589ec7b0",
+              "images/looksmart-LS64033-2.jpg": "e5a30a0dc6f66b3bda3eb71fed3c091c1c47739d974369795446e1bbee718d5d"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-16T16:43:49.829801+00:00",
       "entries": [
         {
