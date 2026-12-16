@@ -1,6 +1,306 @@
 {
   "updates": [
     {
+      "date": "2026-12-16T03:12:55.524801+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-019a8919b9da704b9258d7e7c8052159",
+          "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - AUSTRALIAN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019a8919b9da704b9258d7e7c8052159?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "530256481",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/f5/82/d6/1796931159/00_530256481_01a26171.jpg?ts=1796931159",
+              "after": "https://www.minichamps.de/media/fe/00/59/1797334722/00_530256481.jpg?ts=1797334722"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-2.jpg",
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-3.jpg"
+            ],
+            "changed": [
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-2.jpg": "b8c759ebab0fafa1e97aceaf3e48f881f7a52ee99c7f96509d320d8420223e41",
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-3.jpg": "94c5ca12bf9d6ffb26167b52136df4e3bce39110e281d90ec665349fc9869847",
+              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg": "2f14de106afb82a82dba19051588016f2561e5333e18d75fb29f81b07a23feac"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019ef970b01873e68b4203b72cdb5098",
+          "name": "FERRARI SF-25 - CHARLES LECLERC - ITALIAN GP 2025 W/DRIVER FIGURINE",
+          "url": "https://www.minichamps.de/en/detail/019ef970b01873e68b4203b72cdb5098?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "BBR252116",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/6f/5c/fb/1797327014/00_BBR252116.jpg?ts=1797327014"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-1.jpg",
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-2.jpg",
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-3.jpg",
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-4.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-1.jpg": "0e902520a32ace248ec64b107e93b1ddfc306658dbbe7042352f349491815c06",
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-2.jpg": "8a2b984d89394d2c3634678599894fbe0e96074f07889a58bd0094c39e5d911b",
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-3.jpg": "1a9ebd2e3edbcb31791b5402c944d401245698f2ea9aacff5c39808db72b6201",
+              "images/minichamps-019ef970b01873e68b4203b72cdb5098-4.jpg": "8460ae435787777570c6fdf1697351694c5025cfec87d06bd4b5dd44ff7166b7"
+            }
+          },
+          "image_counts": {
+            "added": 4,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-019ef970b0ae70989b0997fcdaa3020a",
+          "name": "FERRARI SF-25 - LEWIS HAMILTON - ITALIAN GP 2025 W/DRIVER FIGURINE",
+          "url": "https://www.minichamps.de/en/detail/019ef970b0ae70989b0997fcdaa3020a?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "BBR252144",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/41/11/20/1797327536/00_BBR252144.jpg?ts=1797327536"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-1.jpg",
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-2.jpg",
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-3.jpg",
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-4.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-1.jpg": "2a484496cf365a16346b5647ad9a91d06af9cd1c586bb270b1bf80c9593c3d17",
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-2.jpg": "2e66ebbc4fdea51e5a4873c2db0897ba112ebae7573f4b720ce9f2e28566c6e3",
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-3.jpg": "dca51698d341dce1f766b08f0a9e2db4b2a6b5be7eb0f29ef53f15d19ac8ba87",
+              "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-4.jpg": "843a5de02ccaf5bda088be6190300cbc2eca3be2d3f1cce6d0cce5ac7c9daaaa"
+            }
+          },
+          "image_counts": {
+            "added": 4,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661367",
+          "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-JAPANESE-GP-2026/530266604",
+          "product_number": "530266604",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/89/93/c6/1796931162/00_530266604_01a26171.jpg?ts=1796931162",
+              "after": "https://www.minichamps.de/media/f4/22/42/1797333297/00_530266604.jpg?ts=1797333297"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-minichamps-1661367-2.jpg"
+            ],
+            "changed": [
+              "images/minichamps-minichamps-1661367-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-minichamps-1661367-2.jpg": "49c23c0047d566e70071c3e6d6f81d217bab9a53a01add9f86daf3602c2898ea",
+              "images/minichamps-minichamps-1661367-1.jpg": "c34d531c5fcbe3a0f2d0c6f825184d0d9afb9209016554db5a8e07660466c7d0"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661368",
+          "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/530266681",
+          "product_number": "530266681",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://www.minichamps.de/media/e8/db/52/1796931163/00_530266681_01a26171.jpg?ts=1796931163",
+              "after": "https://www.minichamps.de/media/a1/92/fd/1797333606/00_530266681.jpg?ts=1797333606"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-minichamps-1661368-2.jpg"
+            ],
+            "changed": [
+              "images/minichamps-minichamps-1661368-1.jpg"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-minichamps-1661368-2.jpg": "a83815fe499e2d2d81c9e9121eb571e8f8ab6d4a68db6ea9ae7c2ec3f9f1c3df",
+              "images/minichamps-minichamps-1661368-1.jpg": "2608b086aeb9cee0a65f0cde17717a5e470e7758087e3495b1dcdea600f588a4"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1087",
+          "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-winner-british-gp-2026-charles-leclerc/ls18f1087-de",
+          "product_number": "LS18F1087",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/48/50/2a/1784563145/32a2fa45497a42898e1396e6a0e18406.webp?ts=1794377403",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9a/71/3d/1797390247/cfa00d31e13e473b912d43f785955eef.webp?ts=1797390247"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1087-2.webp",
+              "images/shop-ferrari-LS18F1087-3.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LS18F1087-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1087-2.webp": "86d47314ee28fd9f44ba36875315ee118da96bdb2efdbc8ad0ec8a960ba6ff18",
+              "images/shop-ferrari-LS18F1087-3.webp": "239624dec8b71c37d773d4d9639a8f5ac56892708e18a806730ce40325871bee",
+              "images/shop-ferrari-LS18F1087-1.webp": "834567e548c3655d90934537b13fb269f9541fc6eb0c91de97fdc5f1d69d9935"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1088",
+          "name": "Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-3rd-british-gp-2026-lewis-hamilton/ls18f1088-de",
+          "product_number": "LS18F1088",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/f8/83/73/1784563148/ba8620194ace4589910fd36d2abc3d95.webp?ts=1794377405",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/9a/53/0a/1797390308/04b9778fe62c40d98137d6e083667c02.webp?ts=1797390310"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS18F1088-2.webp",
+              "images/shop-ferrari-LS18F1088-3.webp"
+            ],
+            "changed": [
+              "images/shop-ferrari-LS18F1088-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS18F1088-2.webp": "5e7c4c85298b59d4e56fcedc3d8476c836a5aeaca20755e75223a78199aee165",
+              "images/shop-ferrari-LS18F1088-3.webp": "ec09da37fb20439d67e98e3592f4be5f3f9e316d88cf7f308bf914bd0cce6aa5",
+              "images/shop-ferrari-LS18F1088-1.webp": "94d0aca7fb2f85af7e190a1750034700124a80712a6c32b48ca4202220dcc2fa"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1111",
+          "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\n3rd Dutch GP 2025\nIsack Hadjar\n(With pit board)",
+          "url": "https://www.sparkmodel.com/products/d6ac4b2d-1d45-4971-b111-0f78c03b8df7",
+          "product_number": "18S1111",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": null,
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/2f63bc1f-6de4-4b73-a88e-88c2c226532a.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-18S1111-1.webp",
+              "images/spark-18S1111-2.webp",
+              "images/spark-18S1111-3.webp",
+              "images/spark-18S1111-4.webp",
+              "images/spark-18S1111-5.webp",
+              "images/spark-18S1111-6.webp",
+              "images/spark-18S1111-7.webp",
+              "images/spark-18S1111-8.webp",
+              "images/spark-18S1111-9.webp",
+              "images/spark-18S1111-10.webp",
+              "images/spark-18S1111-11.webp",
+              "images/spark-18S1111-12.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-18S1111-1.webp": "832c92529cf4960af49086361c3cea31d1278858227ede1e0c56d1992483c0ae",
+              "images/spark-18S1111-2.webp": "38664e3ee7c00074fbe5df36d919db2c479290459768501cca024a0d277caa3f",
+              "images/spark-18S1111-3.webp": "25b8baa20c8460d2a449712bded018557984e3d397c31754170b91cfb74eb56c",
+              "images/spark-18S1111-4.webp": "505a9ece93f22998be33643bcf38fbf6a1935ebae20eacd88cdbbe86cc1d364e",
+              "images/spark-18S1111-5.webp": "132ca3063923a89d17ee7dad2a8897824cebb94e6349bdb00fa5400bb5db9709",
+              "images/spark-18S1111-6.webp": "ab259d8ebbe7bc7e4a0869ebcc82ce7bbdf82f91c65fb647421fea9fe523f289",
+              "images/spark-18S1111-7.webp": "a748889dd80dde96da6ef6d6ad039558d1d5561ac2597b44f049c6428fa4bd76",
+              "images/spark-18S1111-8.webp": "f94d15c1f921413ad6a58dcc3faf7ba5f4472df596a8960ddc51a933aa020e3b",
+              "images/spark-18S1111-9.webp": "d79fb116e3128ea22fd13b4156468bcce77db12aeb69475b7e8ad2ade2cc5c30",
+              "images/spark-18S1111-10.webp": "0f178ac381fc0817304cae948dc5b2a3271e4318b5a0c7528bcec6193e32bc58",
+              "images/spark-18S1111-11.webp": "01b3a59d718522ff5f13a1703d9a6496cc70849d2f93416c556ac622ad095d76",
+              "images/spark-18S1111-12.webp": "27a5e0339f9278804c9c2ed9a3da4120baba6fd18457972647e6899529496fc3"
+            }
+          },
+          "image_counts": {
+            "added": 12,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-15T07:38:32.535337+00:00",
       "entries": [
         {
@@ -2479,14 +2779,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg": "86da385a245ac691a439f281fbaa9581d6541fbc29491cbf2bb8dbe1b1558fc4"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -2923,14 +3219,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-minichamps-1661367-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 1,
-            "hashes": {
-              "images/minichamps-minichamps-1661367-1.jpg": "38169c971f6153d79aaaade71ce5f155cc1118aba2ee5f591d23aa1d7a3841b6"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,
@@ -2953,14 +3245,10 @@
           ],
           "images": {
             "added": [],
-            "changed": [
-              "images/minichamps-minichamps-1661368-1.jpg"
-            ],
+            "changed": [],
             "moved": [],
             "removed_count": 1,
-            "hashes": {
-              "images/minichamps-minichamps-1661368-1.jpg": "967cc4aa69088434338bd4099fdb41c570553fe9578f1621fba47de9b30ef2ee"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 0,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:38:32.535337+00:00",
+  "generated_at": "2026-12-16T03:12:55.524801+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -14175,7 +14175,9 @@
       "name": "MCLAREN FORMULA 1 TEAM MCL39 - OSCAR PIASTRI - AUSTRALIAN GP 2025",
       "url": "https://www.minichamps.de/en/detail/019a8919b9da704b9258d7e7c8052159?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
       "images": [
-        "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg"
+        "images/minichamps-019a8919b9da704b9258d7e7c8052159-1.jpg",
+        "images/minichamps-019a8919b9da704b9258d7e7c8052159-2.jpg",
+        "images/minichamps-019a8919b9da704b9258d7e7c8052159-3.jpg"
       ],
       "properties": {
         "Year": "2025",
@@ -15246,7 +15248,12 @@
       "id": "minichamps-019ef970b01873e68b4203b72cdb5098",
       "name": "FERRARI SF-25 - CHARLES LECLERC - ITALIAN GP 2025 W/DRIVER FIGURINE",
       "url": "https://www.minichamps.de/en/detail/019ef970b01873e68b4203b72cdb5098?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
-      "images": [],
+      "images": [
+        "images/minichamps-019ef970b01873e68b4203b72cdb5098-1.jpg",
+        "images/minichamps-019ef970b01873e68b4203b72cdb5098-2.jpg",
+        "images/minichamps-019ef970b01873e68b4203b72cdb5098-3.jpg",
+        "images/minichamps-019ef970b01873e68b4203b72cdb5098-4.jpg"
+      ],
       "properties": {
         "Year": "2025",
         "Product number": "BBR252116",
@@ -15271,7 +15278,12 @@
       "id": "minichamps-019ef970b0ae70989b0997fcdaa3020a",
       "name": "FERRARI SF-25 - LEWIS HAMILTON - ITALIAN GP 2025 W/DRIVER FIGURINE",
       "url": "https://www.minichamps.de/en/detail/019ef970b0ae70989b0997fcdaa3020a?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
-      "images": [],
+      "images": [
+        "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-1.jpg",
+        "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-2.jpg",
+        "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-3.jpg",
+        "images/minichamps-019ef970b0ae70989b0997fcdaa3020a-4.jpg"
+      ],
       "properties": {
         "Year": "2025",
         "Product number": "BBR252144",
@@ -20486,7 +20498,8 @@
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-LANDO-NORRIS-JAPANESE-GP-2026/530266604",
       "images": [
-        "images/minichamps-minichamps-1661367-1.jpg"
+        "images/minichamps-minichamps-1661367-1.jpg",
+        "images/minichamps-minichamps-1661367-2.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -20513,7 +20526,8 @@
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - OSCAR PIASTRI - JAPANESE GP 2026",
       "url": "https://www.minichamps.de/en/MCLAREN-MASTERCARD-F1-TEAM-MCL40-OSCAR-PIASTRI-JAPANESE-GP-2026/530266681",
       "images": [
-        "images/minichamps-minichamps-1661368-1.jpg"
+        "images/minichamps-minichamps-1661368-1.jpg",
+        "images/minichamps-minichamps-1661368-2.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -23161,7 +23175,9 @@
       "name": "Ferrari SF-26 No.16 Winner British GP 2026 Charles Leclerc",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-winner-british-gp-2026-charles-leclerc/ls18f1087-de",
       "images": [
-        "images/shop-ferrari-LS18F1087-1.webp"
+        "images/shop-ferrari-LS18F1087-1.webp",
+        "images/shop-ferrari-LS18F1087-2.webp",
+        "images/shop-ferrari-LS18F1087-3.webp"
       ],
       "properties": {
         "Year": "2026",
@@ -23190,7 +23206,9 @@
       "name": "Ferrari SF-26 No.44 3rd British GP 2026 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-3rd-british-gp-2026-lewis-hamilton/ls18f1088-de",
       "images": [
-        "images/shop-ferrari-LS18F1088-1.webp"
+        "images/shop-ferrari-LS18F1088-1.webp",
+        "images/shop-ferrari-LS18F1088-2.webp",
+        "images/shop-ferrari-LS18F1088-3.webp"
       ],
       "properties": {
         "Year": "2026",
@@ -24737,7 +24755,20 @@
       "id": "spark-18S1111",
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\n3rd Dutch GP 2025\nIsack Hadjar\n(With pit board)",
       "url": "https://www.sparkmodel.com/products/d6ac4b2d-1d45-4971-b111-0f78c03b8df7",
-      "images": [],
+      "images": [
+        "images/spark-18S1111-1.webp",
+        "images/spark-18S1111-2.webp",
+        "images/spark-18S1111-3.webp",
+        "images/spark-18S1111-4.webp",
+        "images/spark-18S1111-5.webp",
+        "images/spark-18S1111-6.webp",
+        "images/spark-18S1111-7.webp",
+        "images/spark-18S1111-8.webp",
+        "images/spark-18S1111-9.webp",
+        "images/spark-18S1111-10.webp",
+        "images/spark-18S1111-11.webp",
+        "images/spark-18S1111-12.webp"
+      ],
       "properties": {
         "Manufacturer": "Racing Bulls",
         "Model": "VCARB 02",
