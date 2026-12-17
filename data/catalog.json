@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:42:08.028120+00:00",
+  "generated_at": "2026-12-17T23:33:37.769226+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -20947,7 +20947,7 @@
         "Product number": "640260312",
         "Scale": "1/64",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "sold out",
+        "Availability": "in stock",
         "Brand": "MERCEDES-BENZ",
         "Driver": "ANTONELLI, KIMI",
         "Material": "DIECAST",
@@ -20961,7 +20961,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Sold out"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1661385",
@@ -21106,7 +21106,7 @@
         "Product number": "640260387",
         "Scale": "1/64",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "sold out",
+        "Availability": "in stock",
         "Brand": "HAAS",
         "Driver": "BEARMAN, OLIVER",
         "Material": "DIECAST",
@@ -21120,7 +21120,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Sold out"
+      "availability": "Available"
     },
     {
       "id": "minichamps-minichamps-1661430",

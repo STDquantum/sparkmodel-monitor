@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-17T15:42:00.719972+00:00",
+  "updated_at": "2026-12-17T23:33:31.740675+00:00",
   "total": 1073,
   "items": {
     "bbr-bbr1229c16": {
@@ -7893,7 +7893,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Sold out"
+      "availability": "Available"
     },
     "minichamps-minichamps-1661385": {
       "name": "ASTON MARTIN ARAMCO F1 TEAM AMR26 - FERNANDO ALONSO - JAPANESE GP 2026",
@@ -7949,7 +7949,7 @@
       "source": "minichamps",
       "manufacturer": "Minichamps",
       "year": "2026",
-      "availability": "Sold out"
+      "availability": "Available"
     },
     "minichamps-minichamps-1661430": {
       "name": "MCLAREN MASTERCARD F1 TEAM MCL40 - LANDO NORRIS - SHAKEDOWN 2026",
@@ -13166,10 +13166,8 @@
   "changes": {
     "added": [],
     "changed": [
-      "minichamps-019ef970be70708e81308ab66c6869f5",
-      "minichamps-minichamps-1665896",
-      "shop-ferrari-LS18F1085",
-      "spark-64S095"
+      "minichamps-minichamps-1661384",
+      "minichamps-minichamps-1661390"
     ],
     "removed": []
   }

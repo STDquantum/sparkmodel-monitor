@@ -1,6 +1,73 @@
 {
   "updates": [
     {
+      "date": "2026-12-17T23:33:37.769226+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661384",
+          "name": "MERCEDES-AMG PETRONAS F1 TEAM W17 - KIMI ANTONELLI - WINNER JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/MERCEDES-AMG-PETRONAS-F1-TEAM-W17-KIMI-ANTONELLI-WINNER-JAPANESE-GP-2026/640260312",
+          "product_number": "640260312",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "sold out",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1661390",
+          "name": "TGR HAAS F1 TEAM VF-26 - OLIVER BEARMAN - JAPANESE GP 2026",
+          "url": "https://www.minichamps.de/en/TGR-HAAS-F1-TEAM-VF-26-OLIVER-BEARMAN-JAPANESE-GP-2026/640260387",
+          "product_number": "640260387",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            },
+            {
+              "field": "Availability",
+              "before": "sold out",
+              "after": "in stock"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-17T15:42:08.028120+00:00",
       "entries": [
         {
