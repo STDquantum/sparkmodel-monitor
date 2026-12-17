@@ -1,6 +1,137 @@
 {
   "updates": [
     {
+      "date": "2026-12-17T15:42:08.028120+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "minichamps-019ef970be70708e81308ab66c6869f5",
+          "name": "ORACLE RED BULL RACING RB21 - MAX VERSTAPPEN - WINNER AUSTIN GP 2025",
+          "url": "https://www.minichamps.de/en/detail/019ef970be70708e81308ab66c6869f5?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
+          "product_number": "117251901",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/98/d1/13/1797506391/00_117251901.jpg?ts=1797506391"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-1.jpg",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-2.jpg",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-3.jpg",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-4.jpg",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-5.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-1.jpg": "4bfdc5ed400a8a6fb4bcd5f6369f6786d7690c7efea4a4b351f00bc45ac1a61e",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-2.jpg": "409a723f1fa2c4892189ddf337a6361d005feaadf0c2e0eea28fe05f46143852",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-3.jpg": "0866a0662970a15580588c8bc28e6db51fa250b0741169869f6d5862750d47f4",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-4.jpg": "544167430ea16e2b1038684f0ccaf2915d54b6ac2ac749b1f3f6bc1e0660a37e",
+              "images/minichamps-019ef970be70708e81308ab66c6869f5-5.jpg": "310e212ad76de11b4829bd4cdd2b64f4587bc20733444177a58c8802b1803dff"
+            }
+          },
+          "image_counts": {
+            "added": 5,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "minichamps-minichamps-1665896",
+          "name": "ORACLE RED BULL RACING RB22 - MAX VERSTAPPEN - 3RD PLACE CANADA GP 2026",
+          "url": "https://www.minichamps.de/en/ORACLE-RED-BULL-RACING-RB22-MAX-VERSTAPPEN-3RD-PLACE-CANADA-GP-2026/417260503",
+          "product_number": "417260503",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "",
+              "after": "https://www.minichamps.de/media/c4/c9/ba/1797502011/00_417260503.jpg?ts=1797502011"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/minichamps-minichamps-1665896-1.jpg",
+              "images/minichamps-minichamps-1665896-2.jpg",
+              "images/minichamps-minichamps-1665896-3.jpg",
+              "images/minichamps-minichamps-1665896-4.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/minichamps-minichamps-1665896-1.jpg": "b52fac8ff0a098058d5808f73f48c99cb9288c1b04610d8effe7e2b205ddf9cd",
+              "images/minichamps-minichamps-1665896-2.jpg": "20b27e6781ec62c6b7d507e5dc4e173a2e30a22a90730dc46ea58202b4e71ce5",
+              "images/minichamps-minichamps-1665896-3.jpg": "e7c078e749e88f4e04914eef28d21d9476525eb1941cdc035f95dbda3971fa3d",
+              "images/minichamps-minichamps-1665896-4.jpg": "2c1a5583b57f2dd9846ffb7f937b332c31fd7d267999d662892da5936e30f2b1"
+            }
+          },
+          "image_counts": {
+            "added": 4,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1085",
+          "name": "Ferrari SF-26 No.44 2nd Monaco GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-2nd-monaco-gp-2026-lewis-hamilton/ls18f1085-de",
+          "product_number": "LS18F1085",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/looksmart-LS18F1085-1.jpg",
+              "images/looksmart-LS18F1085-2.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/looksmart-LS18F1085-1.jpg": "6fc2f981d8f7dae580808692b9081a1570a1f6063fb54f16cdf3a6e04575aa4f",
+              "images/looksmart-LS18F1085-2.jpg": "fc4445fdec5dfce1ebdd3d8a7acafaef02b5d7d2556cd250391ff211d3677e20"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S095",
+          "name": "Red Bull Racing RB21 No.1 Oracle Red Bull Racing\nWinner US GP 2025\nMax Verstappen",
+          "url": "https://www.sparkmodel.com/products/7aa018c0-e9cd-41c7-ac13-a5a67427ca54",
+          "product_number": "64S095",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": null,
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/20647516-1f85-4cbb-8692-949b74002058.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-17T08:54:12.713103+00:00",
       "entries": [
         {

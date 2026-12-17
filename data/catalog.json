@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:54:12.713103+00:00",
+  "generated_at": "2026-12-17T15:42:08.028120+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -15675,7 +15675,13 @@
       "id": "minichamps-019ef970be70708e81308ab66c6869f5",
       "name": "ORACLE RED BULL RACING RB21 - MAX VERSTAPPEN - WINNER AUSTIN GP 2025",
       "url": "https://www.minichamps.de/en/detail/019ef970be70708e81308ab66c6869f5?referrerCategoryId=019eabdcae5d7487a3c0099c336f2286",
-      "images": [],
+      "images": [
+        "images/minichamps-019ef970be70708e81308ab66c6869f5-1.jpg",
+        "images/minichamps-019ef970be70708e81308ab66c6869f5-2.jpg",
+        "images/minichamps-019ef970be70708e81308ab66c6869f5-3.jpg",
+        "images/minichamps-019ef970be70708e81308ab66c6869f5-4.jpg",
+        "images/minichamps-019ef970be70708e81308ab66c6869f5-5.jpg"
+      ],
       "properties": {
         "Year": "2025",
         "Product number": "117251901",
@@ -21223,7 +21229,12 @@
       "id": "minichamps-minichamps-1665896",
       "name": "ORACLE RED BULL RACING RB22 - MAX VERSTAPPEN - 3RD PLACE CANADA GP 2026",
       "url": "https://www.minichamps.de/en/ORACLE-RED-BULL-RACING-RB22-MAX-VERSTAPPEN-3RD-PLACE-CANADA-GP-2026/417260503",
-      "images": [],
+      "images": [
+        "images/minichamps-minichamps-1665896-1.jpg",
+        "images/minichamps-minichamps-1665896-2.jpg",
+        "images/minichamps-minichamps-1665896-3.jpg",
+        "images/minichamps-minichamps-1665896-4.jpg"
+      ],
       "properties": {
         "Year": "2026",
         "Product number": "417260503",
@@ -23102,7 +23113,9 @@
       "images": [
         "images/shop-ferrari-LS18F1085-1.webp",
         "images/shop-ferrari-LS18F1085-2.webp",
-        "images/shop-ferrari-LS18F1085-3.webp"
+        "images/shop-ferrari-LS18F1085-3.webp",
+        "images/looksmart-LS18F1085-1.jpg",
+        "images/looksmart-LS18F1085-2.jpg"
       ],
       "properties": {
         "Year": "2026",
@@ -23122,8 +23135,11 @@
       "availability": "Pre-order",
       "looksmart": {
         "url": "https://looksmartmodels.com/product/ferrari-sf-26-canadian-gp-2026-lewis-hamilton-2nd-place-scale-118-2/",
-        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/LSF1086-500x333.jpg",
-        "images": []
+        "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/06/ferrarri-sf26_01-500x333.jpg",
+        "images": [
+          "images/looksmart-LS18F1085-1.jpg",
+          "images/looksmart-LS18F1085-2.jpg"
+        ]
       }
     },
     {
