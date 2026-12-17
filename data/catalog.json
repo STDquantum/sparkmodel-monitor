@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:19:44.363697+00:00",
+  "generated_at": "2026-12-17T08:54:12.713103+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -22932,7 +22932,7 @@
       "gtin": "9580006151902",
       "weight": "2 kg",
       "length": "",
-      "availability": "Pre-order",
+      "availability": "Available",
       "looksmart": {
         "url": "https://looksmartmodels.com/product/ferrari-sf-26-australian-gp-2026-charles-leclerc-3rd-place-scale-118/",
         "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LS18F1080-6-500x333.jpg",
@@ -22977,7 +22977,7 @@
       "gtin": "9580006151919",
       "weight": "2 kg",
       "length": "",
-      "availability": "Pre-order",
+      "availability": "Available",
       "looksmart": {
         "url": "https://looksmartmodels.com/product/ferrari-sf-26-chinese-gp-2026-lewis-hamilton-3rd-place-scale-118/",
         "image_url": "https://looksmartmodels.com/wp-content/uploads/2026/03/LS18F1081-5-500x333.jpg",
@@ -26376,7 +26376,16 @@
       "images": [
         "images/spark-64S095-1.webp",
         "images/spark-64S095-2.webp",
-        "images/spark-64S095-3.webp"
+        "images/spark-64S095-3.webp",
+        "images/spark-64S095-4.webp",
+        "images/spark-64S095-5.webp",
+        "images/spark-64S095-6.webp",
+        "images/spark-64S095-7.webp",
+        "images/spark-64S095-8.webp",
+        "images/spark-64S095-9.webp",
+        "images/spark-64S095-10.webp",
+        "images/spark-64S095-11.webp",
+        "images/spark-64S095-12.webp"
       ],
       "properties": {
         "Manufacturer": "Red Bull",
@@ -26460,12 +26469,7 @@
         "images/spark-64S098-9.webp",
         "images/spark-64S098-10.webp",
         "images/spark-64S098-11.webp",
-        "images/spark-64S098-12.webp",
-        "images/spark-64S098-13.webp",
-        "images/spark-64S098-14.webp",
-        "images/spark-64S098-15.webp",
-        "images/spark-64S098-16.webp",
-        "images/spark-64S098-17.webp"
+        "images/spark-64S098-12.webp"
       ],
       "properties": {
         "Manufacturer": "Red Bull",

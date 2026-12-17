@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-16T22:19:34.043750+00:00",
+  "updated_at": "2026-12-17T08:54:08.292171+00:00",
   "total": 1073,
   "items": {
     "bbr-bbr1229c16": {
@@ -8618,7 +8618,7 @@
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
-      "availability": "Pre-order",
+      "availability": "Available",
       "product_number": "LS18F1080",
       "scale": "1/18",
       "looksmart": {
@@ -8640,7 +8640,7 @@
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
-      "availability": "Pre-order",
+      "availability": "Available",
       "product_number": "LS18F1081",
       "scale": "1/18",
       "looksmart": {
@@ -10345,7 +10345,7 @@
       "source_id": "7aa018c0-e9cd-41c7-ac13-a5a67427ca54",
       "name": "Red Bull Racing RB21 No.1 Oracle Red Bull Racing\nWinner US GP 2025\nMax Verstappen",
       "url": "https://www.sparkmodel.com/products/7aa018c0-e9cd-41c7-ac13-a5a67427ca54",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/9c7513cc-2e5e-4027-bb27-ad6ce6bee48b.webp",
+      "image_url": null,
       "availability": "In development",
       "product_number": "64S095",
       "scale": "1/64",
@@ -10381,7 +10381,7 @@
       "source_id": "fa0f545f-0765-4bce-97ad-55926636eb6d",
       "name": "Oracle Red Bull Racing RB21 No.1 & No.22 Abu Dhabi GP 2025\nMax Verstappen & Yuki Tsunoda\nありがとう、ユウキ Thank You, Yuki",
       "url": "https://www.sparkmodel.com/products/fa0f545f-0765-4bce-97ad-55926636eb6d",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/958f7019-bb13-419e-ac08-033f61f0f8b5.webp",
+      "image_url": null,
       "availability": "Coming soon",
       "product_number": "64S098",
       "scale": "1/64",
@@ -13164,8 +13164,10 @@
   "changes": {
     "added": [],
     "changed": [
-      "shop-ferrari-LS64032",
-      "shop-ferrari-LS64033"
+      "shop-ferrari-LS18F1080",
+      "shop-ferrari-LS18F1081",
+      "spark-64S095",
+      "spark-64S098"
     ],
     "removed": []
   }

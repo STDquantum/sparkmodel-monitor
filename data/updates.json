@@ -1,6 +1,168 @@
 {
   "updates": [
     {
+      "date": "2026-12-17T08:54:12.713103+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1080",
+          "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.16-3rd-australian-gp-2026-charles-leclerc/ls18f1080-de",
+          "product_number": "LS18F1080",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Pre-order",
+              "after": "Available"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS18F1081",
+          "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.44-3rd-chinese-gp-2026-lewis-hamilton/ls18f1081-de",
+          "product_number": "LS18F1081",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Pre-order",
+              "after": "Available"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S095",
+          "name": "Red Bull Racing RB21 No.1 Oracle Red Bull Racing\nWinner US GP 2025\nMax Verstappen",
+          "url": "https://www.sparkmodel.com/products/7aa018c0-e9cd-41c7-ac13-a5a67427ca54",
+          "product_number": "64S095",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/9c7513cc-2e5e-4027-bb27-ad6ce6bee48b.webp",
+              "after": null
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-64S095-4.webp",
+              "images/spark-64S095-5.webp",
+              "images/spark-64S095-6.webp",
+              "images/spark-64S095-7.webp",
+              "images/spark-64S095-8.webp",
+              "images/spark-64S095-9.webp",
+              "images/spark-64S095-10.webp",
+              "images/spark-64S095-11.webp",
+              "images/spark-64S095-12.webp"
+            ],
+            "changed": [
+              "images/spark-64S095-1.webp",
+              "images/spark-64S095-2.webp",
+              "images/spark-64S095-3.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S095-4.webp": "28fef6ebf017e49389e246af949699c55a6fdfdc80bdd0bfbcd96fe55984bcbd",
+              "images/spark-64S095-5.webp": "32d49bb7fb6a01dff63308b553925b2cb8639484b969035bd3bec7c742e8a831",
+              "images/spark-64S095-6.webp": "c414a215eca560f3e54e382a3fc2d5486bf183000034019e3a73f6475f1538b7",
+              "images/spark-64S095-7.webp": "f25fbc399aa9d8a0473fc2b56c33ff0b3762ce8afa3f87f9f47b47852734b134",
+              "images/spark-64S095-8.webp": "6c14d3e7ec7cac13fb47e45048b67e916de6ac8578abf67daddb345b043ece78",
+              "images/spark-64S095-9.webp": "32758f5488421439ecf8bae1d2ab8cbb1beff4cfa43750fd53add5a57b6940b1",
+              "images/spark-64S095-10.webp": "32b0522fbdc00b751bd1f91ad78d32256af544fbef61af67e0c3f62d7a87e6fc",
+              "images/spark-64S095-11.webp": "7502a7d0d21160bcf1b9ff50572b8790c3a278955f64a8be0140980d7cbc8377",
+              "images/spark-64S095-12.webp": "da39d3b48f15b89a6de5e36111487e3acf62a807fde1bd14d561412a902d7db3",
+              "images/spark-64S095-1.webp": "02506fd289ed96b989e314be56684dc625e72e5b3988546293338c7ce5686a34",
+              "images/spark-64S095-2.webp": "9d948aac1cabb888b5e4f4ac568310a8b0fc61b17a7dda347516488f9b6063e7",
+              "images/spark-64S095-3.webp": "5facbfb25043cb04342da5b8148b209cf6c6952c54c0255c443cd1650254b5e2"
+            }
+          },
+          "image_counts": {
+            "added": 9,
+            "changed": 3
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S098",
+          "name": "Oracle Red Bull Racing RB21 No.1 & No.22 Abu Dhabi GP 2025\nMax Verstappen & Yuki Tsunoda\nありがとう、ユウキ Thank You, Yuki",
+          "url": "https://www.sparkmodel.com/products/fa0f545f-0765-4bce-97ad-55926636eb6d",
+          "product_number": "64S098",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/958f7019-bb13-419e-ac08-033f61f0f8b5.webp",
+              "after": null
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-64S098-1.webp",
+              "images/spark-64S098-2.webp",
+              "images/spark-64S098-3.webp",
+              "images/spark-64S098-4.webp",
+              "images/spark-64S098-5.webp",
+              "images/spark-64S098-6.webp",
+              "images/spark-64S098-7.webp",
+              "images/spark-64S098-8.webp",
+              "images/spark-64S098-9.webp",
+              "images/spark-64S098-10.webp",
+              "images/spark-64S098-11.webp",
+              "images/spark-64S098-12.webp"
+            ],
+            "moved": [],
+            "removed_count": 5,
+            "hashes": {
+              "images/spark-64S098-1.webp": "80800e0ac58d6a3d7e6b43e49279b41e1c9ca64029e58ca3a69f7db67ecd9313",
+              "images/spark-64S098-2.webp": "3b5bcd0c193ca0794fe3c0aedfc1a9e326d1ead8b8b82903a616a09c239ec6c0",
+              "images/spark-64S098-3.webp": "b3b4f657de4d187608a264f1ae0fc00eb8bcf9dec18c8fe476a776528f0a57d9",
+              "images/spark-64S098-4.webp": "f64f605ecb4e2e83388da6bc0aba0141e02b7ff4b35fb661d6f9748731beb678",
+              "images/spark-64S098-5.webp": "8e53a7901bb2b76955da0c680277092dd7188d84e52cd1674894c93c2fb7397f",
+              "images/spark-64S098-6.webp": "8971c6914eca45e0e33d9fe4e7b6a1428aa88383cc8e046b517356e5111e6067",
+              "images/spark-64S098-7.webp": "4a584583bb6672367a1b96ed11626aa64b75aed009092f5701efa16c07526495",
+              "images/spark-64S098-8.webp": "12496c28f292e312c7f9994b1e25458f14d9346f440cab5bcae1cfa3177f2d1d",
+              "images/spark-64S098-9.webp": "e3f3ecf7ea02407d00e480e7bd52a99d991cbb401a977418cf11ef24bbdedfed",
+              "images/spark-64S098-10.webp": "e1b0f4b30edc6ad902bc30027442ef8470a0a0a4b3596e18000552d612a04d4e",
+              "images/spark-64S098-11.webp": "b59ad06d204be0dd59d64d492b659c84adab39ea255d816e27140791cff23654",
+              "images/spark-64S098-12.webp": "6af68b1172a71170f9797001799f9b058f3da92d600840b847025ebeb170994e"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 12
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-16T22:19:44.363697+00:00",
       "entries": [
         {
@@ -33314,19 +33476,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S095-1.webp",
-              "images/spark-64S095-2.webp",
-              "images/spark-64S095-3.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S095-1.webp": "19a78467707e599d650a9841d3330caa74978eb5ae38ba6b47ad6a54221436c0",
-              "images/spark-64S095-2.webp": "78eb5fbdc1aa6e7bcbbbacfd0e7d137b4621aaec209497d7ebc3a122756726fe",
-              "images/spark-64S095-3.webp": "810ddbd3f45c1f4ae5bbfaef5af2765a2e4e3bf3d4329a03cd8b7846453171b9"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 3,
@@ -33398,47 +33552,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S098-1.webp",
-              "images/spark-64S098-2.webp",
-              "images/spark-64S098-3.webp",
-              "images/spark-64S098-4.webp",
-              "images/spark-64S098-5.webp",
-              "images/spark-64S098-6.webp",
-              "images/spark-64S098-7.webp",
-              "images/spark-64S098-8.webp",
-              "images/spark-64S098-9.webp",
-              "images/spark-64S098-10.webp",
-              "images/spark-64S098-11.webp",
-              "images/spark-64S098-12.webp",
-              "images/spark-64S098-13.webp",
-              "images/spark-64S098-14.webp",
-              "images/spark-64S098-15.webp",
-              "images/spark-64S098-16.webp",
-              "images/spark-64S098-17.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S098-1.webp": "c6b0b44d1cc957453eac05972422628d6a980e639912a39a4bee814e9103388f",
-              "images/spark-64S098-2.webp": "b6d4309d9299ed0eb46d22f7828147aa19fd4f0c7ff9985c723f99d9b6f22718",
-              "images/spark-64S098-3.webp": "4581023c930e300c27ae3ddacd879823eeb78b43581772bd8ad5a1235e1d937a",
-              "images/spark-64S098-4.webp": "5c2bf8d51cd77985b689473ffef2f4eb629af44ce731fd89dc4b512b02a5a853",
-              "images/spark-64S098-5.webp": "9e2e66416debfc37ba8d3b6c04d83a31829b3d9f22370c33233ece91bb6520d8",
-              "images/spark-64S098-6.webp": "ab29ab62576c9a794c81c78669dc8f72f772d84a38590f61cefb901144f4f046",
-              "images/spark-64S098-7.webp": "ace9e70e758a7bcc9b3ff9e90b9609f996aadd0f17130757112d62817c74f307",
-              "images/spark-64S098-8.webp": "c9087af1a10d79e9694c9ce98cc730348928a2419f0623f6972cc823c4791123",
-              "images/spark-64S098-9.webp": "48900497556bfcf8808960f0fdf8db0cb23e8a41ff959c5214424b37a7e0bd6c",
-              "images/spark-64S098-10.webp": "08ca960d5e256ef7d7b7e5be6d6361e01cac734bd8422ea4366cb8eaedee9c31",
-              "images/spark-64S098-11.webp": "11b243e53eb08fa648a481d75b845ee06b1dae4950e2e5f66c5a7bc349e2e118",
-              "images/spark-64S098-12.webp": "2e1d85cf67614dfb1aae8c9605091498316de5b4c15b399930aabfac02e95ec6",
-              "images/spark-64S098-13.webp": "4a0abd4dd1ccf7331ad20e350f4e8ea2088bd99a3882a3c5c40db813b865f9ba",
-              "images/spark-64S098-14.webp": "91e016110d77e6c25bad6211c506f3323c5e8293daec9665803816acde2264ad",
-              "images/spark-64S098-15.webp": "fdf874e7c9983ea553bdeaad759756809a0eb8adb7ea4052f2490d50b1ddb7bf",
-              "images/spark-64S098-16.webp": "12a8ce311c3e645c69d85df376fe300f0033c3208c8fc2c9f5ab90542e36ca25",
-              "images/spark-64S098-17.webp": "e55bdf370e133bee0fc5312f1463d8d9118f1a2c0e4b67da7755ee1ccc4f15ba"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 17,
