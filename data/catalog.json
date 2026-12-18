@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:45:02.668494+00:00",
+  "generated_at": "2026-12-18T08:55:45.406541+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -23557,7 +23557,10 @@
       "images": [
         "images/shop-ferrari-LS64035-1.webp",
         "images/shop-ferrari-LS64035-2.webp",
-        "images/shop-ferrari-LS64035-3.webp"
+        "images/shop-ferrari-LS64035-3.webp",
+        "images/shop-ferrari-LS64035-4.webp",
+        "images/shop-ferrari-LS64035-5.webp",
+        "images/shop-ferrari-LS64035-6.webp"
       ],
       "properties": {
         "Year": "2026",
@@ -27619,10 +27622,12 @@
     },
     {
       "id": "spark-S8436",
-      "name": "Mercedes AMG Petronas F1 Team No.12 2nd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, figurine, pit board, World Champion board, Grande Kimi board)",
+      "name": "Mercedes AMG Petronas F1 Team No.12 3rd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, Figurine, World Champion board and Grande Kimi board)",
       "url": "https://www.sparkmodel.com/products/c727fafe-9c2f-44d6-9b50-2c1fb65f6ffd",
       "images": [
-        "images/spark-S8436-1.webp"
+        "images/spark-S8436-1.webp",
+        "images/spark-S8436-2.webp",
+        "images/spark-S8436-3.webp"
       ],
       "properties": {
         "Manufacturer": "Mercedes F1",
@@ -28767,7 +28772,9 @@
       "name": "Aston Martin Aramco Formula One Team AMR26 No.14 Japanese GP 2026 \nFernando Alonso",
       "url": "https://www.sparkmodel.com/products/f04cd0f4-a732-46a0-ac4e-e848d4243734",
       "images": [
-        "images/spark-S9368-1.webp"
+        "images/spark-S9368-1.webp",
+        "images/spark-S9368-2.webp",
+        "images/spark-S9368-3.webp"
       ],
       "properties": {
         "Manufacturer": "Aston Martin",
@@ -28793,7 +28800,9 @@
       "name": "Aston Martin Aramco Formula One Team AMR26 No.18 Japanese GP 2026 \nLance Stroll",
       "url": "https://www.sparkmodel.com/products/20a97535-72d9-44ec-a8d1-9ee67976ea54",
       "images": [
-        "images/spark-S9369-1.webp"
+        "images/spark-S9369-1.webp",
+        "images/spark-S9369-2.webp",
+        "images/spark-S9369-3.webp"
       ],
       "properties": {
         "Manufacturer": "Aston Martin",

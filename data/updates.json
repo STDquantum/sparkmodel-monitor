@@ -1,6 +1,168 @@
 {
   "updates": [
     {
+      "date": "2026-12-18T08:55:45.406541+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LS64035",
+          "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-canadian-gp-2026-charles-leclerc/ls64035-de",
+          "product_number": "LS64035",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/71/3e/47/1794559073/e224b55e801442d4ab0ded30434675d6.webp?ts=1794559183",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/1d/86/05/1797582599/7f2adc80d6bd4829b09912a42c203f77.webp?ts=1797582618"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LS64035-1.webp",
+              "images/shop-ferrari-LS64035-3.webp",
+              "images/shop-ferrari-LS64035-6.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 1,
+                "to": 2
+              },
+              {
+                "from": 2,
+                "to": 4
+              },
+              {
+                "from": 3,
+                "to": 5
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LS64035-1.webp": "d33875d9cf9272f0a0d38630bdf4543cc991bb431586d481097885301a2ee35f",
+              "images/shop-ferrari-LS64035-3.webp": "76ffb56a5ff3cfaa85deba53572b175d5b47a75137213953c3ba8e25566a14e5",
+              "images/shop-ferrari-LS64035-6.webp": "daece3e170e9d1c0ea965a576372cdb213e124ab714caf50480ceea80c9fb1b2"
+            }
+          },
+          "image_counts": {
+            "added": 3,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S8436",
+          "name": "Mercedes AMG Petronas F1 Team No.12 3rd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, Figurine, World Champion board and Grande Kimi board)",
+          "url": "https://www.sparkmodel.com/products/c727fafe-9c2f-44d6-9b50-2c1fb65f6ffd",
+          "product_number": "S8436",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "名称",
+              "before": "Mercedes AMG Petronas F1 Team No.12 2nd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, figurine, pit board, World Champion board, Grande Kimi board)",
+              "after": "Mercedes AMG Petronas F1 Team No.12 3rd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, Figurine, World Champion board and Grande Kimi board)"
+            },
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/97a09b4e-9bc7-47ee-8c14-273d80a744e6.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6539c741-fde9-4501-9442-33f7df1c3b5a.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S8436-2.webp",
+              "images/spark-S8436-3.webp"
+            ],
+            "changed": [
+              "images/spark-S8436-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S8436-2.webp": "c22285b4c058bbc9198a9a693819b30b6e1d0fe143cb2473a460df488edb76bd",
+              "images/spark-S8436-3.webp": "4c77954203943f87295681a47e48dc9d80a3323095385b5465d2379bb7647187",
+              "images/spark-S8436-1.webp": "486342981ca7369bcd7176f8f293676f8fdcdde45de9ef054ae9717daae32171"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9368",
+          "name": "Aston Martin Aramco Formula One Team AMR26 No.14 Japanese GP 2026 \nFernando Alonso",
+          "url": "https://www.sparkmodel.com/products/f04cd0f4-a732-46a0-ac4e-e848d4243734",
+          "product_number": "S9368",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d21421b8-efa8-4eba-b5e7-cb65509fd879.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/cb8750f5-cbe9-403e-aac8-14b926060acb.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9368-2.webp",
+              "images/spark-S9368-3.webp"
+            ],
+            "changed": [
+              "images/spark-S9368-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9368-2.webp": "41c34a1ebab6b4dbbef9b63408b9464519a3c4265a362c76a16100b178be47f1",
+              "images/spark-S9368-3.webp": "31b285b7a032de4ebb2cb6cc696c9bd3217aa564f00d07e6d425f18513879d71",
+              "images/spark-S9368-1.webp": "ebfd8d7fe0b7d6ef24faa86a2509cbb64d0e221e791a43d8a1b1d710cd0ef398"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-S9369",
+          "name": "Aston Martin Aramco Formula One Team AMR26 No.18 Japanese GP 2026 \nLance Stroll",
+          "url": "https://www.sparkmodel.com/products/20a97535-72d9-44ec-a8d1-9ee67976ea54",
+          "product_number": "S9369",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/61bc0a16-14a3-4126-aada-a24df673d810.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6b754e82-3e51-47fa-82d6-81089a07e8f7.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9369-2.webp",
+              "images/spark-S9369-3.webp"
+            ],
+            "changed": [
+              "images/spark-S9369-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9369-2.webp": "853b23c25add16e8ae33b2efbb62c4d28edc746f9db9b5dfebf0a4e3f5633e44",
+              "images/spark-S9369-3.webp": "0c76536837cb21a2e5d381c08f68367dbba45609264665571b4ac2f0aa0c14be",
+              "images/spark-S9369-1.webp": "b5fc9f4352ce6255b2d9953fdb175803af64385492d558414bc00ad2cb6461d6"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-18T02:45:02.668494+00:00",
       "entries": [
         {
@@ -14111,20 +14273,11 @@
             }
           ],
           "images": {
-            "added": [
-              "images/shop-ferrari-LS64035-2.webp",
-              "images/shop-ferrari-LS64035-3.webp"
-            ],
-            "changed": [
-              "images/shop-ferrari-LS64035-1.webp"
-            ],
+            "added": [],
+            "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/shop-ferrari-LS64035-2.webp": "4f928ad36600d0fb2f7761120fbc354319e329114eed2d60fa22f557605692e3",
-              "images/shop-ferrari-LS64035-3.webp": "4e2b29d08de55c963978037360cf6cd45caf7e716734afb749f886dd5d15468e",
-              "images/shop-ferrari-LS64035-1.webp": "b8bccf10a1df7c3925d28594b1e02af2ff252e352f5ae39392b919d190f64df9"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 2,
@@ -16605,15 +16758,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S8436-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S8436-1.webp": "cc6b461308a96c38dd63c7908d68b783001598cc5b8c851ff200e7812d27e257"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
@@ -36013,15 +36162,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9368-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9368-1.webp": "7184855abc1ee7f5bbc978bbe1dbed5358ae3458710eef52a1cacb048f0aefee"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
@@ -36037,15 +36182,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9369-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9369-1.webp": "e6b4eb1a1d72eced0c05169d5482995ad4d6a8fbe55f59bb8cde0f62e1fcef6c"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,

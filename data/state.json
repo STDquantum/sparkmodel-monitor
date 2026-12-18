@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-18T02:44:59.147955+00:00",
+  "updated_at": "2026-12-18T08:55:44.046873+00:00",
   "total": 1073,
   "items": {
     "bbr-bbr1229c16": {
@@ -9023,7 +9023,7 @@
     "shop-ferrari-LS64035": {
       "name": "Ferrari SF-26 No.16 Canadian GP 2026 Charles Leclerc",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.16-canadian-gp-2026-charles-leclerc/ls64035-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/71/3e/47/1794559073/e224b55e801442d4ab0ded30434675d6.webp?ts=1794559183",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/1d/86/05/1797582599/7f2adc80d6bd4829b09912a42c203f77.webp?ts=1797582618",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
@@ -10899,7 +10899,7 @@
       "source_id": "c727fafe-9c2f-44d6-9b50-2c1fb65f6ffd",
       "name": "Mercedes AMG Petronas F1 Team No.12 3rd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, Figurine, World Champion board and Grande Kimi board)",
       "url": "https://www.sparkmodel.com/products/c727fafe-9c2f-44d6-9b50-2c1fb65f6ffd",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/97a09b4e-9bc7-47ee-8c14-273d80a744e6.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6539c741-fde9-4501-9442-33f7df1c3b5a.webp",
       "availability": "In development",
       "product_number": "S8436",
       "scale": "1/43",
@@ -11451,7 +11451,7 @@
       "source_id": "f04cd0f4-a732-46a0-ac4e-e848d4243734",
       "name": "Aston Martin Aramco Formula One Team AMR26 No.14 Japanese GP 2026 \nFernando Alonso",
       "url": "https://www.sparkmodel.com/products/f04cd0f4-a732-46a0-ac4e-e848d4243734",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d21421b8-efa8-4eba-b5e7-cb65509fd879.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/cb8750f5-cbe9-403e-aac8-14b926060acb.webp",
       "availability": "In development",
       "product_number": "S9368",
       "scale": "1/43",
@@ -11463,7 +11463,7 @@
       "source_id": "20a97535-72d9-44ec-a8d1-9ee67976ea54",
       "name": "Aston Martin Aramco Formula One Team AMR26 No.18 Japanese GP 2026 \nLance Stroll",
       "url": "https://www.sparkmodel.com/products/20a97535-72d9-44ec-a8d1-9ee67976ea54",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/61bc0a16-14a3-4126-aada-a24df673d810.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6b754e82-3e51-47fa-82d6-81089a07e8f7.webp",
       "availability": "In development",
       "product_number": "S9369",
       "scale": "1/43",
@@ -13166,12 +13166,10 @@
   "changes": {
     "added": [],
     "changed": [
-      "looksmart-20244",
-      "looksmart-20248",
-      "shop-ferrari-LSF1080",
-      "shop-ferrari-LSF1081",
-      "shop-ferrari-LSF1083",
-      "spark-64S084"
+      "shop-ferrari-LS64035",
+      "spark-S8436",
+      "spark-S9368",
+      "spark-S9369"
     ],
     "removed": []
   }
