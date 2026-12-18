@@ -1,6 +1,306 @@
 {
   "updates": [
     {
+      "date": "2026-12-18T15:40:50.157229+00:00",
+      "entries": [
+        {
+          "type": "added",
+          "id": "bbr-bbrmin43312",
+          "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Japanese GP 2026",
+          "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43312_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-japanese--gp-2026.aspx",
+          "product_number": "BBRMIN43312",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/bbr-bbrmin43312-1.jpg",
+              "images/bbr-bbrmin43312-2.jpg",
+              "images/bbr-bbrmin43312-3.jpg",
+              "images/bbr-bbrmin43312-4.jpg",
+              "images/bbr-bbrmin43312-5.jpg",
+              "images/bbr-bbrmin43312-6.jpg",
+              "images/bbr-bbrmin43312-7.jpg"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/bbr-bbrmin43312-1.jpg": "8e30a80de09a60429e88da7521ba58751981919346cef6e3d9abab9bdba9553e",
+              "images/bbr-bbrmin43312-2.jpg": "ccfd1463d060a052ed6d62924024529c8090ecd5d3c769b7124fd5ac85fd5539",
+              "images/bbr-bbrmin43312-3.jpg": "d429620d01f3d8e1cdf35e218e726445a6e680c3e52720f0eba628959fd13ec5",
+              "images/bbr-bbrmin43312-4.jpg": "6c2721c2599d0a2d8345d705cf443326236810060580d9d2ffc460ebe8590092",
+              "images/bbr-bbrmin43312-5.jpg": "58049a560b4f6242096422d3437f29e02fa1462e97e8a2f795b6f113b420128d",
+              "images/bbr-bbrmin43312-6.jpg": "5fc6b70d5f2263255863ed1cf9fe091e83c0eae741882c558c9b736d1a760c00",
+              "images/bbr-bbrmin43312-7.jpg": "54490b6290a873ecd28082f95c23fdfa256de282786419da4e49c3e3466f251b"
+            }
+          },
+          "image_counts": {
+            "added": 7,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1110",
+          "name": "Mercedes W16 No.63 Mercedes-AMG PETRONAS Formula One Team\nWinner Singapore GP 2025\nGeorge Russell",
+          "url": "https://www.sparkmodel.com/products/25c18f42-481d-4470-917e-8096bdf5ef83",
+          "product_number": "18S1110",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1111",
+          "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\n3rd Dutch GP 2025\nIsack Hadjar\n(With pit board)",
+          "url": "https://www.sparkmodel.com/products/d6ac4b2d-1d45-4971-b111-0f78c03b8df7",
+          "product_number": "18S1111",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1114",
+          "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nUS GP 2025\nIsack Hadjar",
+          "url": "https://www.sparkmodel.com/products/c3adaf0e-3fbf-4d9a-ac86-3925ff226aa9",
+          "product_number": "18S1114",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            },
+            {
+              "field": "封面链接",
+              "before": null,
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/db13ac5d-dd9b-4a67-a29d-fb53ac7c0573.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-18S1114-1.webp",
+              "images/spark-18S1114-2.webp",
+              "images/spark-18S1114-3.webp",
+              "images/spark-18S1114-4.webp",
+              "images/spark-18S1114-5.webp",
+              "images/spark-18S1114-6.webp",
+              "images/spark-18S1114-7.webp",
+              "images/spark-18S1114-8.webp",
+              "images/spark-18S1114-9.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-18S1114-1.webp": "7a163c19f64c351257b629699a4576ecc9bda0c915e9de38c4d9dfeb6f2e6b13",
+              "images/spark-18S1114-2.webp": "58c3affd2d1fafb02b24e037ce8ba16055b02223cb5a511da9461a1dcf794dba",
+              "images/spark-18S1114-3.webp": "fe47b2d71c6e58e25b258dddbe73ca8514427a1dd442cfea059ca07459c2b726",
+              "images/spark-18S1114-4.webp": "7054bdcad9a59f6d38564ff438eb255ec0e0bc61c25fd30279749264ab101779",
+              "images/spark-18S1114-5.webp": "06d831440027977a5f8de645bb9aaed19d4cad08c150dd807f88297896280adb",
+              "images/spark-18S1114-6.webp": "7ac9bb968c795a44ff0b4b32174b5b8ce94563f7d7046aafa9e50a6741185357",
+              "images/spark-18S1114-7.webp": "462fc1144ab01354e4d7293c2e4661e334044c85fe8285530bd28753c9848632",
+              "images/spark-18S1114-8.webp": "18d324af4f03c9aa008980f15558ccfcd1b09f07a6170826d7c4a868d3889eb7",
+              "images/spark-18S1114-9.webp": "e335fff780ff55cf43492fb0623b14cd82a3c83092a4433b9c50db02b935a935"
+            }
+          },
+          "image_counts": {
+            "added": 9,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1117",
+          "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\n6th Las Vegas GP 2025\nIsack Hadjar",
+          "url": "https://www.sparkmodel.com/products/77cd0b9a-d986-471a-9570-cfe72fb92b39",
+          "product_number": "18S1117",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1220",
+          "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nBritish GP 2025\nIsack Hadjar",
+          "url": "https://www.sparkmodel.com/products/d0bbe469-ad24-48b9-9cf5-9171817c3e6a",
+          "product_number": "18S1220",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1221",
+          "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nMiami GP 2025\nIsack Hadjar",
+          "url": "https://www.sparkmodel.com/products/8066577c-e6bc-42b9-a931-cd4e98323b6f",
+          "product_number": "18S1221",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1260",
+          "name": "Mercedes-AMG PETRONAS F1 Team W17 No.12 Winner Japanese GP 2026\nKimi Antonelli\n(With pit board)",
+          "url": "https://www.sparkmodel.com/products/286b4fc1-6543-4f50-bcb8-bd295a31a382",
+          "product_number": "18S1260",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1269",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Winner Australian GP 2026 \nGeorge Russell\n(With pit board)",
+          "url": "https://www.sparkmodel.com/products/cdbdf344-53e1-4372-9efe-1c8e8966c689",
+          "product_number": "18S1269",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-18S1270",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Chinese GP 2026 \nKimi Antonelli\n(With pit board)",
+          "url": "https://www.sparkmodel.com/products/8bfb11d0-6ddf-4295-99b0-7e79e3ee460e",
+          "product_number": "18S1270",
+          "scale": "1/18",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Coming soon",
+              "after": "Latest models"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-18T08:55:45.406541+00:00",
       "entries": [
         {

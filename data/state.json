@@ -58,8 +58,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-18T08:55:44.046873+00:00",
-  "total": 1073,
+  "updated_at": "2026-12-18T15:40:41.490356+00:00",
+  "total": 1074,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -1034,6 +1034,19 @@
       "year": "2026",
       "model": "Mercedes",
       "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/Cp31Xj8O/[Miniatura]BBRMIN43222_1.jpg.aspx",
+      "availability": ""
+    },
+    "bbr-bbrmin43312": {
+      "product_id": "bbr-bbrmin43312",
+      "source": "bbr",
+      "manufacturer": "BBR",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Japanese GP 2026",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43312_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-japanese--gp-2026.aspx",
+      "product_number": "BBRMIN43312",
+      "scale": "1/43",
+      "year": "2026",
+      "model": "Mercedes",
+      "image_url": "https://www.bbrmodelstore.com/public/img/eCommerce/prodotti/XSq3KSZ3/[Miniatura]BBRMIN43312_1.jpg.aspx",
       "availability": ""
     },
     "bbr-bbrmin43wdc": {
@@ -9700,7 +9713,7 @@
       "name": "Mercedes W16 No.63 Mercedes-AMG PETRONAS Formula One Team\nWinner Singapore GP 2025\nGeorge Russell",
       "url": "https://www.sparkmodel.com/products/25c18f42-481d-4470-917e-8096bdf5ef83",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/daf5f670-40cd-4153-b487-ee15ac7c99f9.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1110",
       "scale": "1/18",
       "year": "2025",
@@ -9712,7 +9725,7 @@
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\n3rd Dutch GP 2025\nIsack Hadjar\n(With pit board)",
       "url": "https://www.sparkmodel.com/products/d6ac4b2d-1d45-4971-b111-0f78c03b8df7",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/2f63bc1f-6de4-4b73-a88e-88c2c226532a.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1111",
       "scale": "1/18",
       "year": "2025",
@@ -9747,8 +9760,8 @@
       "source_id": "c3adaf0e-3fbf-4d9a-ac86-3925ff226aa9",
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nUS GP 2025\nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/c3adaf0e-3fbf-4d9a-ac86-3925ff226aa9",
-      "image_url": null,
-      "availability": "Coming soon",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/db13ac5d-dd9b-4a67-a29d-fb53ac7c0573.webp",
+      "availability": "Latest models",
       "product_number": "18S1114",
       "scale": "1/18",
       "year": "2025",
@@ -9772,7 +9785,7 @@
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\n6th Las Vegas GP 2025\nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/77cd0b9a-d986-471a-9570-cfe72fb92b39",
       "image_url": null,
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1117",
       "scale": "1/18",
       "year": "2025",
@@ -9796,7 +9809,7 @@
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nBritish GP 2025\nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/d0bbe469-ad24-48b9-9cf5-9171817c3e6a",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/b3708a4d-1d02-4963-ae20-57f633134b63.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1220",
       "scale": "1/18",
       "year": "2025",
@@ -9808,7 +9821,7 @@
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nMiami GP 2025\nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/8066577c-e6bc-42b9-a931-cd4e98323b6f",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/fab1fb34-092a-40aa-9213-7d559278c76e.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1221",
       "scale": "1/18",
       "year": "2025",
@@ -9916,7 +9929,7 @@
       "name": "Mercedes-AMG PETRONAS F1 Team W17 No.12 Winner Japanese GP 2026\nKimi Antonelli\n(With pit board)",
       "url": "https://www.sparkmodel.com/products/286b4fc1-6543-4f50-bcb8-bd295a31a382",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/0acf0a00-c805-45c4-8e76-19dbcf5deef5.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1260",
       "scale": "1/18",
       "year": "2026",
@@ -10024,7 +10037,7 @@
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Winner Australian GP 2026 \nGeorge Russell\n(With pit board)",
       "url": "https://www.sparkmodel.com/products/cdbdf344-53e1-4372-9efe-1c8e8966c689",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/580b80a4-ebbf-4f8a-9d3d-0ec5671ac49a.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1269",
       "scale": "1/18",
       "year": "2026",
@@ -10036,7 +10049,7 @@
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Chinese GP 2026 \nKimi Antonelli\n(With pit board)",
       "url": "https://www.sparkmodel.com/products/8bfb11d0-6ddf-4295-99b0-7e79e3ee460e",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d995741b-c5f7-49f5-b82b-7fab7184db0e.webp",
-      "availability": "Coming soon",
+      "availability": "Latest models",
       "product_number": "18S1270",
       "scale": "1/18",
       "year": "2026",
@@ -13164,12 +13177,19 @@
     }
   },
   "changes": {
-    "added": [],
+    "added": [
+      "bbr-bbrmin43312"
+    ],
     "changed": [
-      "shop-ferrari-LS64035",
-      "spark-S8436",
-      "spark-S9368",
-      "spark-S9369"
+      "spark-18S1110",
+      "spark-18S1111",
+      "spark-18S1114",
+      "spark-18S1117",
+      "spark-18S1220",
+      "spark-18S1221",
+      "spark-18S1260",
+      "spark-18S1269",
+      "spark-18S1270"
     ],
     "removed": []
   }

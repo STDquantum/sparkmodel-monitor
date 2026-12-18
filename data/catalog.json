@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:55:45.406541+00:00",
+  "generated_at": "2026-12-18T15:40:50.157229+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -1839,6 +1839,34 @@
         "images/bbr-bbrmin43222-5.jpg",
         "images/bbr-bbrmin43222-6.jpg",
         "images/bbr-bbrmin43222-7.jpg"
+      ]
+    },
+    {
+      "id": "bbr-bbrmin43312",
+      "name": "Mercedes-AMG F1 E Performance Kimi Antonelli - COFFRET Winner Japanese GP 2026",
+      "url": "https://www.bbrmodelstore.com/english/car-model-bbrmin43312_mercedes-amg-f1-e-performance-kimi-antonelli---coffret-winner-japanese--gp-2026.aspx",
+      "properties": {
+        "Year": "2026",
+        "Product number": "BBRMIN43312",
+        "Scale": "1/43",
+        "Model": "Mercedes"
+      },
+      "description": "",
+      "brand": "BBR",
+      "price": "",
+      "currency": "EUR",
+      "gtin": "",
+      "weight": "",
+      "length": "",
+      "availability": "",
+      "images": [
+        "images/bbr-bbrmin43312-1.jpg",
+        "images/bbr-bbrmin43312-2.jpg",
+        "images/bbr-bbrmin43312-3.jpg",
+        "images/bbr-bbrmin43312-4.jpg",
+        "images/bbr-bbrmin43312-5.jpg",
+        "images/bbr-bbrmin43312-6.jpg",
+        "images/bbr-bbrmin43312-7.jpg"
       ]
     },
     {
@@ -24831,7 +24859,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1111",
@@ -24868,7 +24896,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1112",
@@ -24946,7 +24974,17 @@
       "id": "spark-18S1114",
       "name": "Racing Bulls VCARB 02 No.6 Visa Cash App Racing Bulls Formula One Team\nUS GP 2025\nIsack Hadjar",
       "url": "https://www.sparkmodel.com/products/c3adaf0e-3fbf-4d9a-ac86-3925ff226aa9",
-      "images": [],
+      "images": [
+        "images/spark-18S1114-1.webp",
+        "images/spark-18S1114-2.webp",
+        "images/spark-18S1114-3.webp",
+        "images/spark-18S1114-4.webp",
+        "images/spark-18S1114-5.webp",
+        "images/spark-18S1114-6.webp",
+        "images/spark-18S1114-7.webp",
+        "images/spark-18S1114-8.webp",
+        "images/spark-18S1114-9.webp"
+      ],
       "properties": {
         "Manufacturer": "Racing Bulls",
         "Model": "VCARB 02",
@@ -24961,7 +24999,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1116",
@@ -25022,7 +25060,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1118",
@@ -25096,7 +25134,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1221",
@@ -25133,7 +25171,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1251",
@@ -25427,7 +25465,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1261",
@@ -25684,7 +25722,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1270",
@@ -25718,7 +25756,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-18S1271",
