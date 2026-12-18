@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-17T23:33:31.740675+00:00",
+  "updated_at": "2026-12-18T02:44:59.147955+00:00",
   "total": 1073,
   "items": {
     "bbr-bbr1229c16": {
@@ -4888,7 +4888,7 @@
     "looksmart-20244": {
       "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/lsf1078-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e6/87/88/1789715835/bf84063ce8ea4bf6ac5e9ec437469bd8.webp?ts=1795569876",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e6/87/88/1789715835/bf84063ce8ea4bf6ac5e9ec437469bd8.webp?ts=1797554485",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2025",
@@ -4954,7 +4954,7 @@
     "looksmart-20248": {
       "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/lsf1079-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/04/f3/a5/1790147837/b4f10efd46d44741920147bad8911dca.webp?ts=1793097122",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/04/f3/a5/1790147837/b4f10efd46d44741920147bad8911dca.webp?ts=1797554613",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2025",
@@ -9177,7 +9177,7 @@
     "shop-ferrari-LSF1080": {
       "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
       "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.16-3rd-australian-gp-2026-charles-leclerc/lsf1080-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/20/0d/8f/1788850978/31b22d36b39d497f806a2d0dec937602.webp?ts=1794377444",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/20/0d/8f/1788850978/31b22d36b39d497f806a2d0dec937602.webp?ts=1797553269",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
@@ -9199,7 +9199,7 @@
     "shop-ferrari-LSF1081": {
       "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.44-3rd-chinese-gp-2026-lewis-hamilton/lsf1081-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/c3/09/81/1789115036/91bfd4f712d4452a982e78b508cf3cac.webp?ts=1794377447",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/c3/09/81/1789115036/91bfd4f712d4452a982e78b508cf3cac.webp?ts=1797553368",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
@@ -9243,7 +9243,7 @@
     "shop-ferrari-LSF1083": {
       "name": "Ferrari SF-26 No.44 Japanese GP 2026 Lewis Hamilton",
       "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-japanese-gp-2026-lewis-hamilton/lsf1083-de",
-      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/ee/ed/26/1790140821/128520d361fe41c3a5a1466d6088af30.webp?ts=1794377454",
+      "image_url": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/ee/ed/26/1790140821/128520d361fe41c3a5a1466d6088af30.webp?ts=1797553447",
       "source": "sparkmodelshop",
       "manufacturer": "Looksmart",
       "year": "2026",
@@ -10215,7 +10215,7 @@
       "source_id": "4a2f3d30-cdaa-4d33-846d-a4d223ca5edb",
       "name": "McLaren MCL39 No.4 & No.81 Formula 1 Constructors' Champion 2025\nLando Norris & Oscar Piastri",
       "url": "https://www.sparkmodel.com/products/4a2f3d30-cdaa-4d33-846d-a4d223ca5edb",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/298085d9-af9a-482a-bf16-14e94c3fca27.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/b637283b-ffb7-4d2c-ab34-b7904a3fe1ed.webp",
       "availability": "Catalogue",
       "product_number": "64S084",
       "scale": "1/64",
@@ -13166,8 +13166,12 @@
   "changes": {
     "added": [],
     "changed": [
-      "minichamps-minichamps-1661384",
-      "minichamps-minichamps-1661390"
+      "looksmart-20244",
+      "looksmart-20248",
+      "shop-ferrari-LSF1080",
+      "shop-ferrari-LSF1081",
+      "shop-ferrari-LSF1083",
+      "spark-64S084"
     ],
     "removed": []
   }

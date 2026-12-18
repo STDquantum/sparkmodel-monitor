@@ -1,6 +1,479 @@
 {
   "updates": [
     {
+      "date": "2026-12-18T02:45:02.668494+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "looksmart-20244",
+          "name": "Ferrari SF-25 No.16 Italian GP 2025 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.16-italian-gp-2025-charles-leclerc/lsf1078-de",
+          "product_number": "LSF1078",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Model",
+              "before": "",
+              "after": "SF-25"
+            },
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e6/87/88/1789715835/bf84063ce8ea4bf6ac5e9ec437469bd8.webp?ts=1795569876",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/e6/87/88/1789715835/bf84063ce8ea4bf6ac5e9ec437469bd8.webp?ts=1797554485"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1078-5.webp",
+              "images/shop-ferrari-LSF1078-6.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 3,
+                "to": 2
+              },
+              {
+                "from": 4,
+                "to": 3
+              },
+              {
+                "from": 2,
+                "to": 4
+              },
+              {
+                "from": 5,
+                "to": 7
+              },
+              {
+                "from": 6,
+                "to": 8
+              },
+              {
+                "from": 7,
+                "to": 9
+              },
+              {
+                "from": 8,
+                "to": 10
+              },
+              {
+                "from": 9,
+                "to": 11
+              },
+              {
+                "from": 10,
+                "to": 12
+              },
+              {
+                "from": 11,
+                "to": 13
+              },
+              {
+                "from": 12,
+                "to": 14
+              },
+              {
+                "from": 13,
+                "to": 15
+              },
+              {
+                "from": 14,
+                "to": 16
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1078-5.webp": "33f1a2e9bec923563ab05e9b50287f65bf475e250951c7ccb498c50f76bb72e7",
+              "images/shop-ferrari-LSF1078-6.webp": "efdfb88a46276fdd98f774293a6092e7d8947cb26a781cdcf3917d16c6d363bc"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "looksmart-20248",
+          "name": "Ferrari SF-25 No.44 Italian GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-italian-gp-2025-lewis-hamilton/lsf1079-de",
+          "product_number": "LSF1079",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "Model",
+              "before": "",
+              "after": "SF-25"
+            },
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/04/f3/a5/1790147837/b4f10efd46d44741920147bad8911dca.webp?ts=1793097122",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/04/f3/a5/1790147837/b4f10efd46d44741920147bad8911dca.webp?ts=1797554613"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1079-5.webp",
+              "images/shop-ferrari-LSF1079-6.webp",
+              "images/shop-ferrari-LSF1079-7.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 5,
+                "to": 8
+              },
+              {
+                "from": 6,
+                "to": 9
+              },
+              {
+                "from": 7,
+                "to": 10
+              },
+              {
+                "from": 8,
+                "to": 11
+              },
+              {
+                "from": 9,
+                "to": 12
+              },
+              {
+                "from": 10,
+                "to": 13
+              },
+              {
+                "from": 11,
+                "to": 14
+              },
+              {
+                "from": 12,
+                "to": 15
+              },
+              {
+                "from": 13,
+                "to": 16
+              },
+              {
+                "from": 14,
+                "to": 17
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1079-5.webp": "ab5e370982d41437b8c289a353e7d6245a0de51bcdce0a449e94d867da25c8f3",
+              "images/shop-ferrari-LSF1079-6.webp": "eb139d2cff6cf0ffdf8e916be6601added34b82660879955e81cd32a5923dffd",
+              "images/shop-ferrari-LSF1079-7.webp": "10a1fab7585cb5867d783f811ab7f538e9d61f0c005b23d4c9184670aa987696"
+            }
+          },
+          "image_counts": {
+            "added": 3,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1080",
+          "name": "Scuderia Ferrari HP SF-26 No.16 3rd Australian GP 2026 Charles Leclerc",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.16-3rd-australian-gp-2026-charles-leclerc/lsf1080-de",
+          "product_number": "LSF1080",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/20/0d/8f/1788850978/31b22d36b39d497f806a2d0dec937602.webp?ts=1794377444",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/20/0d/8f/1788850978/31b22d36b39d497f806a2d0dec937602.webp?ts=1797553269"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1080-2.webp",
+              "images/shop-ferrari-LSF1080-4.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 2,
+                "to": 5
+              },
+              {
+                "from": 4,
+                "to": 6
+              },
+              {
+                "from": 5,
+                "to": 7
+              },
+              {
+                "from": 6,
+                "to": 8
+              },
+              {
+                "from": 7,
+                "to": 9
+              },
+              {
+                "from": 8,
+                "to": 10
+              },
+              {
+                "from": 9,
+                "to": 11
+              },
+              {
+                "from": 10,
+                "to": 12
+              },
+              {
+                "from": 11,
+                "to": 13
+              },
+              {
+                "from": 12,
+                "to": 14
+              },
+              {
+                "from": 13,
+                "to": 15
+              },
+              {
+                "from": 14,
+                "to": 16
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1080-2.webp": "ed76d5586b0196f6b2028c99628c2323fa0a0bb19d53262871bfe4af71e114bd",
+              "images/shop-ferrari-LSF1080-4.webp": "2b43390e9f9ee54f7445f065b74aaee5ee656cc865854e5615a6b279ee1be20a"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1081",
+          "name": "Scuderia Ferrari HP SF-26 No.44 3rd Chinese GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/scuderia-ferrari-hp-sf-26-no.44-3rd-chinese-gp-2026-lewis-hamilton/lsf1081-de",
+          "product_number": "LSF1081",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/c3/09/81/1789115036/91bfd4f712d4452a982e78b508cf3cac.webp?ts=1794377447",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/c3/09/81/1789115036/91bfd4f712d4452a982e78b508cf3cac.webp?ts=1797553368"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1081-2.webp",
+              "images/shop-ferrari-LSF1081-3.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 2,
+                "to": 4
+              },
+              {
+                "from": 3,
+                "to": 5
+              },
+              {
+                "from": 4,
+                "to": 6
+              },
+              {
+                "from": 5,
+                "to": 7
+              },
+              {
+                "from": 6,
+                "to": 8
+              },
+              {
+                "from": 7,
+                "to": 9
+              },
+              {
+                "from": 8,
+                "to": 10
+              },
+              {
+                "from": 9,
+                "to": 12
+              },
+              {
+                "from": 10,
+                "to": 13
+              },
+              {
+                "from": 12,
+                "to": 14
+              },
+              {
+                "from": 13,
+                "to": 15
+              },
+              {
+                "from": 14,
+                "to": 16
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1081-2.webp": "8431af7af5ea40b6a8b843f159271f07a478b826da488bca51edf9d8ed92da22",
+              "images/shop-ferrari-LSF1081-3.webp": "1f2b645cc82a5ad44f5567283b4868c464b14da658b75708577ce63c924d2534"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "shop-ferrari-LSF1083",
+          "name": "Ferrari SF-26 No.44 Japanese GP 2026 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-26-no.44-japanese-gp-2026-lewis-hamilton/lsf1083-de",
+          "product_number": "LSF1083",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/ee/ed/26/1790140821/128520d361fe41c3a5a1466d6088af30.webp?ts=1794377454",
+              "after": "https://spark-shopware.fra1.cdn.digitaloceanspaces.com/media/ee/ed/26/1790140821/128520d361fe41c3a5a1466d6088af30.webp?ts=1797553447"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/shop-ferrari-LSF1083-2.webp",
+              "images/shop-ferrari-LSF1083-3.webp"
+            ],
+            "changed": [],
+            "moved": [
+              {
+                "from": 2,
+                "to": 4
+              },
+              {
+                "from": 3,
+                "to": 5
+              },
+              {
+                "from": 4,
+                "to": 6
+              },
+              {
+                "from": 5,
+                "to": 7
+              },
+              {
+                "from": 6,
+                "to": 8
+              },
+              {
+                "from": 8,
+                "to": 9
+              },
+              {
+                "from": 7,
+                "to": 10
+              },
+              {
+                "from": 9,
+                "to": 11
+              },
+              {
+                "from": 10,
+                "to": 12
+              },
+              {
+                "from": 11,
+                "to": 13
+              },
+              {
+                "from": 12,
+                "to": 14
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/shop-ferrari-LSF1083-2.webp": "aea2e268da8fdcb305c694ef219390ed0b3e6788cc791a804fe0d3e752f0fa14",
+              "images/shop-ferrari-LSF1083-3.webp": "b235e6e986c062dca70f43c8e0503a3096e38e68892106b9dd4e8ae681eca348"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 0
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S084",
+          "name": "McLaren MCL39 No.4 & No.81 Formula 1 Constructors' Champion 2025\nLando Norris & Oscar Piastri",
+          "url": "https://www.sparkmodel.com/products/4a2f3d30-cdaa-4d33-846d-a4d223ca5edb",
+          "product_number": "64S084",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/298085d9-af9a-482a-bf16-14e94c3fca27.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/b637283b-ffb7-4d2c-ab34-b7904a3fe1ed.webp"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [
+              "images/spark-64S084-1.webp",
+              "images/spark-64S084-2.webp",
+              "images/spark-64S084-3.webp",
+              "images/spark-64S084-4.webp",
+              "images/spark-64S084-5.webp",
+              "images/spark-64S084-6.webp",
+              "images/spark-64S084-7.webp",
+              "images/spark-64S084-8.webp",
+              "images/spark-64S084-9.webp"
+            ],
+            "moved": [
+              {
+                "from": 8,
+                "to": 10
+              },
+              {
+                "from": 9,
+                "to": 11
+              },
+              {
+                "from": 6,
+                "to": 12
+              }
+            ],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S084-1.webp": "a7358a5aa3e81ab9b04301dc1fef76078cc37782f917fc701f7046cd1f158c4d",
+              "images/spark-64S084-2.webp": "8b8ed8eb71c1c65ae5ec016f7621f886625b1168ad42a0fa942432972ca7fb85",
+              "images/spark-64S084-3.webp": "076240c4a1e2cf001241e20055a6bd9d7f2386cf594f54d577acb84c4a5effef",
+              "images/spark-64S084-4.webp": "c57784c8133dd111ce0e381f6d16fbfb4dcfa5b87c6108aef3a1a478a9a23358",
+              "images/spark-64S084-5.webp": "6344bb63e81a97ec85996023e608776b94423b80b392792b05d4f6a58580f39e",
+              "images/spark-64S084-6.webp": "ddec955b2bd795a39ab92a6af01a95abdd403c2b01ccc69f203981b35a7ec288",
+              "images/spark-64S084-7.webp": "a3045ea8a93a8628d0898f8fe86bdd39b6fc6ea5a109e1dc6ce35cc1eda3c0f9",
+              "images/spark-64S084-8.webp": "895685c2426810eeb1e98786cda001d5028502d6fd584f2a6e2726ce0c411210",
+              "images/spark-64S084-9.webp": "4f7b20db22b20ec1fa887ca6b4efb6731b5da976c2b7876fa68654d371c6bcbc"
+            }
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 9
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-17T23:33:37.769226+00:00",
       "entries": [
         {
@@ -4541,18 +5014,7 @@
           ],
           "images": {
             "added": [
-              "images/shop-ferrari-LSF1078-1.webp",
-              "images/shop-ferrari-LSF1078-2.webp",
-              "images/shop-ferrari-LSF1078-3.webp",
-              "images/shop-ferrari-LSF1078-4.webp",
-              "images/shop-ferrari-LSF1078-5.webp",
-              "images/shop-ferrari-LSF1078-6.webp",
-              "images/shop-ferrari-LSF1078-7.webp",
-              "images/shop-ferrari-LSF1078-8.webp",
-              "images/shop-ferrari-LSF1078-9.webp",
-              "images/shop-ferrari-LSF1078-10.webp",
-              "images/shop-ferrari-LSF1078-11.webp",
-              "images/shop-ferrari-LSF1078-12.webp"
+              "images/shop-ferrari-LSF1078-1.webp"
             ],
             "changed": [],
             "moved": [
@@ -4567,18 +5029,7 @@
             ],
             "removed_count": 0,
             "hashes": {
-              "images/shop-ferrari-LSF1078-1.webp": "28dea91148280c863deae755e63370e8c0b230cefdc46e0edd192ab78713f1a1",
-              "images/shop-ferrari-LSF1078-2.webp": "5d1740592fb05851a833fe70b1adc3072ba888b65bc2dd7a861cb5eb9ccdd07f",
-              "images/shop-ferrari-LSF1078-3.webp": "1c237a4503b970ba31fbdef1fe8472ed7b5430bc2630adceb785be6851962adb",
-              "images/shop-ferrari-LSF1078-4.webp": "65135ee4c57cf0053fa1926646a75afe312fa99a1f48471d498eb029de01b411",
-              "images/shop-ferrari-LSF1078-5.webp": "2bc8a556ad971ac69049b43661fcd07ea3ba9bd4af8107d61b5136b3a5824893",
-              "images/shop-ferrari-LSF1078-6.webp": "f57bbca6a207f704f6560b18de5e560df74896b79bad2efc1ca9c2dc1247cbfe",
-              "images/shop-ferrari-LSF1078-7.webp": "04e654030b9c39e3fa18e6400447ebc7d111f5f4c10fd15cf493856676263709",
-              "images/shop-ferrari-LSF1078-8.webp": "5a8c1b52e718edb59026804ca776e3c52b58bd814939b586942df207a077f5bf",
-              "images/shop-ferrari-LSF1078-9.webp": "58de93a85ddf3b6171ba24c346c6de66b3ec22211a971668480f5c875f0f44e7",
-              "images/shop-ferrari-LSF1078-10.webp": "a7e347f3cfebc897c983bb4b860214efe8fd097449a8c4307bf2c52c2d0fbb50",
-              "images/shop-ferrari-LSF1078-11.webp": "1783a8cf5d2f6f28767c66cdf5e69fba92ec0e1bfaae0ffc585d8e879e44dc86",
-              "images/shop-ferrari-LSF1078-12.webp": "e920759fe631eacabb4bd4deea19b6b95e0f6870b8a8f6763b4c9e81ead7621f"
+              "images/shop-ferrari-LSF1078-1.webp": "28dea91148280c863deae755e63370e8c0b230cefdc46e0edd192ab78713f1a1"
             }
           },
           "image_counts": {
@@ -4847,15 +5298,7 @@
               "images/shop-ferrari-LSF1079-1.webp",
               "images/shop-ferrari-LSF1079-2.webp",
               "images/shop-ferrari-LSF1079-3.webp",
-              "images/shop-ferrari-LSF1079-4.webp",
-              "images/shop-ferrari-LSF1079-5.webp",
-              "images/shop-ferrari-LSF1079-6.webp",
-              "images/shop-ferrari-LSF1079-7.webp",
-              "images/shop-ferrari-LSF1079-8.webp",
-              "images/shop-ferrari-LSF1079-9.webp",
-              "images/shop-ferrari-LSF1079-10.webp",
-              "images/shop-ferrari-LSF1079-11.webp",
-              "images/shop-ferrari-LSF1079-12.webp"
+              "images/shop-ferrari-LSF1079-4.webp"
             ],
             "changed": [],
             "moved": [
@@ -4873,15 +5316,7 @@
               "images/shop-ferrari-LSF1079-1.webp": "7ccbb437b8e37348c7076799c472f7a38dc97022909cd6ec25bafbb1c9a363a0",
               "images/shop-ferrari-LSF1079-2.webp": "2afa0bf143fa6fd6ec64d846697acf1696636ac2d585b530089078325eb27b1f",
               "images/shop-ferrari-LSF1079-3.webp": "74dbc1454bf71c0d43041563769f4a6fc7831327bcfc16785087b9852fb0f6ca",
-              "images/shop-ferrari-LSF1079-4.webp": "5dc3c01a041b839bc881ff7711fed873f2997535060c007c917df54561fac61a",
-              "images/shop-ferrari-LSF1079-5.webp": "b24ff34e91226992167876b6265bfa72b608df8ce5534111ab0974af29182e8f",
-              "images/shop-ferrari-LSF1079-6.webp": "be81be71834aa48504e62c8fd92beae1fd5636e63512946892b40c7e339e0d70",
-              "images/shop-ferrari-LSF1079-7.webp": "557a521cd182e72def10f825bbd0bab5046b73ad435cbbae7d7d8ac0fac6a38a",
-              "images/shop-ferrari-LSF1079-8.webp": "2ff1f53be0a707b5ff97ac72a5536ec2f8e7b31e39279283d9668848735fb235",
-              "images/shop-ferrari-LSF1079-9.webp": "9caa8065b287b5410b4276c7661a58398216808f864d3155d51061f9d698a30a",
-              "images/shop-ferrari-LSF1079-10.webp": "fed75b50f9205f29f7003dc93989052733ef452541ce27fef4d969731d822614",
-              "images/shop-ferrari-LSF1079-11.webp": "b136c7a18f68dd2978b54fb0d551a578dd97462d11d5652e666cf19b6e148190",
-              "images/shop-ferrari-LSF1079-12.webp": "b4279bc0d6ae4c029c5519d875308e9c468e1c433288548f61258a81d0267403"
+              "images/shop-ferrari-LSF1079-4.webp": "5dc3c01a041b839bc881ff7711fed873f2997535060c007c917df54561fac61a"
             }
           },
           "image_counts": {
@@ -33384,37 +33819,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S084-1.webp",
-              "images/spark-64S084-2.webp",
-              "images/spark-64S084-3.webp",
-              "images/spark-64S084-4.webp",
-              "images/spark-64S084-5.webp",
-              "images/spark-64S084-6.webp",
-              "images/spark-64S084-7.webp",
-              "images/spark-64S084-8.webp",
-              "images/spark-64S084-9.webp",
-              "images/spark-64S084-10.webp",
-              "images/spark-64S084-11.webp",
-              "images/spark-64S084-12.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S084-1.webp": "d3173376fdd726cedca6aa8fb4bc21d3d101c2b400be26feed76fb76527dc879",
-              "images/spark-64S084-2.webp": "cb55177753bbd5a828a3fd1bde87e21473953e87ddf5ba5e60fb7955f8df0c9f",
-              "images/spark-64S084-3.webp": "b167ef83d1ac1a5c542aed924e96d09dc396df12314ba4436f63fa6ab3bb0723",
-              "images/spark-64S084-4.webp": "14b4ff1bdd42d807eaaefe2c8df853ea6c72ac666fd6daab1d0671f7e32efa5f",
-              "images/spark-64S084-5.webp": "1b2d254ee7abbd120467e346d196125c598b9b9fab8a858a1df3bba59bca6f40",
-              "images/spark-64S084-6.webp": "a28df61bd416795da9dcb92ac852bf8d338cce02f45cf26b233a76e2bad9b29a",
-              "images/spark-64S084-7.webp": "6583f14c1944bdc4cf9986c63d073807ba2fb83ae5acc7a1303c7cb70f1cf81d",
-              "images/spark-64S084-8.webp": "869beffd12900ea9df46884dff09f72b8f7b38a720adc460bd35d10985db7ee4",
-              "images/spark-64S084-9.webp": "0e78c86613694acc319dd59a1da4adcec5b307e532b84fdb9235ecfc05c49264",
-              "images/spark-64S084-10.webp": "185650de1691adf013b7fbc65335fc7a66ee4c19e3dd40f7bf288ac4c2f41ed5",
-              "images/spark-64S084-11.webp": "933254222905bf1d15f7b299cf764f0036751802ce87252cf1ce466dddf1bb65",
-              "images/spark-64S084-12.webp": "2fcdfda0a99b421029fd4827a0a112062f4ba2c2da91deadbc6deaed91017228"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 12,

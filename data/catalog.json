@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:33:37.769226+00:00",
+  "generated_at": "2026-12-18T02:45:02.668494+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -12170,6 +12170,8 @@
         "images/shop-ferrari-LSF1078-10.webp",
         "images/shop-ferrari-LSF1078-11.webp",
         "images/shop-ferrari-LSF1078-12.webp",
+        "images/shop-ferrari-LSF1078-13.webp",
+        "images/shop-ferrari-LSF1078-14.webp",
         "images/looksmart-LSF1078-1.jpg",
         "images/looksmart-LSF1078-2.jpg"
       ],
@@ -12178,7 +12180,8 @@
         "Scale": "1/43",
         "Material": "Resin",
         "Manufacturer": "Looksmart",
-        "Product number": "LSF1078"
+        "Product number": "LSF1078",
+        "Model": "SF-25"
       },
       "description": "GTIN/EAN: 9580006144577",
       "brand": "Looksmart",
@@ -12302,6 +12305,9 @@
         "images/shop-ferrari-LSF1079-10.webp",
         "images/shop-ferrari-LSF1079-11.webp",
         "images/shop-ferrari-LSF1079-12.webp",
+        "images/shop-ferrari-LSF1079-13.webp",
+        "images/shop-ferrari-LSF1079-14.webp",
+        "images/shop-ferrari-LSF1079-15.webp",
         "images/looksmart-LSF1079-1.jpg",
         "images/looksmart-LSF1079-2.jpg"
       ],
@@ -12310,7 +12316,8 @@
         "Scale": "1/43",
         "Material": "Resin",
         "Manufacturer": "Looksmart",
-        "Product number": "LSF1079"
+        "Product number": "LSF1079",
+        "Model": "SF-25"
       },
       "description": "GTIN/EAN: 9580006144584",
       "brand": "Looksmart",
@@ -23769,6 +23776,8 @@
         "images/shop-ferrari-LSF1080-10.webp",
         "images/shop-ferrari-LSF1080-11.webp",
         "images/shop-ferrari-LSF1080-12.webp",
+        "images/shop-ferrari-LSF1080-13.webp",
+        "images/shop-ferrari-LSF1080-14.webp",
         "images/looksmart-LSF1080-1.jpg",
         "images/looksmart-LSF1080-2.jpg"
       ],
@@ -23814,6 +23823,8 @@
         "images/shop-ferrari-LSF1081-10.webp",
         "images/shop-ferrari-LSF1081-11.webp",
         "images/shop-ferrari-LSF1081-12.webp",
+        "images/shop-ferrari-LSF1081-13.webp",
+        "images/shop-ferrari-LSF1081-14.webp",
         "images/looksmart-LSF1081-1.jpg",
         "images/looksmart-LSF1081-2.jpg"
       ],
@@ -23904,7 +23915,9 @@
         "images/shop-ferrari-LSF1083-9.webp",
         "images/shop-ferrari-LSF1083-10.webp",
         "images/shop-ferrari-LSF1083-11.webp",
-        "images/shop-ferrari-LSF1083-12.webp"
+        "images/shop-ferrari-LSF1083-12.webp",
+        "images/shop-ferrari-LSF1083-13.webp",
+        "images/shop-ferrari-LSF1083-14.webp"
       ],
       "properties": {
         "Year": "2026",
