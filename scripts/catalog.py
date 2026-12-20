@@ -17,6 +17,7 @@ from urllib.request import Request, urlopen
 
 import monitor
 import manual_products
+from image_names import image_prefix
 from paths import DOCS, CATALOG_FILE
 
 
@@ -375,7 +376,7 @@ def bbr_product_fields(product_id, listing):
 
 def build_bbr_product(product_id, listing):
     gallery = fetch_bbr_images(listing)
-    images = download_unique_images(gallery, product_id, fetch=gallery.__getitem__)
+    images = download_unique_images(gallery, image_prefix("bbr", listing["product_number"]), fetch=gallery.__getitem__)
     return bbr_product_fields(product_id, listing) | {"images": images}
 
 
@@ -386,7 +387,7 @@ def ferrari_image_id(listing, source):
     sku = listing["product_number"].strip().upper()
     if not re.fullmatch(r"[A-Z0-9_-]+", sku):
         raise ValueError(f"Invalid Ferrari product code: {sku}")
-    return f"{source}-{sku}"
+    return image_prefix(source, sku)
 
 
 def build_product(product_id, listing, detail=None):
@@ -400,9 +401,10 @@ def build_product(product_id, listing, detail=None):
         name = fields.get("name") or listing["name"]
         if not images and listing.get("image_url"):
             images = [listing["image_url"]]
-        local_images = download_unique_images(images, product_id)
         model_match = re.search(r"\b(?:W17|VF-26|AMR26|VCARB\s*03|MAC-26|A526|R26|RB22|FW48|MCL40|SF-26)\b", name, re.I)
         properties = {"Year": listing.get("year", "2026"), "Product number": listing.get("product_number", ""), "Scale": listing.get("scale", ""), **scraped_properties}
+        brand = "BBR" if properties["Product number"].upper().startswith("BBR") else "Minichamps"
+        local_images = download_unique_images(images, image_prefix(brand, properties["Product number"]))
         if title_year := year_from_title(name):
             properties["Year"] = title_year
         if "Scale" in properties:
@@ -412,7 +414,7 @@ def build_product(product_id, listing, detail=None):
         return {
             "id": product_id, "name": name, "url": listing["url"],
             "images": local_images, "properties": {key: value for key, value in properties.items() if value},
-            "description": "", "brand": "BBR" if str(properties.get("Product number", "")).upper().startswith("BBR") else "Minichamps", "price": fields.get("price", ""), "currency": fields.get("currency", "EUR"), "gtin": "",
+            "description": "", "brand": brand, "price": fields.get("price", ""), "currency": fields.get("currency", "EUR"), "gtin": "",
             "weight": "", "length": "", "availability": {"vorbestellbar": "Pre-order", "preorder": "Pre-order", "auf lager": "Available", "sofort lieferbar": "Available", "in stock": "Available", "sold out": "Sold out", "ausverkauft": "Sold out"}.get((scraped_properties.get("Availability") or listing.get("availability", "")).strip().lower(), scraped_properties.get("Availability") or listing.get("availability", "")),
         }
     if source == "sparkmodel":
@@ -426,7 +428,7 @@ def build_product(product_id, listing, detail=None):
         ]
         if not images and listing.get("image_url"):
             images = [listing["image_url"]]
-        local_images = download_unique_images(images, product_id)
+        local_images = download_unique_images(images, image_prefix("spark", detail.get("code") or listing["product_number"]))
         name = monitor.clean_product_name(detail.get("name") or listing["name"])
         properties = {
             "Manufacturer": detail.get("manufacturer_name") or listing.get("manufacturer", ""),
@@ -503,7 +505,7 @@ def build_product(product_id, listing, detail=None):
         fields, properties, images = parse_detail(monitor.request(listing["url"]))
     if not images and listing.get("image_url"):
         images = [listing["image_url"]]
-    image_id = product_id
+    image_id = image_prefix("spark", properties.get("Product number") or listing["product_number"])
     if source == "sparkmodelshop" and listing.get("manufacturer", "").lower() == "looksmart":
         image_id = ferrari_image_id(listing, "shop-ferrari")
     local_images = download_unique_images(images, image_id)

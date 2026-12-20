@@ -7,6 +7,7 @@ import re
 import uuid
 from pathlib import Path
 
+from image_names import image_prefix
 from paths import DOCS, CATALOG_FILE
 FILE = DOCS / 'manual-products.js'
 CACHE = DOCS.parent / 'tmp' / 'image-hashes.json'
@@ -96,6 +97,49 @@ def merge(catalog, data):
     result['products'] = list(products.values())
     return result
 
+
+def store_uploads(entry, decoded, data):
+    """Keep existing sequence numbers and never reuse another product's file."""
+    folder = DOCS / 'manual-images'
+    if folder.resolve() != DOCS.resolve() / 'manual-images':
+        raise ValueError('手动图片目录无效')
+    prefix = image_prefix(entry['fields']['brand'], entry['fields']['model'])
+    pattern = re.compile(re.escape(prefix) + r'-(\d+)\.(jpg|png|gif|webp)')
+    images = []
+    seen = set()
+    index = 0
+
+    def store(raw, ext):
+        nonlocal index
+        folder.mkdir(exist_ok=True)
+        while True:
+            index += 1
+            path = folder / f'{prefix}-{index}{ext}'
+            try:
+                with path.open('xb') as out:
+                    out.write(raw)
+                return 'manual-images/' + path.name
+            except FileExistsError:
+                continue
+
+    for src in entry['images']:
+        path = DOCS / src
+        if path.parent == folder:
+            if match := pattern.fullmatch(path.name):
+                index = max(index, int(match[1]))
+            else:
+                # Changing the SKU or brand also renames retained manual photos.
+                src = store(path.read_bytes(), path.suffix)
+        images.append(src)
+        seen.add(data['imageHashes'].get(src) or image_hash(src))
+    for raw, ext, digest in decoded:
+        entry['hiddenHashes'] = [h for h in entry['hiddenHashes'] if h != digest]
+        if digest not in seen:
+            images.append(store(raw, ext))
+            seen.add(digest)
+    entry['images'] = images
+
+
 def save_product(payload):
     catalog = json.loads(CATALOG_FILE.read_text(encoding='utf-8'))
     data = read_data()
@@ -119,6 +163,7 @@ def save_product(payload):
         raise ValueError('货号已存在，请修改已有商品')
     product_id = product_id or 'manual-' + uuid.uuid4().hex
     entry = copy.deepcopy(data['entries'].get(product_id, {'images': [], 'hiddenHashes': []}))
+    old_uploads = {src for src in entry['images'] if Path(src).parent == Path('manual-images')}
     name = payload.get('name', '').strip() or f"{fields['manufacturer']} {fields['model']} {fields['year']}"
     url = payload.get('url', '').strip()
     if url and not re.match(r'^https?://', url, re.I):
@@ -165,18 +210,14 @@ def save_product(payload):
         elif raw[:4] == b'RIFF' and raw[8:12] == b'WEBP': ext = '.webp'
         else: raise ValueError('只支持 PNG、JPEG、GIF、WebP 图片')
         digest = hashlib.sha256(raw).hexdigest()
-        src = 'manual-images/' + digest + ext
-        decoded.append((src, raw, digest))
-    for src, raw, digest in decoded:
-        path = DOCS / src
-        path.parent.mkdir(exist_ok=True)
-        if not path.exists(): path.write_bytes(raw)
-        entry['hiddenHashes'] = [h for h in entry['hiddenHashes'] if h != digest]
-        if src not in entry['images']: entry['images'].append(src)
+        decoded.append((raw, ext, digest))
+    store_uploads(entry, decoded, data)
     data['entries'][product_id] = entry
     changed = set(current['images']) | set(entry['images'])
     data = sync_hashes(catalog, data, changed=changed)
     import shards
     merged = merge(catalog, data)
     shards.publish(catalog=merged)
+    for src in old_uploads.difference(entry['images']):
+        (DOCS / src).unlink(missing_ok=True)
     return {'id': product_id, 'catalog': merged}

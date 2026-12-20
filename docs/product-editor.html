@@ -13,6 +13,6 @@
 <label>商品链接<input name="url" type="url" placeholder="https://…（可选）"></label><label class="full">商品描述<textarea name="description" rows="3"></textarea></label></div>
 <h3>其他商品详情</h3><div id="extra-properties"></div><button id="add-property" type="button">＋ 添加详情项</button><p>填写字段名称和内容，例如车手、比赛、材质。保存后展示在商品详情中。</p>
 <label>增加图片（可多选，PNG / JPEG / GIF / WebP，每张不超过 15 MB）<input id="uploads" type="file" multiple accept="image/png,image/jpeg,image/gif,image/webp"></label>
-<div id="images" class="images"></div><p>图片点击可看大图。删除与新增在点击保存后生效；相同图片按文件内容去重。</p><button id="save" type="submit">保存商品</button><p id="status" role="status"></p></form></section></main>
+<div id="images" class="images"></div><p>点击图片可看大图。每件商品单独保存图片。删除手动图片并保存后，会同时删除本地文件。采集图片仅在当前商品中隐藏。</p><button id="save" type="submit">保存商品</button><p id="status" role="status"></p></form></section></main>
 <dialog id="preview"><img alt="商品大图"></dialog>
 <script src="data-loader.js?v=4"></script><script src="product-editor.js"></script></html>

@@ -162,7 +162,7 @@ def build_product(product_id, listing):
         props['Expected release'] = listing['release']
     offer = data.get('offers', {})
     return dict(id=product_id, name=listing['name'], url=listing['url'],
-                images=catalog.download_unique_images(images, product_id, workers=1, fetch=image_bytes), properties=props,
+                images=catalog.download_unique_images(images, catalog.image_prefix("burago", props["Product number"]), workers=1, fetch=image_bytes), properties=props,
                 description=data.get('description', ''), brand='Burago', price=str(offer.get('price', '')),
                 currency=offer.get('priceCurrency', 'EUR'), gtin=data.get('gtin', ''), weight='', length='',
                 availability=listing['availability'], image_urls=images)
