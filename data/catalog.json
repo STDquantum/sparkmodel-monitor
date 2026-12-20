@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:17:14.329363+00:00",
+  "generated_at": "2026-12-20T16:11:08.841702+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -14141,7 +14141,7 @@
         "Product number": "117251012",
         "Scale": "1/18",
         "Properties": "Download product data sheet as PDF",
-        "Availability": "in stock",
+        "Availability": "sold out",
         "Brand": "MERCEDES-BENZ",
         "Driver": "ANTONELLI, ANDREAS KIMI",
         "Material": "RESIN",
@@ -14154,7 +14154,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Available"
+      "availability": "Sold out"
     },
     {
       "id": "minichamps-019a8919868f73b99244bc79779b4484",
@@ -26571,7 +26571,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-64S082",
@@ -29171,8 +29171,8 @@
       "name": "Mercedes-AMG PETRONAS F1 Team W17 No.12 Winner Japanese GP 2026 \nKimi Antonelli\n(With figurine)",
       "url": "https://www.sparkmodel.com/products/ccce978f-5ee4-490e-83ca-9a6e0ff04ca3",
       "images": [
-        "images/spark-S9365-2.webp",
         "images/spark-S9365-1.webp",
+        "images/spark-S9365-2.webp",
         "images/spark-S9365-3.webp",
         "images/spark-S9365-4.webp",
         "images/spark-S9365-5.webp",
@@ -29201,7 +29201,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-S9366",
@@ -31924,7 +31924,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-S9632",
@@ -32847,7 +32847,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-S9672",
@@ -33200,7 +33200,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-S9682",
@@ -33910,7 +33910,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Latest models"
+      "availability": "Catalogue"
     },
     {
       "id": "spark-Y438",
