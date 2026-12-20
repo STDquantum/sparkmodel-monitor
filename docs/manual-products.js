@@ -398,31 +398,6 @@ window.MANUAL_PRODUCT_DATA={
       "images": [],
       "hiddenHashes": []
     },
-    "burago-204807": {
-      "fields": {},
-      "properties": {},
-      "images": [
-        "manual-images/burago-18-56813-16-1.jpg",
-        "manual-images/burago-18-56813-16-2.jpg",
-        "manual-images/burago-18-56813-16-3.jpg",
-        "manual-images/burago-18-56813-16-4.jpg",
-        "manual-images/burago-18-56813-16-5.jpg"
-      ],
-      "hiddenHashes": []
-    },
-    "burago-204806": {
-      "fields": {},
-      "properties": {},
-      "images": [
-        "manual-images/burago-18-56813-44-1.webp",
-        "manual-images/burago-18-56813-44-2.jpg",
-        "manual-images/burago-18-56813-44-3.jpg",
-        "manual-images/burago-18-56813-44-4.jpg",
-        "manual-images/burago-18-56813-44-5.jpg",
-        "manual-images/burago-18-56813-44-6.jpg"
-      ],
-      "hiddenHashes": []
-    },
     "burago-203646": {
       "fields": {
         "name": "RACING BULLS F1 VCARB-03 TEAM VISA CASH APP N 30 SEASON 2026 LIAM LAWSON - WITH PILOT AND SHOWCASE",
@@ -1152,15 +1127,6 @@ window.MANUAL_PRODUCT_DATA={
         "37011e1494c69542ea5669958a6c0d1da15bb593cd1fd3344a975db43eb6d6ed"
       ],
       "hiddenProperties": []
-    },
-    "burago-203661": {
-      "fields": {},
-      "properties": {},
-      "images": [
-        "manual-images/burago-18-38284A-1.png",
-        "manual-images/burago-18-38284A-2.jpg"
-      ],
-      "hiddenHashes": []
     },
     "burago-203658": {
       "fields": {
@@ -5563,19 +5529,6 @@ window.MANUAL_PRODUCT_DATA={
     "images/spark-Y442-1.webp": "c707981dde8ce65a7297841867bd4931c7bd0a57607db61e6f3e9ac6db867ab2",
     "images/spark-Y442-2.webp": "1da7aeaf4268199f3ec4aab82d7a0f77692287c6ece6f379d907c6136dba4133",
     "images/spark-Y442-3.webp": "4edf70f3ff005d66743df6d79e291ae8ebbca3aa23a491cf00c3e35a1e2cbdb1",
-    "manual-images/burago-18-38284A-1.png": "7764de7c92422d7cc0864ba5537c51bbf443e43f49bca2f001b6d7ee2f3498ec",
-    "manual-images/burago-18-38284A-2.jpg": "ecb768c936ec4a2fd754da4cc8c01d1a9b2c5f22c37e5452df1724889b0f2a70",
-    "manual-images/burago-18-56813-16-1.jpg": "3d63abcedebf2f2d7f09c3bce7a2e5094da74921fb2149ef682d2c09f54b3d30",
-    "manual-images/burago-18-56813-16-2.jpg": "1ef2e821c290785db2efbe53539fade47ec85af90a7e90e8143e351291505810",
-    "manual-images/burago-18-56813-16-3.jpg": "889cca26f7aedfc481d55a30c1a48829ffc7533ce7705d332e66649f9c8832bc",
-    "manual-images/burago-18-56813-16-4.jpg": "45ed77e8572aebe760233935a3574eb87e86d5644de589f592b3f1e682ac8ac4",
-    "manual-images/burago-18-56813-16-5.jpg": "2fdc4ba459c1f768b058a4fdef408cf2315f905d3931455e559b51d17da1dec9",
-    "manual-images/burago-18-56813-44-1.webp": "7e76f975cc0089d4a9e6ca0f14d598729476bdeeeed24e972d236d0493499f7e",
-    "manual-images/burago-18-56813-44-2.jpg": "3d63abcedebf2f2d7f09c3bce7a2e5094da74921fb2149ef682d2c09f54b3d30",
-    "manual-images/burago-18-56813-44-3.jpg": "1ef2e821c290785db2efbe53539fade47ec85af90a7e90e8143e351291505810",
-    "manual-images/burago-18-56813-44-4.jpg": "889cca26f7aedfc481d55a30c1a48829ffc7533ce7705d332e66649f9c8832bc",
-    "manual-images/burago-18-56813-44-5.jpg": "45ed77e8572aebe760233935a3574eb87e86d5644de589f592b3f1e682ac8ac4",
-    "manual-images/burago-18-56813-44-6.jpg": "2fdc4ba459c1f768b058a4fdef408cf2315f905d3931455e559b51d17da1dec9",
     "manual-images/minichamps-363250004-1.jpg": "2e1abbc5e3623d37bc1fa26bf3a1c63c82cb51d38813e4d61562f513f5cb8366",
     "manual-images/minichamps-447250201-1.jpg": "f21e1e45437113a356b6081349d6c8327139d827f7c27ad13f37ea421f8ce0d2",
     "manual-images/minichamps-447251063-1.jpg": "711b6c414a4e2b71f53f44a561d1739e0b790b6600c4d87ecaa257b37aaccc22",
