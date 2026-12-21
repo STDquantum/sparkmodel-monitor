@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:40:31.450090+00:00",
+  "generated_at": "2026-12-21T19:30:25.720778+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -29505,17 +29505,17 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-S9375",
       "name": "Cadillac Formula 1 Team MAC-26 No.77 Australian GP 2026 \nValtteri Bottas\nWith pit board",
       "url": "https://www.sparkmodel.com/products/a7da3da9-91c8-49d4-8197-afe5531910c5",
       "images": [
+        "images/spark-S9375-1.webp",
         "images/spark-S9375-2.webp",
         "images/spark-S9375-3.webp",
         "images/spark-S9375-4.webp",
-        "images/spark-S9375-1.webp",
         "images/spark-S9375-5.webp",
         "images/spark-S9375-6.webp",
         "images/spark-S9375-7.webp",
@@ -29542,7 +29542,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-S9376",
@@ -31882,10 +31882,10 @@
       "name": "Mercedes-AMG PETRONAS F1 Team F1 W16 E Performance No.63 Winner Singapore GP 2025 \nGeorge Russell",
       "url": "https://www.sparkmodel.com/products/208cb255-1183-40e9-8370-7368a5a746ab",
       "images": [
+        "images/spark-S9630-1.webp",
         "images/spark-S9630-2.webp",
         "images/spark-S9630-3.webp",
         "images/spark-S9630-4.webp",
-        "images/spark-S9630-1.webp",
         "images/spark-S9630-5.webp",
         "images/spark-S9630-6.webp",
         "images/spark-S9630-7.webp",
@@ -31912,7 +31912,7 @@
       "gtin": "",
       "weight": "",
       "length": "",
-      "availability": "Coming soon"
+      "availability": "Latest models"
     },
     {
       "id": "spark-S9631",
