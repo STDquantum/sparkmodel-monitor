@@ -1,6 +1,46 @@
 {
   "updates": [
     {
+      "date": "2026-12-24T14:38:49.172784+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "spark-S9341",
+          "name": "Oracle Red Bull Racing RB22 No.6 3rd Monaco GP 2026 \nIsack Hadjar\n(With number board)",
+          "url": "https://www.sparkmodel.com/products/3df49158-409e-4c3a-9521-a17d5bec688e",
+          "product_number": "S9341",
+          "scale": "1/43",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/abe52525-b852-4d02-af75-a39c7808a565.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/9dc0c836-094e-4c26-b8b5-70de5389a490.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-S9341-2.webp",
+              "images/spark-S9341-3.webp"
+            ],
+            "changed": [
+              "images/spark-S9341-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9341-2.webp": "df96ec3425510731209d17e569228c20b49e79b1d0c0d8649e6a7c94f687c719",
+              "images/spark-S9341-3.webp": "c06ade86a2bfd5f7f85d98837ae7563aaeee78c74cd0596f1b538daf81ba18f7",
+              "images/spark-S9341-1.webp": "122ef933519a754eb268866117aee0d3396753aa70a1761c80571966b326fbce"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-21T19:30:25.720778+00:00",
       "entries": [
         {
@@ -38924,15 +38964,11 @@
           "scale": "1/43",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-S9341-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-S9341-1.webp": "b213a88f70a36db9663e2ae70f67f780c8206fbe147153bf720eb250893e6379"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
