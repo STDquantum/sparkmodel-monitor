@@ -103,5 +103,13 @@ const F1Sort = (() => {
     });
     return rows.map(row => row.item);
   }
-  return {sort};
+  function defaultOrder(by) {
+    return ['published','shipped','updated'].includes(by) ? 'desc' : 'asc';
+  }
+  function setOrder(button,order) {
+    button.dataset.order = order;
+    button.textContent = order === 'asc' ? '↑' : '↓';
+    button.title = order === 'asc' ? '升序' : '降序';
+  }
+  return {sort,defaultOrder,setOrder};
 })();
