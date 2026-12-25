@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:38:49.172784+00:00",
+  "generated_at": "2026-12-25T06:48:45.620129+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -27657,7 +27657,16 @@
       "images": [
         "images/spark-64S141-1.webp",
         "images/spark-64S141-2.webp",
-        "images/spark-64S141-3.webp"
+        "images/spark-64S141-3.webp",
+        "images/spark-64S141-4.webp",
+        "images/spark-64S141-5.webp",
+        "images/spark-64S141-6.webp",
+        "images/spark-64S141-7.webp",
+        "images/spark-64S141-8.webp",
+        "images/spark-64S141-9.webp",
+        "images/spark-64S141-10.webp",
+        "images/spark-64S141-11.webp",
+        "images/spark-64S141-12.webp"
       ],
       "properties": {
         "Manufacturer": "Mercedes F1",

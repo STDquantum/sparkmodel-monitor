@@ -1,6 +1,64 @@
 {
   "updates": [
     {
+      "date": "2026-12-25T06:48:45.620129+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "spark-64S141",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Chinese GP 2026 \nKimi Antonelli",
+          "url": "https://www.sparkmodel.com/products/c2098e0e-681f-4267-a415-6082ac448091",
+          "product_number": "64S141",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/7d77764c-2f34-41cd-bc4a-e3dea01934e9.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/60e8d331-db2e-4346-b58d-e6388b8c5d2f.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-64S141-4.webp",
+              "images/spark-64S141-5.webp",
+              "images/spark-64S141-6.webp",
+              "images/spark-64S141-7.webp",
+              "images/spark-64S141-8.webp",
+              "images/spark-64S141-9.webp",
+              "images/spark-64S141-10.webp",
+              "images/spark-64S141-11.webp",
+              "images/spark-64S141-12.webp"
+            ],
+            "changed": [
+              "images/spark-64S141-1.webp",
+              "images/spark-64S141-2.webp",
+              "images/spark-64S141-3.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S141-4.webp": "96166943f93758a81e36bde7846944e76ad5061b357164cdf8968c6ff3538418",
+              "images/spark-64S141-5.webp": "b265fade0f9d89eeaad216b91209b3ddd3544c32dddf1ad78069a71307ce465e",
+              "images/spark-64S141-6.webp": "9f2839adb84a2c0fcfde93a41f8cd9707a8a1780c99660422780038915617ca7",
+              "images/spark-64S141-7.webp": "712dadc8533a216d36dde1a2f95697cb9c442f3f9286045e1dcfd1e09da38eaa",
+              "images/spark-64S141-8.webp": "658a2b596800026ec40be42cdb24cdff6e926a961173cf70da42447bec380d88",
+              "images/spark-64S141-9.webp": "6d8b9a2bd9ddd8c5a7c9999b0de9e71fb40c89615fc6ef3fa80daacf369a5b1b",
+              "images/spark-64S141-10.webp": "1c98860b0e1b5e45f4a4c8f1a9796946b5986857501b364fae96a4b91bd21c22",
+              "images/spark-64S141-11.webp": "a08a3fded9e895b87cdc12cd1cc60ed742fce4a37e60ccb8b9d6a8d11bec0a3d",
+              "images/spark-64S141-12.webp": "d7d678f01f45c3977946e1e3f2dde11bc9e71ddd682f4219a7bd2cfe6119f1c2",
+              "images/spark-64S141-1.webp": "e92ca2185309f604504f62d1401ce32edc01ac7d16547357ee68c0eb91aa69d7",
+              "images/spark-64S141-2.webp": "5269f02855a74d1a92d7ea0fb355ec14db22490874c66ab60afb2819485ea1f4",
+              "images/spark-64S141-3.webp": "d6b6b3e7223065fcd193f0bea76db34e61d015c0a33815f621de86f2c65d5325"
+            }
+          },
+          "image_counts": {
+            "added": 9,
+            "changed": 3
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-24T14:38:49.172784+00:00",
       "entries": [
         {
@@ -37978,19 +38036,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S141-1.webp",
-              "images/spark-64S141-2.webp",
-              "images/spark-64S141-3.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S141-1.webp": "688674ce13d3921bf2a4ed227c9d7de4f6761ba2b58eb7fc705eee03bb42c0fa",
-              "images/spark-64S141-2.webp": "ed183dcc9f7beca1ce05eee5c21e80238c19b37f57ca0979109e3cb78ecdb2ad",
-              "images/spark-64S141-3.webp": "c2f6a4c40088ea562954048baddc61f2c37b55aaecbc8c140d5830771adf3957"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 3,

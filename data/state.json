@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-24T14:38:47.698517+00:00",
+  "updated_at": "2026-12-25T06:48:41.677397+00:00",
   "total": 1074,
   "items": {
     "bbr-bbr1229c16": {
@@ -10672,7 +10672,7 @@
       "source_id": "c2098e0e-681f-4267-a415-6082ac448091",
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Chinese GP 2026 \nKimi Antonelli",
       "url": "https://www.sparkmodel.com/products/c2098e0e-681f-4267-a415-6082ac448091",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/7d77764c-2f34-41cd-bc4a-e3dea01934e9.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/60e8d331-db2e-4346-b58d-e6388b8c5d2f.webp",
       "availability": "In development",
       "product_number": "64S141",
       "scale": "1/64",
@@ -13179,7 +13179,7 @@
   "changes": {
     "added": [],
     "changed": [
-      "spark-S9341"
+      "spark-64S141"
     ],
     "removed": []
   }
