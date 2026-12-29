@@ -1,6 +1,42 @@
 {
   "updates": [
     {
+      "date": "2026-12-29T18:36:21.717341+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "looksmart-20508",
+          "name": "Ferrari SF-25 No.44 Winner Sprint Race China GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-winner-sprint-race-china-gp-2025-lewis-hamilton/ls1215-de",
+          "product_number": "LS1215",
+          "scale": "1/12",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Available",
+              "after": "Sold out"
+            },
+            {
+              "field": "Model",
+              "before": "",
+              "after": "SF-25"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-29T10:57:42.887469+00:00",
       "entries": [
         {

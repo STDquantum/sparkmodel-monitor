@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:57:42.887469+00:00",
+  "generated_at": "2026-12-29T18:36:21.717341+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -12901,7 +12901,8 @@
         "Scale": "1/12",
         "Material": "Resin",
         "Manufacturer": "Looksmart",
-        "Product number": "LS1215"
+        "Product number": "LS1215",
+        "Model": "SF-25"
       },
       "description": "The Ferrari SF-25, carrying number 44, took victory in the Sprint Race at the 2025 China Grand Prix with Lewis Hamilton at the wheel. This result marked a significant moment in Hamilton's career with the Scuderia, having joined the team for the 2025 season after his historic tenure at Mercedes. The Sprint Race win in Shanghai demonstrated Hamilton's adaptability to new machinery and Ferrari's competitive form in the early phase of the 2025 campaign. The SF-25 represented Ferrari's continued development under updated technical regulations, engineered to extract maximum performance from the current aerodynamic and power unit formula. GTIN/EAN: 9580006151797",
       "brand": "Looksmart",
@@ -12910,7 +12911,7 @@
       "gtin": "9580006151797",
       "weight": "6 kg",
       "length": "",
-      "availability": "Available",
+      "availability": "Sold out",
       "looksmart": {
         "url": "https://looksmartmodels.com/product/ferrari-sf-25-china-gp-sprint-race-winner-2025-lewis-hamilton-scale-112/",
         "image_url": "https://looksmartmodels.com/wp-content/uploads/2025/12/LS1215-6-500x333.jpg",
