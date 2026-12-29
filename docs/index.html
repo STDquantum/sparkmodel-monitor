@@ -52,13 +52,19 @@
 <dialog id="modal" aria-label="查看商品图片"><div class="modal-top"><div class="modal-heading"><a class="modal-title" id="modal-link" target="_blank" rel="noreferrer"></a><span class="modal-meta" id="modal-meta"></span></div><div class="modal-actions"><button class="locate" id="locate-product" type="button">定位商品</button><button class="close" type="button" aria-label="关闭">关闭 ×</button></div></div><div class="stage"><button class="nav product-nav" data-product-step="-1" aria-label="上一件商品" title="上一件商品">«</button><button class="nav" data-image-step="-1" aria-label="当前商品上一张图片" title="上一张图片">‹</button><img id="modal-image" alt="商品图片"><button class="nav" data-image-step="1" aria-label="当前商品下一张图片" title="下一张图片">›</button><button class="nav product-nav" data-product-step="1" aria-label="下一件商品" title="下一件商品">»</button></div><div id="modal-thumbs"></div></dialog>
 <a id="return-updates" class="return-updates" href="#" hidden>↶ 返回更新报告</a>
 <button id="back-to-top" type="button" hidden>↑ 回到顶部</button>
-<script src="data-loader.js?v=4"></script>
-<script src="infinite-feed.js"></script>
-<script src="gallery-gestures.js"></script>
-<script src="f1-teams.js"></script>
-<script src="product-updated.js?v=2"></script>
-<script src="product-times.js"></script>
-<script src="product-times-ui.js"></script>
+<script>
+// Keep parser order: the UI reads the time tables as soon as it executes.
+{
+  const revision = Date.now();
+  const scripts = [
+    'data-loader', 'infinite-feed', 'gallery-gestures', 'f1-teams',
+    'product-updated', 'product-times', 'product-times-ui'
+  ];
+  document.write(scripts.map(name =>
+    '<script src="' + name + '.js?v=' + revision + '"><\/script>'
+  ).join(''));
+}
+</script>
 <script>
 const grid=document.querySelector('#grid'), modal=document.querySelector('#modal'), search=document.querySelector('#search'), year=document.querySelector('#year'), selects=['year','team','brand','gp','scale','sample','availability-filter','shipped','sort'].map(id=>document.querySelector('#'+id)),gp=document.querySelector('#gp'),gpPicker=document.querySelector('.gp-picker'),gpTrigger=document.querySelector('.gp-trigger'),gpMenu=document.querySelector('#gp-menu');gpTrigger.addEventListener('click',()=>{if(!year.value)return;const open=gpPicker.classList.toggle('open');gpTrigger.setAttribute('aria-expanded',open)});gpMenu.addEventListener('click',event=>{const option=event.target.closest('[data-gp]');if(!option)return;gp.value=option.dataset.gp;gpTrigger.textContent=option.dataset.label;gpPicker.classList.remove('open');gpTrigger.setAttribute('aria-expanded','false');gp.dispatchEvent(new Event('change'))});document.addEventListener('click',event=>{if(!gpPicker.contains(event.target)){gpPicker.classList.remove('open');gpTrigger.setAttribute('aria-expanded','false')}});
 const filterToggle=document.querySelector('#toggle-filters'),filterCollapsedKey='sparkmodel-filters-collapsed';function setFiltersCollapsed(collapsed){document.querySelector('header').classList.toggle('filters-collapsed',collapsed);filterToggle.setAttribute('aria-expanded',String(!collapsed));filterToggle.textContent=collapsed?'↓ 展开筛选':'↑ 收起筛选';try{localStorage.setItem(filterCollapsedKey,String(collapsed))}catch{}}filterToggle.addEventListener('click',()=>setFiltersCollapsed(!document.querySelector('header').classList.contains('filters-collapsed')));try{setFiltersCollapsed(localStorage.getItem(filterCollapsedKey)==='true')}catch{}
