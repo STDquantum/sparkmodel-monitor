@@ -58,8 +58,8 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-25T06:48:41.677397+00:00",
-  "total": 1074,
+  "updated_at": "2026-12-29T10:57:34.938222+00:00",
+  "total": 1094,
   "items": {
     "bbr-bbr1229c16": {
       "product_id": "bbr-bbr1229c16",
@@ -9539,6 +9539,18 @@
         "availability": "Future production"
       }
     },
+    "spark-08SP330": {
+      "source": "sparkmodel",
+      "source_id": "74dfcf13-b7d0-4971-9628-464042cacec6",
+      "name": "McLaren MCL39 No.4 3rd Abu Dhabi GP 2025\nLando Norris\nF1 Drivers' World Champion 2025",
+      "url": "https://www.sparkmodel.com/products/74dfcf13-b7d0-4971-9628-464042cacec6",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/23bfaea3-d388-49a7-817a-0c87eecf7da4.webp",
+      "availability": "",
+      "product_number": "08SP330",
+      "scale": "1/8",
+      "year": "2025",
+      "manufacturer": "McLaren"
+    },
     "spark-12S054": {
       "source": "sparkmodel",
       "source_id": "06508fae-b090-42b3-8742-a7619ae62c2b",
@@ -9562,6 +9574,30 @@
       "scale": "1/12",
       "year": "2025",
       "manufacturer": "Red Bull"
+    },
+    "spark-12S076": {
+      "source": "sparkmodel",
+      "source_id": "3d6d2bf7-7356-4426-a797-d8536823c75c",
+      "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Winner Australian GP 2026 \nGeorge Russell",
+      "url": "https://www.sparkmodel.com/products/3d6d2bf7-7356-4426-a797-d8536823c75c",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/d39a17cd-5165-4c63-92db-44951af6186d.webp",
+      "availability": "In development",
+      "product_number": "12S076",
+      "scale": "1/12",
+      "year": "2026",
+      "manufacturer": "Mercedes F1"
+    },
+    "spark-12S077": {
+      "source": "sparkmodel",
+      "source_id": "1d38881f-046c-4b9f-8a80-6621cfee1e24",
+      "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 Winner Chinese GP 2026 \nKimi Antonelli",
+      "url": "https://www.sparkmodel.com/products/1d38881f-046c-4b9f-8a80-6621cfee1e24",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/5b34a6ce-fa4d-4e00-8f60-07d17bebfbf2.webp",
+      "availability": "In development",
+      "product_number": "12S077",
+      "scale": "1/12",
+      "year": "2026",
+      "manufacturer": "Mercedes F1"
     },
     "spark-12S078": {
       "source": "sparkmodel",
@@ -10163,6 +10199,54 @@
       "year": "2026",
       "manufacturer": "McLaren"
     },
+    "spark-18S1462": {
+      "source": "sparkmodel",
+      "source_id": "a43c3de9-d2b6-4afd-8aba-0d471c3f451c",
+      "name": "Audi Revolut F1 Team R26 No.27 Brazilian GP 2026\nNico Hulkenberg\n(rain tyres)",
+      "url": "https://www.sparkmodel.com/products/a43c3de9-d2b6-4afd-8aba-0d471c3f451c",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/ce86f5dd-df17-44bc-8102-aaab1d1e3778.webp",
+      "availability": "In development",
+      "product_number": "18S1462",
+      "scale": "1/18",
+      "year": "2026",
+      "manufacturer": "Audi"
+    },
+    "spark-18S1463": {
+      "source": "sparkmodel",
+      "source_id": "91d76f95-7052-47a8-9c0b-9c2625985e8a",
+      "name": "Cadillac Formula 1 Team MA26 No.11 Las Vegas GP 2026\nSergio Perez",
+      "url": "https://www.sparkmodel.com/products/91d76f95-7052-47a8-9c0b-9c2625985e8a",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/fda9e608-1148-494a-996b-788c3434dc80.webp",
+      "availability": "In development",
+      "product_number": "18S1463",
+      "scale": "1/18",
+      "year": "2026",
+      "manufacturer": "Cadillac"
+    },
+    "spark-18S1464": {
+      "source": "sparkmodel",
+      "source_id": "1a225bec-85b9-438f-9120-d3ae0f65c5cd",
+      "name": "Oracle Red Bull Racing RB22 No.3 Winner Abu Dhabi GP 2026\nMax Verstappen\n(with 2 pit boards and 1 number board)",
+      "url": "https://www.sparkmodel.com/products/1a225bec-85b9-438f-9120-d3ae0f65c5cd",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/f7969dd9-9fc2-4d01-9efb-d8ce587bb3d3.webp",
+      "availability": "In development",
+      "product_number": "18S1464",
+      "scale": "1/18",
+      "year": "2026",
+      "manufacturer": "Red Bull"
+    },
+    "spark-18S1465": {
+      "source": "sparkmodel",
+      "source_id": "086d6f1b-edfb-4dc4-bcae-626180685954",
+      "name": "Mercedes AMG Petronas F1 Team No.12 3rd Abu Dhabi GP 2026\nKimi Antonelli\n(with 2026 World Champion board)",
+      "url": "https://www.sparkmodel.com/products/086d6f1b-edfb-4dc4-bcae-626180685954",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/159be2e6-b395-4f06-a4a8-174d34d06d06.webp",
+      "availability": "In development",
+      "product_number": "18S1465",
+      "scale": "1/18",
+      "year": "2026",
+      "manufacturer": "Mercedes F1"
+    },
     "spark-64S078": {
       "source": "sparkmodel",
       "source_id": "dbc24cce-506e-400f-a40c-8e453c323c1d",
@@ -10394,7 +10478,7 @@
     "spark-64S098": {
       "source": "sparkmodel",
       "source_id": "fa0f545f-0765-4bce-97ad-55926636eb6d",
-      "name": "Oracle Red Bull Racing RB21 No.1 & No.22 Abu Dhabi GP 2025\nMax Verstappen & Yuki Tsunoda\nありがとう、ユウキ Thank You, Yuki",
+      "name": "Oracle Red Bull Racing RB21 No.1 & No.22 Abu Dhabi GP 2025\nMax Verstappen & Yuki Tsunoda",
       "url": "https://www.sparkmodel.com/products/fa0f545f-0765-4bce-97ad-55926636eb6d",
       "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/4cd62b50-2ec6-4e49-8225-a22a47828456.webp",
       "availability": "Coming soon",
@@ -10906,6 +10990,162 @@
       "scale": "1/64",
       "year": "2026",
       "manufacturer": "Williams"
+    },
+    "spark-S7711": {
+      "source": "sparkmodel",
+      "source_id": "873c39b5-1892-446e-9a4f-27140a9a51b4",
+      "name": "BWT Alpine Formula One Team A526 No.10 Abu Dhabi GP 2026\nPierre Gasly \n(200th GP)",
+      "url": "https://www.sparkmodel.com/products/873c39b5-1892-446e-9a4f-27140a9a51b4",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/41408508-d858-456b-acd6-bc6b60766375.webp",
+      "availability": "In development",
+      "product_number": "S7711",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Alpine"
+    },
+    "spark-S7727": {
+      "source": "sparkmodel",
+      "source_id": "e46509ff-ba42-460c-8264-7fa992f4a94e",
+      "name": "Oracle Red Bull Racing RB22 No.3 2nd Brazilian GP 2026\nMax Verstappen\n(with 2 pit boards and rain tyres)",
+      "url": "https://www.sparkmodel.com/products/e46509ff-ba42-460c-8264-7fa992f4a94e",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/74d43bd9-fe61-4807-8486-997c97371c8f.webp",
+      "availability": "In development",
+      "product_number": "S7727",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Red Bull Racing"
+    },
+    "spark-S7728": {
+      "source": "sparkmodel",
+      "source_id": "a00932b1-fdad-496f-9b41-26d5c6c6c55f",
+      "name": "Oracle Red Bull Racing RB22 No.6 3rd Brazilian GP 2026\nIsack Hadjar\n(with 2 pit boards and rain tyres)",
+      "url": "https://www.sparkmodel.com/products/a00932b1-fdad-496f-9b41-26d5c6c6c55f",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/a5f3e88d-601d-453b-84fc-08a90dced484.webp",
+      "availability": "In development",
+      "product_number": "S7728",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Red Bull"
+    },
+    "spark-S7729": {
+      "source": "sparkmodel",
+      "source_id": "0e8aea46-0e9c-4445-8bb4-0d0b6f6f62c3",
+      "name": "McLaren Mastercard F1 MCL40 No.1 Winner Brazilian GP 2026\nLando Norris\n(with 2 pit boards and rain tyres)",
+      "url": "https://www.sparkmodel.com/products/0e8aea46-0e9c-4445-8bb4-0d0b6f6f62c3",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/f01a27e4-080c-4eaa-9641-1f5ef449c04c.webp",
+      "availability": "In development",
+      "product_number": "S7729",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "McLaren"
+    },
+    "spark-S7730": {
+      "source": "sparkmodel",
+      "source_id": "c348485b-1039-4ead-a5f4-2a311330b3fa",
+      "name": "TGR Haas F1 Team VF-26 No.51 Brazilian GP 2026\nRafael Camara\nFirst F1 debut\n(rain tyres)",
+      "url": "https://www.sparkmodel.com/products/c348485b-1039-4ead-a5f4-2a311330b3fa",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/5d836181-a228-4226-bc47-884f2bf535f3.webp",
+      "availability": "In development",
+      "product_number": "S7730",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Audi"
+    },
+    "spark-S7731": {
+      "source": "sparkmodel",
+      "source_id": "297c6870-8446-4378-8050-49fd9242b108",
+      "name": "Audi Revolut F1 Team R26 No.27 Brazilian GP 2026\nNico Hulkenberg\n(rain tyres)",
+      "url": "https://www.sparkmodel.com/products/297c6870-8446-4378-8050-49fd9242b108",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/00be909a-4e7d-4eff-b701-ce60241a0c35.webp",
+      "availability": "In development",
+      "product_number": "S7731",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Audi"
+    },
+    "spark-S7732": {
+      "source": "sparkmodel",
+      "source_id": "6411e78c-f126-4c92-ad54-14a1af7281ca",
+      "name": "Audi Revolut F1 Team R26 No.5 Brazilian GP 2026\nGabriel Bortoleto\n(rain tyres)",
+      "url": "https://www.sparkmodel.com/products/6411e78c-f126-4c92-ad54-14a1af7281ca",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/80142cb3-6b51-40c8-b58d-00865be99999.webp",
+      "availability": "In development",
+      "product_number": "S7732",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Audi"
+    },
+    "spark-S7733": {
+      "source": "sparkmodel",
+      "source_id": "3c6e48fa-a792-4e27-abbc-4f16f38fa347",
+      "name": "Cadillac Formula 1 Team MA26 No.11 Las Vegas GP 2026\nSergio Perez",
+      "url": "https://www.sparkmodel.com/products/3c6e48fa-a792-4e27-abbc-4f16f38fa347",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/e5e15555-081b-494f-bf8f-b7c9e353cb34.webp",
+      "availability": "In development",
+      "product_number": "S7733",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Cadillac"
+    },
+    "spark-S7734": {
+      "source": "sparkmodel",
+      "source_id": "ae5e7f8f-7749-4c8a-aa82-9b2d59dc03cf",
+      "name": "Atlassian Williams F1 Team FW48 No.55 Las Vegas GP 2026\nCarlos Sainz\n(250th GP)",
+      "url": "https://www.sparkmodel.com/products/ae5e7f8f-7749-4c8a-aa82-9b2d59dc03cf",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/b7407e3d-ba6a-44d2-ac32-494181eee990.webp",
+      "availability": "In development",
+      "product_number": "S7734",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Williams"
+    },
+    "spark-S7735": {
+      "source": "sparkmodel",
+      "source_id": "30188298-524d-4d15-a573-4a30d4610ea8",
+      "name": "Aston Martin Aramco Formula One Team AMR26 No.14 Las Vegas GP 2026\nFernando Alonso",
+      "url": "https://www.sparkmodel.com/products/30188298-524d-4d15-a573-4a30d4610ea8",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/da7799e3-ba55-4025-9337-012d7a6e29db.webp",
+      "availability": "In development",
+      "product_number": "S7735",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Aston Martin"
+    },
+    "spark-S7737": {
+      "source": "sparkmodel",
+      "source_id": "fbc43b51-1eb3-493e-ba3e-861fb861a8bf",
+      "name": "Oracle Red Bull Racing RB22 No.3 Winner Abu Dhabi GP 2026\nMax Verstappen\n(with 2 pit boards and 1 number board)",
+      "url": "https://www.sparkmodel.com/products/fbc43b51-1eb3-493e-ba3e-861fb861a8bf",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/e43b3fd4-882e-4844-a535-6062d921ed5c.webp",
+      "availability": "In development",
+      "product_number": "S7737",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Red Bull"
+    },
+    "spark-S7738": {
+      "source": "sparkmodel",
+      "source_id": "02b3f0a0-95ca-4823-b9ac-e26e48d3e775",
+      "name": "Oracle Red Bull Racing RB22 No.6 First Pole Abu Dhabi GP 2026\nIsack Hadjar\n(with number board)",
+      "url": "https://www.sparkmodel.com/products/02b3f0a0-95ca-4823-b9ac-e26e48d3e775",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/832847de-8c45-4497-87ec-9df4cf06833e.webp",
+      "availability": "In development",
+      "product_number": "S7738",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Red Bull"
+    },
+    "spark-S7739": {
+      "source": "sparkmodel",
+      "source_id": "d6f9dc27-149a-4c89-99e3-dbc0a2f269d5",
+      "name": "Mercedes AMG Petronas F1 Team No.12 3rd Abu Dhabi GP 2026\nKimi Antonelli \n(with 2026 World Champion board)",
+      "url": "https://www.sparkmodel.com/products/d6f9dc27-149a-4c89-99e3-dbc0a2f269d5",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/bed3f0e7-dddd-44e6-b174-3c3c5957430a.webp",
+      "availability": "In development",
+      "product_number": "S7739",
+      "scale": "1/43",
+      "year": "2026",
+      "manufacturer": "Mercedes F1"
     },
     "spark-S8436": {
       "source": "sparkmodel",
@@ -13177,10 +13417,29 @@
     }
   },
   "changes": {
-    "added": [],
-    "changed": [
-      "spark-64S141"
+    "added": [
+      "spark-08SP330",
+      "spark-12S076",
+      "spark-12S077",
+      "spark-18S1462",
+      "spark-18S1463",
+      "spark-18S1464",
+      "spark-18S1465",
+      "spark-S7711",
+      "spark-S7727",
+      "spark-S7728",
+      "spark-S7729",
+      "spark-S7730",
+      "spark-S7731",
+      "spark-S7732",
+      "spark-S7733",
+      "spark-S7734",
+      "spark-S7735",
+      "spark-S7737",
+      "spark-S7738",
+      "spark-S7739"
     ],
+    "changed": [],
     "removed": []
   }
 }
