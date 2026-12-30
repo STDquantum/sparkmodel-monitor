@@ -1,6 +1,229 @@
 {
   "updates": [
     {
+      "date": "2026-12-30T13:09:28.905021+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "looksmart-20508",
+          "name": "Ferrari SF-25 No.44 Winner Sprint Race China GP 2025 Lewis Hamilton",
+          "url": "https://www.sparkmodelshop.com/de/en/ferrari-sf-25-no.44-winner-sprint-race-china-gp-2025-lewis-hamilton/ls1215-de",
+          "product_number": "LS1215",
+          "scale": "1/12",
+          "fields": [
+            {
+              "field": "Availability",
+              "before": "Sold out",
+              "after": "Available"
+            }
+          ],
+          "images": {
+            "added": [],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {}
+          },
+          "image_counts": {
+            "added": 0,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-18S1456",
+          "name": "Mercedes AMG Petronas F1 Team No.12 3rd Mexico GP 2026\n2026 F1 Drivers’ World Champion\nKimi Antonelli \n(Big base, Figurine, World Champion board and Grande Kimi board)",
+          "url": "https://www.sparkmodel.com/products/16064253-dd09-494f-aca4-34db24f52ef3",
+          "product_number": "18S1456",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-18S1456-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-18S1456-1.webp": "cba6fb3cb9d5d20ac28e7971d89ed1a7abefb311d0fb0d52027d9ef2a4723e8a"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-18S1460",
+          "name": "Oracle Red Bull Racing RB22 No.3 Winner Singapore GP 2026\nMax Verstappen - 250th GP\n(With 2 pit board)",
+          "url": "https://www.sparkmodel.com/products/73658246-16c2-4138-99e3-d40d1aace83d",
+          "product_number": "18S1460",
+          "scale": "1/18",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-18S1460-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-18S1460-1.webp": "c3b6d6fe87283c8dbeedeeb071e6842ec6e066e7d25cb748737767615cb70dfa"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-64S283",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 2nd Bahrain GP in Malaysia 2026\nKimi Antonelli",
+          "url": "https://www.sparkmodel.com/products/b111df44-8643-4980-8f13-b75bd9a9829b",
+          "product_number": "64S283",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-64S283-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S283-1.webp": "82e30c11d179718c6b96517ac0872a526db910200df244a7ccfb14cf333e3344"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-64S284",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Bahrain GP in Malaysia 2026\nGeorge Russell",
+          "url": "https://www.sparkmodel.com/products/fe60d7f8-0ae0-43a9-98fb-22e5ddbbbb7c",
+          "product_number": "64S284",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-64S284-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S284-1.webp": "6aaabc3327f0eb2d414624265da5c732674f671b4bcd93057204fc4870f8c670"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-64S285",
+          "name": "Oracle Red Bull Racing RB22 No.3 Winner Bahrain GP in Malaysia 2026\nMax Verstappen \n(With 2 pit boards, number board, figurine and big base)",
+          "url": "https://www.sparkmodel.com/products/dd9bc805-5c3f-4d1d-a55a-c65ae9e6662b",
+          "product_number": "64S285",
+          "scale": "1/64",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-64S285-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S285-1.webp": "42d3b0f01fb204c1b9903b7cbed84d62ad3c100891e2b24480dc62a030db4792"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-S9311",
+          "name": "Oracle Red Bull Racing RB22 No.3 Winner Bahrain GP in Malaysia 2026 \nMax Verstappen\n(With 2 pit boards, number board, figurine and big base)",
+          "url": "https://www.sparkmodel.com/products/31ba110a-4a33-4110-933d-3dab772013a3",
+          "product_number": "S9311",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-S9311-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9311-1.webp": "42d3b0f01fb204c1b9903b7cbed84d62ad3c100891e2b24480dc62a030db4792"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-S9312",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 2nd Bahrain GP in Malaysia 2026\nKimi Antonelli",
+          "url": "https://www.sparkmodel.com/products/b63c307e-2687-43e3-9351-fc0d23313202",
+          "product_number": "S9312",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-S9312-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9312-1.webp": "82e30c11d179718c6b96517ac0872a526db910200df244a7ccfb14cf333e3344"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        },
+        {
+          "type": "added",
+          "id": "spark-S9313",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Bahrain GP in Malaysia 2026\nGeorge Russell",
+          "url": "https://www.sparkmodel.com/products/e497f28b-9165-4ec1-9059-0bada7987314",
+          "product_number": "S9313",
+          "scale": "1/43",
+          "fields": [],
+          "images": {
+            "added": [
+              "images/spark-S9313-1.webp"
+            ],
+            "changed": [],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-S9313-1.webp": "6aaabc3327f0eb2d414624265da5c732674f671b4bcd93057204fc4870f8c670"
+            }
+          },
+          "image_counts": {
+            "added": 1,
+            "changed": 0
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-29T18:36:21.717341+00:00",
       "entries": [
         {
