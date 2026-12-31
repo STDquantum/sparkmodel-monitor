@@ -58,7 +58,7 @@
     "https://www.minichamps.de/en/search?p=1&order=score&search=SF-26",
     "https://www.minichamps.de/en/Formula-1/?properties=019a86b46f8b7431bab8f63c093a3507&p=1&order=name-asc"
   ],
-  "updated_at": "2026-12-30T13:09:24.198601+00:00",
+  "updated_at": "2026-12-31T16:04:45.255302+00:00",
   "total": 1102,
   "items": {
     "bbr-bbr1229c16": {
@@ -11020,7 +11020,7 @@
       "source_id": "b111df44-8643-4980-8f13-b75bd9a9829b",
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 2nd Bahrain GP in Malaysia 2026\nKimi Antonelli",
       "url": "https://www.sparkmodel.com/products/b111df44-8643-4980-8f13-b75bd9a9829b",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/259ebb22-32bc-48a7-80d1-58ff42b896b5.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6735242d-ae4f-485d-950f-14eb3b678889.webp",
       "availability": "In development",
       "product_number": "64S283",
       "scale": "1/64",
@@ -11032,7 +11032,7 @@
       "source_id": "fe60d7f8-0ae0-43a9-98fb-22e5ddbbbb7c",
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Bahrain GP in Malaysia 2026\nGeorge Russell",
       "url": "https://www.sparkmodel.com/products/fe60d7f8-0ae0-43a9-98fb-22e5ddbbbb7c",
-      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c0fe97e2-2f7a-4aa4-80a7-a04a1b04fb2f.webp",
+      "image_url": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/00b5975f-292d-4098-9147-14a38514d88b.webp",
       "availability": "In development",
       "product_number": "64S284",
       "scale": "1/64",
@@ -13513,18 +13513,10 @@
     }
   },
   "changes": {
-    "added": [
-      "spark-18S1456",
-      "spark-18S1460",
-      "spark-64S283",
-      "spark-64S284",
-      "spark-64S285",
-      "spark-S9311",
-      "spark-S9312",
-      "spark-S9313"
-    ],
+    "added": [],
     "changed": [
-      "looksmart-20508"
+      "spark-64S283",
+      "spark-64S284"
     ],
     "removed": []
   }

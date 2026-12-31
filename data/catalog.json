@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:09:28.905021+00:00",
+  "generated_at": "2026-12-31T16:04:49.608310+00:00",
   "products": [
     {
       "id": "bbr-bbr1229c16",
@@ -28352,7 +28352,9 @@
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 2nd Bahrain GP in Malaysia 2026\nKimi Antonelli",
       "url": "https://www.sparkmodel.com/products/b111df44-8643-4980-8f13-b75bd9a9829b",
       "images": [
-        "images/spark-64S283-1.webp"
+        "images/spark-64S283-1.webp",
+        "images/spark-64S283-2.webp",
+        "images/spark-64S283-3.webp"
       ],
       "properties": {
         "Manufacturer": "Mercedes F1",
@@ -28375,7 +28377,9 @@
       "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Bahrain GP in Malaysia 2026\nGeorge Russell",
       "url": "https://www.sparkmodel.com/products/fe60d7f8-0ae0-43a9-98fb-22e5ddbbbb7c",
       "images": [
-        "images/spark-64S284-1.webp"
+        "images/spark-64S284-1.webp",
+        "images/spark-64S284-2.webp",
+        "images/spark-64S284-3.webp"
       ],
       "properties": {
         "Manufacturer": "Mercedes F1",

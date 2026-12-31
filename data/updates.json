@@ -1,6 +1,81 @@
 {
   "updates": [
     {
+      "date": "2026-12-31T16:04:49.608310+00:00",
+      "entries": [
+        {
+          "type": "changed",
+          "id": "spark-64S283",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.12 2nd Bahrain GP in Malaysia 2026\nKimi Antonelli",
+          "url": "https://www.sparkmodel.com/products/b111df44-8643-4980-8f13-b75bd9a9829b",
+          "product_number": "64S283",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/259ebb22-32bc-48a7-80d1-58ff42b896b5.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/6735242d-ae4f-485d-950f-14eb3b678889.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-64S283-2.webp",
+              "images/spark-64S283-3.webp"
+            ],
+            "changed": [
+              "images/spark-64S283-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S283-2.webp": "80d3743cca9437ba4224333048566a4278fc507ef5800cfa666a2879a74716aa",
+              "images/spark-64S283-3.webp": "9329065aca3906600b52a79a2d156b4cd3dac7a3f159b2c76d20a1e630daf55b",
+              "images/spark-64S283-1.webp": "11d7a662b1cfcd17477c8c108141037b3c1e5613ba24d7a66fb891751799db9c"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        },
+        {
+          "type": "changed",
+          "id": "spark-64S284",
+          "name": "Mercedes-AMG PETRONAS Formula One Team W17 No.63 Bahrain GP in Malaysia 2026\nGeorge Russell",
+          "url": "https://www.sparkmodel.com/products/fe60d7f8-0ae0-43a9-98fb-22e5ddbbbb7c",
+          "product_number": "64S284",
+          "scale": "1/64",
+          "fields": [
+            {
+              "field": "封面链接",
+              "before": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/c0fe97e2-2f7a-4aa4-80a7-a04a1b04fb2f.webp",
+              "after": "https://minimax.fra1.cdn.digitaloceanspaces.com/published/00b5975f-292d-4098-9147-14a38514d88b.webp"
+            }
+          ],
+          "images": {
+            "added": [
+              "images/spark-64S284-2.webp",
+              "images/spark-64S284-3.webp"
+            ],
+            "changed": [
+              "images/spark-64S284-1.webp"
+            ],
+            "moved": [],
+            "removed_count": 0,
+            "hashes": {
+              "images/spark-64S284-2.webp": "978bdd97fa67ca68842304c06d2328c9eff0669c4fa32f853eb5e903f896d5be",
+              "images/spark-64S284-3.webp": "7a688c12da8812d4112300ad0c7e842f1f31cb80fd6f41385ac242f032270037",
+              "images/spark-64S284-1.webp": "a46c2c89749ffe45d9e5d8677134fc5ee80bdb2b618305261a42c46d2f21777a"
+            }
+          },
+          "image_counts": {
+            "added": 2,
+            "changed": 1
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-30T13:09:28.905021+00:00",
       "entries": [
         {
@@ -86,15 +161,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S283-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S283-1.webp": "82e30c11d179718c6b96517ac0872a526db910200df244a7ccfb14cf333e3344"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
@@ -110,15 +181,11 @@
           "scale": "1/64",
           "fields": [],
           "images": {
-            "added": [
-              "images/spark-64S284-1.webp"
-            ],
+            "added": [],
             "changed": [],
             "moved": [],
             "removed_count": 0,
-            "hashes": {
-              "images/spark-64S284-1.webp": "6aaabc3327f0eb2d414624265da5c732674f671b4bcd93057204fc4870f8c670"
-            }
+            "hashes": {}
           },
           "image_counts": {
             "added": 1,
